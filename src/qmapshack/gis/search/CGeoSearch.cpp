@@ -28,7 +28,9 @@
 #include "gis/CGisListWks.h"
 #include "gis/search/CGeoSearchConfigDialog.h"
 #include "gis/wpt/CGisItemWpt.h"
+#include "helpers/CPositionDialog.h"
 #include "helpers/CWptIconManager.h"
+#include "units/IUnit.h"
 #include "misc.h"
 #include "version.h"
 
@@ -117,6 +119,10 @@ void CGeoSearch::selectService(const QRect& rect) {
   actionGroup->addAction(addService(CGeoSearchConfig::eServiceGeonamesAddress, "actionServiceGeonamesAddress",
                                     tr("Geonames Address"), menu));
   actionGroup->addAction(addService(CGeoSearchConfig::eServiceGoogle, "actionServiceGoogle", tr("Google"), menu));
+
+  menu->addSeparator();
+  QAction* actGeoPosition = menu->addAction(QIcon("://icons/Waypoint.svgt"), tr("Geoposition"));
+  connect(actGeoPosition, &QAction::triggered, this, &CGeoSearch::slotGeoPosition);
 
   menu->addSeparator();
   QAction* actAccu = menu->addAction(QIcon("://icons/AddGreen.svgt"), tr("Accumulative Results"));
@@ -714,6 +720,20 @@ class CGeoSearchError : public IWksItem {
 void CGeoSearch::createErrorItem(const QString& status) { itemStatus = new CGeoSearchError(status, this); }
 
 void CGeoSearch::slotConfigChanged() { setIcon(); }
+
+void CGeoSearch::slotGeoPosition() {
+  QPointF pos = {0., 0.};
+  CPositionDialog dlg(this->treeWidget(), pos);
+  if (dlg.exec() == QDialog::Accepted) {
+    if (!searchConfig->accumulativeResults) {
+      qDeleteAll(takeChildren());
+    }
+
+    QString name;
+    IUnit::degToStr(pos.x(), pos.y(), name);
+    new CGisItemWpt(pos, name, searchConfig->symbolName, this);
+  }
+}
 
 void CGeoSearch::slotAccuResults(bool yes) {
   searchConfig->accumulativeResults = yes;

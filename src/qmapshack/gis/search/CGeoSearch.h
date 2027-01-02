@@ -53,6 +53,7 @@ class CGeoSearch : public QObject, public IGisProject {
   void slotSetupGeoSearch();
   void slotRequestFinished(QNetworkReply* reply);
   void slotConfigChanged();
+  void slotGeoPosition();
   void slotAccuResults(bool yes);
   void slotResetResults();
 

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE TS>
-<TS version="2.1" language="ca">
+<TS version="2.1" language="ca_ES">
 <context>
     <name>CAbout</name>
     <message>
@@ -32,7 +32,8 @@
         <translation>Sense activitat</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CActivityTrk.cpp" line="221"/>
+        <location filename="../gis/trk/CActivityTrk.cpp" line="215"/>
+        <location filename="../gis/trk/CActivityTrk.cpp" line="294"/>
         <source>Total</source>
         <translation>Total</translation>
     </message>
@@ -104,6 +105,11 @@
         <translation>Assigna una Activitat al Track</translation>
     </message>
     <message>
+        <location filename="../gis/trk/CActivityTrk.cpp" line="290"/>
+        <source>Time</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <source>Speed Moving:</source>
         <translation type="vanished">Velocitat en Moviment:</translation>
     </message>
@@ -120,12 +126,14 @@
         <translation type="vanished">Temps Total:</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CActivityTrk.cpp" line="219"/>
+        <location filename="../gis/trk/CActivityTrk.cpp" line="213"/>
+        <location filename="../gis/trk/CActivityTrk.cpp" line="289"/>
         <source>Distance</source>
         <translation type="unfinished">Distància</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CActivityTrk.cpp" line="220"/>
+        <location filename="../gis/trk/CActivityTrk.cpp" line="214"/>
+        <location filename="../gis/trk/CActivityTrk.cpp" line="290"/>
         <source>Moving</source>
         <translation type="unfinished"></translation>
     </message>
@@ -172,52 +180,52 @@
 <context>
     <name>CCanvas</name>
     <message>
-        <location filename="../canvas/CCanvas.cpp" line="107"/>
+        <location filename="../canvas/CCanvas.cpp" line="110"/>
         <source>View %1</source>
         <translation>Vista %1</translation>
     </message>
     <message>
-        <location filename="../canvas/CCanvas.cpp" line="252"/>
+        <location filename="../canvas/CCanvas.cpp" line="255"/>
         <source>None selected</source>
         <translation>Cap seleccionat</translation>
     </message>
     <message>
-        <location filename="../canvas/CCanvas.cpp" line="257"/>
+        <location filename="../canvas/CCanvas.cpp" line="260"/>
         <source>&lt;p align=&apos;right&apos;&gt;This help will be closed the moment you activate a map.&lt;/p&gt;</source>
         <translation>&lt;p align=&apos;right&apos;&gt;La finestra d&apos;ajuda es tancarà un cop activeu un mapa.&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../canvas/CCanvas.cpp" line="261"/>
+        <location filename="../canvas/CCanvas.cpp" line="264"/>
         <source>&lt;h1&gt;Welcome&lt;/h1&gt;&lt;p&gt;Thank you for using QMapShack. QMapShack is a non-profit Open Source project. It&apos;s maintained by enthusiast and volunteers. It&apos;s very mature and useful but lacks certain amenities you might be used from &apos;free&apos; commercial software. As a matter of fact we lack the resources to provide you with a centralized and convenient download of maps, elevation data and routing data. You have to download these resources from various sites on your own. But this page might help you a bit&lt;/p&gt;</source>
         <translation>&lt;h1&gt;Benvinguts&lt;/h1&gt;&lt;p&gt;Gràcies per utilitzar QMapShack. QMapShack és un projecte Open Source sense ànim de lucre. El mantenen entusiastes i voluntaris. És estable i usable tot i que té certes mancances respecte del programari comercial «lliure». De fet, no disposem dels recursos necessaris per a proporcionar un servei centralitzat de descàrrega de mapes, dades d&apos;altitud i dades d&apos;itineraris. Cal que descarregueu aquests recursos dels llocs que tingueu com a preferits. Aquesta plana us pot ajudar una mica.&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../canvas/CCanvas.cpp" line="270"/>
+        <location filename="../canvas/CCanvas.cpp" line="273"/>
         <source>&lt;h2&gt;Let&apos;s Start&lt;/h2&gt;&lt;p&gt;As a first step make yourself comfortable by arranging the dock widgets around this area to your personal liking. You can do this by grabbing the dock widget&apos;s title bars with your mouse (keep left button pressed on title bar) and move them where you want them. You can attach the dock widgets at the left, right, top or bottom. And you can stack them by placing them right above another dock widget. If you do not want to use the functionality of a dock widget you can close it and make QMapShack more simple for you. Also note that the tool bar is a dock widget, too. You can place it anywhere you like.&lt;/p&gt;</source>
         <translation>&lt;h2&gt;Comencem&lt;/h2&gt;&lt;p&gt;Primer de tot heu de crear un espai de treball on us sentiu còmodes movent les finestres acoblables on us agradi més. Podeu moure les finestres agafant-les per la barra superior amb el ratolí (manteniu el botó esquerre premut sobre la barra del títol) i movent-les a on vulgueu. Les podeu acoblar a l&apos;esquerra, dreta, dalt o baix. Es poden apilar posant la que tingueu seleccionada sobre una altra finestra acoblable. Si no us agrada aquest sistema de finestres acoblables, les podeu tancar totes i us serà més simple l&apos;ús de QMapShack. La barra d&apos;eines també és una finestra acoblable. La podeu moure i posar on us agradi més.&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../canvas/CCanvas.cpp" line="283"/>
+        <location filename="../canvas/CCanvas.cpp" line="286"/>
         <source>&lt;h2&gt;The Wiki&lt;/h2&gt;&lt;p&gt;QMapShack has an extensive &lt;a href=&apos;ShowWiki&apos;&gt;Wiki&lt;/a&gt; with a lot of information about how to use it. There is a &lt;a href=&apos;ShowQuickStart&apos;&gt;Quick Start Guide&lt;/a&gt; translated into several languages. Read it and you will discover the full variety of features QMapShack offers you.&lt;/p&gt;</source>
         <translation>&lt;h2&gt;La Wiki&lt;/h2&gt;&lt;p&gt;QMapShack té una complerta &lt;a href=&apos;ShowWiki&apos;&gt;Wiki&lt;/a&gt; amb molta informació de com utilitzar el programari. Disposa d&apos;una &lt;a href=&apos;ShowQuickStart&apos;&gt;Guia de Referència Ràpida&lt;/a&gt; traduïda a diferents idiomes. Si la llegiu descobrireu la immensa quantitat de prestacions que us ofereix QMapShack.&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../canvas/CCanvas.cpp" line="291"/>
+        <location filename="../canvas/CCanvas.cpp" line="294"/>
         <source>&lt;h2&gt;&amp;nbsp;&lt;/h2&gt;&lt;p&gt;Current home:&lt;br/&gt;%1&lt;/p&gt;</source>
         <translation>&lt;h2&gt;&amp;nbsp;&lt;/h2&gt;&lt;p&gt;Directori d&apos;inici actual:&lt;br/&gt;%1&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../canvas/CCanvas.cpp" line="330"/>
+        <location filename="../canvas/CCanvas.cpp" line="334"/>
         <source>&lt;h2&gt;Maps!&lt;/h2&gt;&lt;p&gt;A map must always be defined by a single file that is recognized by QMapShack. This file has to be placed into one of the registered map folders (&lt;a href=&apos;MapFolders&apos;&gt;File-&gt;Setup Map Paths&lt;/a&gt;). QMapShack will find it and list it within a few seconds.&lt;/p&gt; &lt;p&gt;A map must be activated to be visible. Right click on the map entry and select &apos;Activate&apos; from the menu. The moment a map is activated this help will disappear. To see it again you simply add another map view (&lt;a href=&apos;NewView&apos;&gt;View-&gt;Add Map View&lt;/a&gt;).&lt;/p&gt; &lt;p&gt;To start with some online maps click on the link for &lt;a href=&apos;GetMaps&apos;&gt;impatient users&lt;/a&gt;. If you have a Garmin GPS device with non-commercial maps you can copy the *.img and *.jnx files from your device into the map folder.&lt;/p&gt; &lt;/p&gt;If you own raster maps in a format that is supported by GDAL you have to create a virtual map definition file (*.vrt), first. A *.vrt file can reference one or several other files. You can use QMapShack&apos;s built-in VRT Builder (&lt;a href=&apos;VrtBuilder&apos;&gt;Tool-&gt;VRT Builder&lt;/a&gt;) to create such a file.&lt;/p&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../canvas/CCanvas.cpp" line="352"/>
+        <location filename="../canvas/CCanvas.cpp" line="356"/>
         <source>&lt;h2&gt;&amp;nbsp;&lt;/h2&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&apos;https://github.com/Maproom/qmapshack/wiki/DocGisDatabase&apos;&gt;Databases&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&apos;https://github.com/Maproom/qmapshack/wiki/AdvProjects&apos;&gt;Databases &amp; Projects&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</source>
         <translation>&lt;h2&gt;&amp;nbsp;&lt;/h2&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&apos;https://github.com/Maproom/qmapshack/wiki/DocGisDatabase&apos;&gt;Bases de dades&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&apos;https://github.com/Maproom/qmapshack/wiki/AdvProjects&apos;&gt;Bases de dades i Projectes&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</translation>
     </message>
     <message>
-        <location filename="../canvas/CCanvas.cpp" line="369"/>
+        <location filename="../canvas/CCanvas.cpp" line="373"/>
         <source>&lt;h2&gt;&amp;nbsp;&lt;/h2&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&apos;https://github.com/Maproom/qmapshack/wiki/DocMapDemSources&apos;&gt;Sources for DEM&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</source>
         <translation>&lt;h2&gt;&amp;nbsp;&lt;/h2&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&apos;https://github.com/Maproom/qmapshack/wiki/DocMapDemSources&apos;&gt;Origen per als DEM&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</translation>
     </message>
@@ -226,12 +234,12 @@
         <translation type="vanished">&lt;h2&gt;Dades d&apos;Altitud&lt;/h2&gt;&lt;p&gt;QMapShack utilitza de forma àmplia les dades d&apos;Altitud (Digital Elevation Model - DEM) que són dades totalment independent dels mapes. Malgrat tot el funcionament és força similar al dels mapes. Les dades DEM han d&apos;estar enmagatzemades en un fitxer que QMapShack pugui reconeixer. Aquest fitxer ha d&apos;estar en una de les carpetes DEM (&lt;a href=&apos;DemFolders&apos;&gt;Fitxer-&gt;Configurar els Camins a DEM&lt;/a&gt;). Així QMapShack els trobarà i els podrà llistar. Es pot tornar a carregar la llista dels DEM prement el botó dret i escollint del menú la opció &apos;Tornar a Carregar DEM&apos;.&lt;/p&gt;&lt;p&gt;Igual que en els mapes raster, els fitxers DEM han d&apos;estar referenciats dins d&apos;un fitxer *.vrt per tal de ser reconeguts. Un fitxer *.vrt pot fer referència a un o més fitxers. Es pot utilitzar el Creador de VRT que incorpora QMapShack&apos;s (&lt;a href=&apos;VrtBuilder&apos;&gt;Eina-&gt;Creador de VRT&lt;/a&gt;) per a crear l&apos;esmentat fitxer.&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../canvas/CCanvas.cpp" line="1165"/>
+        <location filename="../canvas/CCanvas.cpp" line="1196"/>
         <source>Map Projection...</source>
         <translation>Projecció Mapa...</translation>
     </message>
     <message>
-        <location filename="../canvas/CCanvas.cpp" line="1166"/>
+        <location filename="../canvas/CCanvas.cpp" line="1197"/>
         <source>Failed to setup map projection. Please configure a valid projection.</source>
         <translation>Error en la configuració de la projecció mapa. Si us plau, configureu una projecció vàlida.</translation>
     </message>
@@ -240,32 +248,38 @@
         <translation type="vanished">&lt;h2&gt;Mapes!&lt;/h2&gt;&lt;p&gt;Un mapa ha d&apos;estar emmagatzemat en un fitxer que QMapShack ha de poder reconèixer. Aquest fitxer ha d&apos;estar situat en una de les carpetes de mapes definides a la configuració (&lt;a href=&apos;MapFolders&apos;&gt;Fitxer-&gt;Configurar els Camins a Mapes&lt;/a&gt;). QMapShack el buscarà allà i el mostrarà en una llista. Es pot actualitzar la llista de mapes fent clic al botó dret sobre la llista de mapes i seleccionant la opció del menú &apos;Tornar a carregar Mapes&apos;.&lt;/p&gt; &lt;p&gt;Per a veure el mapa, s&apos;ha d&apos;activar. Clic al botó dret sobre el nom del mapa i seleccionar del menú la opció &apos;Activar&apos;. Aquesta ajuda desapareixerà en el moment en que s&apos;activi el mapa. Per a tornar-la a veure afegiu una altre vista de mapa (&lt;a href=&apos;NewView&apos;&gt;Vista-&gt;Afegir Vista de Mapa&lt;/a&gt;).&lt;/p&gt; &lt;p&gt;Per començar amb algun mapa en línia podeu fer clic a l&apos;enllaç &lt;a href=&apos;GetMaps&apos;&gt;si sou un usuari sense paciència&lt;/a&gt;. Si teniu un GPS Garmin i hi teniu instal·lats mapes no-comercials, podeu copiar els fitxers *.img i els fitxers *.jnx del dispositiu a la carpeta de mapes.&lt;/p&gt; &lt;/p&gt;Si disposeu de mapes ràster que siguin compatibles amb GDAL, primer heu de crear un fitxer per a definir de forma virtual el mapa (*.vrt). Un fitxer *.vrt pot servir per a un o més fitxers. Cas de no existir aquest fitxer, es pot crear dins de QMapShack&apos;s amb el creador de VRT (&lt;a href=&apos;VrtBuilder&apos;&gt;Eina-&gt;Creador de VRT&lt;/a&gt;).&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../canvas/CCanvas.cpp" line="297"/>
+        <location filename="../canvas/CCanvas.cpp" line="299"/>
         <source>&lt;h2&gt;Give it a home&lt;/h2&gt;&lt;p&gt;QMapShack needs a folder on your hard drive where all data is kept. Naturally this will grow very large. We recommend a folder with some subfolders:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Maps - where all maps are stored&lt;/li&gt;&lt;li&gt;DEM - where all elevation data is stored&lt;/li&gt;&lt;li&gt;POI - where all POI collections are stored&lt;/li&gt;&lt;li&gt;Routino - where routing data for the Routino offline router is stored&lt;/li&gt;&lt;li&gt;BRouter - where routing data for the BRouter offline router is stored&lt;/li&gt;&lt;li&gt;Databases - where you create databases to organize your GIS data&lt;/li&gt;&lt;li&gt;GPX - where you keep GPX files&lt;/li&gt;&lt;li&gt;Scenarios - where your layouts of the track details are stored&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Do you want to create these folders right now? Give me a &lt;a  href=&apos;SetupHome&apos;&gt;path&lt;/a&gt; and QMapShack will create all sub-folder and update all settings.&lt;/p&gt;</source>
         <translation type="unfinished">&lt;h2&gt;Guarda-ho tot de forma ordenada&lt;/h2&gt;&lt;p&gt;QMapShack necessita una carpeta del disc dur on guardar totes les dades. Naturalment, creixerà molt. Recomanem crear una carpeta amb diverses sub-carpetes:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Maps - on s&apos;emmagatzemaran tots els mapes&lt;/li&gt;&lt;li&gt;DEM - on s&apos;emmagatzemaran totes les dades d&apos;altituds&lt;/li&gt;&lt;li&gt;POI - on s&apos;emmagatzemaran totes les col·leccions de Punts d&apos;Interès&lt;/li&gt;&lt;li&gt;Routino - on s&apos;emmagatzemaran tots els itineraris fora de línia de Routino&lt;/li&gt;&lt;li&gt;BRouter - on s&apos;emmagatzemaran tots els itineraris fora de línia de BRouter&lt;/li&gt;&lt;li&gt;Databases - on es crearan les bases de dades per a organitzar les dades GIS&lt;/li&gt;&lt;li&gt;GPX - on es guardaran els fitxers GPX&lt;/li&gt;&lt;li&gt;Scenarios - where your layouts of the track details are stored&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Voleu crear ara aquestes carpetes? Diguem un &lt;a  href=&apos;SetupHome&apos;&gt;camí&lt;/a&gt; i QMapShack crearà totes les sub-carpetes i modificarà totes les dades de configuració.&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../canvas/CCanvas.cpp" line="316"/>
+        <location filename="../canvas/CCanvas.cpp" line="320"/>
         <source>&lt;h2&gt;&amp;nbsp;&lt;/h2&gt;&lt;p&gt;Impatient Users:&lt;p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&apos;GetMaps&apos;&gt;I want some online maps.&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Patient Users:&lt;p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&apos;ShowQuickStart&apos;&gt;Quick Start Guide.&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&apos;https://github.com/Maproom/qmapshack/wiki/DocGettingStarted#add-maps&apos;&gt;Getting Started.&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&apos;https://github.com/Maproom/qmapshack/wiki/DocInstallMapDem&apos;&gt;Install Maps &amp; DEM&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&apos;https://github.com/Maproom/qmapshack/wiki/DocBasicsMapDem&apos;&gt;Basics Maps &amp; DEM.&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&apos;https://github.com/Maproom/qmapshack/wiki/DocMapDemSources&apos;&gt;Sources for Maps&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</source>
         <translation>&lt;h2&gt;&amp;nbsp;&lt;/h2&gt;&lt;p&gt;Usuaris impacients:&lt;p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&apos;GetMaps&apos;&gt;Vull alguns mapes en línia.&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Usuaris amb paciència:&lt;p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&apos;ShowQuickStart&apos;&gt;Guia de Referència Ràpida.&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&apos;https://github.com/Maproom/qmapshack/wiki/DocGettingStarted#add-maps&apos;&gt;Començem.&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&apos;https://github.com/Maproom/qmapshack/wiki/DocInstallMapDem&apos;&gt;Instal·lar Mapes &amp; DEM&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&apos;https://github.com/Maproom/qmapshack/wiki/DocBasicsMapDem&apos;&gt;Mapes &amp; DEM bàsics.&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&apos;https://github.com/Maproom/qmapshack/wiki/DocMapDemSources&apos;&gt;Origen per als Mapes&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</translation>
     </message>
     <message>
-        <location filename="../canvas/CCanvas.cpp" line="359"/>
+        <location filename="../canvas/CCanvas.cpp" line="363"/>
         <source>&lt;h2&gt;Your Data&lt;/h2&gt;&lt;p&gt;To load tracks and waypoints use &lt;a href=&apos;LoadData&apos;&gt;File-&gt;Load GIS Data&lt;/a&gt; from the menu. Each file will be an independent project in the workspace. You can manage your data in single files or you use a database. You can &lt;a href=&apos;CreateDB&apos;&gt;create a database&lt;/a&gt; in the database dockwidget.&lt;/p&gt;</source>
         <translation>&lt;h2&gt;Les vostres Dades&lt;/h2&gt;&lt;p&gt;Per a carregar tracks i fites escull &lt;a href=&apos;LoadData&apos;&gt;Fitxer-&gt;Carregar Dades GIS&lt;/a&gt; del menú. En l&apos;espai de treball, cada fitxer estarà en un projecte diferent. Podeu gestionar les dades fitxer a fitxer o utilitzar la base de dades. Podeu &lt;a href=&apos;CreateDB&apos;&gt;crear una base de dades&lt;/a&gt; en la finestra acoblable «Base de Dades».&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../canvas/CCanvas.cpp" line="376"/>
+        <location filename="../canvas/CCanvas.cpp" line="380"/>
         <source>&lt;h2&gt;Elevation Data&lt;/h2&gt;&lt;p&gt;Elevation data (Digital Elevation Model - DEM) is used in various functions of QMapShack and is completely independent from the maps. However the same principles as for maps apply. DEM data must always be defined by a single file that is recognized by QMapShack. This file has to be placed into one of the registered DEM folders (&lt;a href=&apos;DemFolders&apos;&gt;File-&gt;Setup DEM Paths&lt;/a&gt;). QMapShack will find it and list it within a few seconds.&lt;/p&gt;&lt;p&gt;Similar to raster maps DEM files have to be wrapped by a *.vrt file to be recognized. A *.vrt file can reference one or several other files. Again, you can use QMapShack&apos;s built-in VRT Builder (&lt;a href=&apos;VrtBuilder&apos;&gt;Tool-&gt;VRT Builder&lt;/a&gt;) to create such a file.&lt;/p&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../canvas/CCanvas.cpp" line="393"/>
+        <location filename="../canvas/CCanvas.cpp" line="397"/>
         <source>&lt;h2&gt;Routing&lt;/h2&gt;&lt;p&gt;QMapShack supports online routing services. But if you really want to make use of the routing possibilities you need the routing database stored locally. There are two offline routing engines available.&lt;/p&gt;&lt;h3&gt;Routino&lt;/h3&gt;&lt;p&gt;For Routino you have to create routing data from the Open Street Map database files. QMapShack has a built-in Routino Database Creator (&lt;a href=&apos;CreateRoutino&apos;&gt;Tool-&gt;Create Routino Database&lt;/a&gt;).&lt;/p&gt;&lt;h3&gt;BRouter&lt;/h3&gt;&lt;p&gt;A second option is to use a local BRouter installation with a local routing database. Use the &lt;a href=&apos;BRouterSetup&apos;&gt;BRouter setup&lt;/a&gt; to download and install all necessary data.&lt;/p&gt;</source>
         <translation>&lt;h2&gt;Itineraris&lt;/h2&gt;&lt;p&gt;QMapShack permet accedir als serveis d&apos;itineraris en línia. La forma més eficient d&apos;utilitzar aquest servei és tenint la base de dades emmagatzemada a l&apos;ordinador. Existeixen dos serveis de creació d&apos;itineraris que permeten tenir les dades en local.&lt;/p&gt;&lt;h3&gt;Routino&lt;/h3&gt;&lt;p&gt;Per a utilitzar Routino heu de crear les dades dels itineraris utilitzant els fitxers de base de dades de Open Street Map. QMapShack té integrat un Creador de Bases de Dades Routino (&lt;a href=&apos;CreateRoutino&apos;&gt;Eina-&gt;Crea una Base de Dades Routino&lt;/a&gt;).&lt;/p&gt;&lt;h3&gt;BRouter&lt;/h3&gt;&lt;p&gt;La segona opció és instal·lar una base de dades local d&apos;itineraris BRouter. Ves a la configuració de &lt;a href=&apos;BRouterSetup&apos;&gt;BRouter&lt;/a&gt; per a descarregar i instal·lar totes les dades necessàries&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../canvas/CCanvas.cpp" line="1114"/>
+        <location filename="../canvas/CCanvas.cpp" line="982"/>
+        <source>Click to edit the track. Zoom with the wheel, drag to shift the zoomed graph.
+Drag the title to move the panel.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../canvas/CCanvas.cpp" line="1145"/>
         <source>Setup Map Background</source>
         <translation>Configura el Fons del Mapa</translation>
     </message>
@@ -590,66 +604,66 @@ Per a resolver aquest conflicte heu de crear i desar una còpia idèntica, forç
 <context>
     <name>CDemVRT</name>
     <message>
-        <location filename="../dem/CDemVRT.cpp" line="46"/>
-        <location filename="../dem/CDemVRT.cpp" line="53"/>
-        <location filename="../dem/CDemVRT.cpp" line="62"/>
-        <location filename="../dem/CDemVRT.cpp" line="69"/>
-        <location filename="../dem/CDemVRT.cpp" line="77"/>
-        <location filename="../dem/CDemVRT.cpp" line="91"/>
-        <location filename="../dem/CDemVRT.cpp" line="123"/>
-        <location filename="../dem/CDemVRT.cpp" line="135"/>
-        <location filename="../dem/CDemVRT.cpp" line="147"/>
+        <location filename="../dem/CDemVRT.cpp" line="59"/>
+        <location filename="../dem/CDemVRT.cpp" line="66"/>
+        <location filename="../dem/CDemVRT.cpp" line="75"/>
+        <location filename="../dem/CDemVRT.cpp" line="82"/>
+        <location filename="../dem/CDemVRT.cpp" line="90"/>
+        <location filename="../dem/CDemVRT.cpp" line="104"/>
+        <location filename="../dem/CDemVRT.cpp" line="136"/>
+        <location filename="../dem/CDemVRT.cpp" line="148"/>
+        <location filename="../dem/CDemVRT.cpp" line="160"/>
         <source>Error...</source>
         <translation>Error...</translation>
     </message>
     <message>
-        <location filename="../dem/CDemVRT.cpp" line="47"/>
+        <location filename="../dem/CDemVRT.cpp" line="60"/>
         <source>File is not UTF-8 encoded and cannot be loaded. Convert it to UTF-8 first:</source>
         <translation>El fitxer no està codificat amb UTF-8, no es pot carregar. Abans de res, convertir-lo a UTF-8:</translation>
     </message>
     <message>
-        <location filename="../dem/CDemVRT.cpp" line="54"/>
+        <location filename="../dem/CDemVRT.cpp" line="67"/>
         <source>Failed to load file:</source>
         <translation>Error en carregar el fitxer:</translation>
     </message>
     <message>
-        <location filename="../dem/CDemVRT.cpp" line="63"/>
+        <location filename="../dem/CDemVRT.cpp" line="76"/>
         <source>File does not exist:</source>
         <translation>El fitxer no existeix:</translation>
     </message>
     <message>
-        <location filename="../dem/CDemVRT.cpp" line="63"/>
+        <location filename="../dem/CDemVRT.cpp" line="76"/>
         <source>referenced by file:</source>
         <translation>referenciat pel fitxer:</translation>
     </message>
     <message>
-        <location filename="../dem/CDemVRT.cpp" line="70"/>
-        <location filename="../dem/CDemVRT.cpp" line="78"/>
+        <location filename="../dem/CDemVRT.cpp" line="83"/>
+        <location filename="../dem/CDemVRT.cpp" line="91"/>
         <source>DEM must have exactly one raster band:</source>
         <translation>El DEM ha de tenir una banda del ràster exacte:</translation>
     </message>
     <message>
-        <location filename="../dem/CDemVRT.cpp" line="92"/>
+        <location filename="../dem/CDemVRT.cpp" line="105"/>
         <source>DEM must have one band with 16bit, 32bit or 64bit numeric data:</source>
         <translation>Les dades DEM han de tenir un ample de banda de 16bit, 32bit o 64bit:</translation>
     </message>
     <message>
-        <location filename="../dem/CDemVRT.cpp" line="124"/>
+        <location filename="../dem/CDemVRT.cpp" line="137"/>
         <source>Failed to create Warp for:</source>
         <translation>Ha fallat la creació de la Deformació de:</translation>
     </message>
     <message>
-        <location filename="../dem/CDemVRT.cpp" line="136"/>
+        <location filename="../dem/CDemVRT.cpp" line="149"/>
         <source>No georeference information found:</source>
         <translation>No s&apos;ha trobat informació de georeferència:</translation>
     </message>
     <message>
-        <location filename="../dem/CDemVRT.cpp" line="148"/>
+        <location filename="../dem/CDemVRT.cpp" line="161"/>
         <source>No pixel-to-map transform found:</source>
         <translation>No s&apos;ha trobat cap transformació de píxel a mapa:</translation>
     </message>
     <message>
-        <location filename="../dem/CDemVRT.cpp" line="562"/>
+        <location filename="../dem/CDemVRT.cpp" line="624"/>
         <source>Ele.</source>
         <translation>Ele.</translation>
     </message>
@@ -701,12 +715,11 @@ Per a resolver aquest conflicte heu de crear i desar una còpia idèntica, forç
 <context>
     <name>CDetailsPrj</name>
     <message>
-        <location filename="../gis/prj/CDetailsPrj.cpp" line="133"/>
         <source>You want to sort waypoints along a track, but you switched off track and waypoint correlation. Do you want to switch it on again?</source>
-        <translation>Voleu ordenar les fites al llarg d&apos;un track, pero la correlació entre track i fita està desactivada. La voleu tornar a activar?</translation>
+        <translation type="vanished">Voleu ordenar les fites al llarg d&apos;un track, pero la correlació entre track i fita està desactivada. La voleu tornar a activar?</translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDetailsPrj.cpp" line="136"/>
+        <location filename="../gis/prj/CDetailsPrj.cpp" line="692"/>
         <source>Correlation...</source>
         <translation>Correlació...</translation>
     </message>
@@ -814,29 +827,29 @@ Per a resolver aquest conflicte heu de crear i desar una còpia idèntica, forç
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDetailsPrj.cpp" line="212"/>
+        <location filename="../gis/prj/CDetailsPrj.cpp" line="285"/>
         <source>Edit name...</source>
         <translation>Edita el nom...</translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDetailsPrj.cpp" line="212"/>
+        <location filename="../gis/prj/CDetailsPrj.cpp" line="285"/>
         <source>Enter new project name.</source>
         <translation>Introdueix el nom del nou projecte.</translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDetailsPrj.cpp" line="219"/>
+        <location filename="../gis/prj/CDetailsPrj.cpp" line="292"/>
         <source>Edit keywords...</source>
         <translation>Edita les paraules clau...</translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDetailsPrj.cpp" line="219"/>
+        <location filename="../gis/prj/CDetailsPrj.cpp" line="292"/>
         <source>Enter keywords.</source>
         <translation> Introduïu les paraules clau.</translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDetailsPrj.cpp" line="268"/>
-        <location filename="../gis/prj/CDetailsPrj.cpp" line="277"/>
-        <location filename="../gis/prj/CDetailsPrj.cpp" line="313"/>
+        <location filename="../gis/prj/CDetailsPrj.cpp" line="341"/>
+        <location filename="../gis/prj/CDetailsPrj.cpp" line="377"/>
+        <location filename="../gis/prj/CDetailsPrj.cpp" line="415"/>
         <source>Print Diary</source>
         <translation>Imprimir Diari</translation>
     </message>
@@ -851,23 +864,94 @@ Per a resolver aquest conflicte heu de crear i desar una còpia idèntica, forç
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDetailsPrj.cpp" line="276"/>
+        <location filename="../gis/prj/CDetailsPrj.cpp" line="376"/>
         <source>Drawing maps...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDetailsPrj.cpp" line="276"/>
+        <location filename="../gis/prj/CDetailsPrj.cpp" line="376"/>
         <source>Cancel</source>
         <translation type="unfinished">Cancel·la</translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDetailsPrj.cpp" line="297"/>
+        <location filename="../gis/prj/CDetailsPrj.cpp" line="399"/>
         <source>Printing...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDetailsPrj.cpp" line="313"/>
+        <location filename="../gis/prj/CDetailsPrj.cpp" line="415"/>
         <source>Failed to print the diary.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gis/prj/CDetailsPrj.cpp" line="498"/>
+        <source>Diary</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gis/prj/CDetailsPrj.cpp" line="501"/>
+        <source>Track summary</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gis/prj/CDetailsPrj.cpp" line="503"/>
+        <source>Roadbook</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gis/prj/CDetailsPrj.cpp" line="504"/>
+        <source>Geocaches</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gis/prj/CDetailsPrj.cpp" line="586"/>
+        <source>Enter a name for the setup.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gis/prj/CDetailsPrj.cpp" line="592"/>
+        <location filename="../gis/prj/CDetailsPrj.cpp" line="645"/>
+        <source>&quot;%1&quot; exists already. Please enter another name.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gis/prj/CDetailsPrj.cpp" line="621"/>
+        <source>Save setup...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gis/prj/CDetailsPrj.cpp" line="628"/>
+        <source>&quot;%1&quot; exists already. Do you want to replace it?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gis/prj/CDetailsPrj.cpp" line="636"/>
+        <source>Rename setup...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gis/prj/CDetailsPrj.cpp" line="662"/>
+        <source>Delete setup...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gis/prj/CDetailsPrj.cpp" line="663"/>
+        <source>Do you want to delete &quot;%1&quot;?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gis/prj/CDetailsPrj.cpp" line="674"/>
+        <source>Reset setup...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gis/prj/CDetailsPrj.cpp" line="675"/>
+        <source>Do you want to reset &quot;%1&quot; to its default?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gis/prj/CDetailsPrj.cpp" line="689"/>
+        <source>The roadbook needs the correlation of tracks and waypoints, which is switched off for this project. Do you want to switch it on again?</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -878,254 +962,285 @@ Per a resolver aquest conflicte heu de crear i desar una còpia idèntica, forç
         <translation type="vanished">&lt;b&gt;Informació del Punt del Track&lt;/b&gt;&lt;br/&gt;Es pot ampliar la descripció dels tracks afegint una curta descripció a cada punt del track. Tots els punts del track amb una descripció s&apos;assenyalaran al track amb vinyetes auto numerade.&lt;br/&gt;Es pot afegir una descripció escollint un punt en la gràfica i prement el botó dret. O bé prement el botó esquerra sobre un punt del track en la vista de mapa.&lt;br/&gt;En posar informació sobre aquest punt apareixerà una taula. Es pot utilitzar per a modificar o esborrar la informació del punt del track.&lt;br/&gt;</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CDetailsTrk.cpp" line="101"/>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="136"/>
         <source>&lt;b&gt;Track Point Information&lt;/b&gt;&lt;br/&gt;Add a short description to a track point: right click on it in the graphs, or left click on it on the map. Points with a description get numbered bullets along the track. Waypoints of the project close to the track are listed as well.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CDetailsTrk.cpp" line="489"/>
         <source>Color</source>
-        <translation>Color</translation>
+        <translation type="vanished">Color</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CDetailsTrk.cpp" line="490"/>
         <source>Activity</source>
-        <translation>Activitat</translation>
+        <translation type="vanished">Activitat</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CDetailsTrk.cpp" line="567"/>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="276"/>
         <source>Set parameters to compute &quot;Energy Use Cycling&quot; for a cycling tour</source>
         <translation>En una sortida en bicicleta estableix els paràmetres per a calcular l&apos;«Energia Utilitzada En Ciclisme» </translation>
     </message>
     <message>
-        <location filename="../gis/trk/CDetailsTrk.cpp" line="573"/>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="279"/>
         <source> - Computation needs valid time, elevation and slope data.</source>
         <translation> - Per al Càlcul fan falta les dades d&apos;hora, altitud i pendent.</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CDetailsTrk.cpp" line="167"/>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="636"/>
         <source>Graph...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CDetailsTrk.cpp" line="163"/>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="639"/>
         <source>Limits...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CDetailsTrk.cpp" line="629"/>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="328"/>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="328"/>
         <source>Distance</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Distància</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CDetailsTrk.cpp" line="630"/>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="329"/>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="329"/>
         <source>Elevation</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Elevació</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CDetailsTrk.cpp" line="631"/>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="330"/>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="330"/>
         <source>Ascent</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Ascens</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CDetailsTrk.cpp" line="632"/>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="331"/>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="331"/>
         <source>Descent</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Descens</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CDetailsTrk.cpp" line="633"/>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="332"/>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="332"/>
         <source>Time</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CDetailsTrk.cpp" line="634"/>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="333"/>
         <source>Moving</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CDetailsTrk.cpp" line="634"/>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="333"/>
         <source>Time moving</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CDetailsTrk.cpp" line="635"/>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="334"/>
         <source>Clock</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CDetailsTrk.cpp" line="635"/>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="334"/>
         <source>Clock time</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CDetailsTrk.cpp" line="636"/>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="335"/>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="335"/>
         <source>Speed</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Velocitat</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CDetailsTrk.cpp" line="637"/>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="336"/>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="336"/>
         <source>Slope</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Pendent</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CDetailsTrk.cpp" line="638"/>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="337"/>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="337"/>
         <source>Surface</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CDetailsTrk.cpp" line="673"/>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="372"/>
         <source>Point %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CDetailsTrk.cpp" line="719"/>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="418"/>
         <source>Date</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CDetailsTrk.cpp" line="723"/>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="422"/>
         <source>Surface class</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CDetailsTrk.cpp" line="724"/>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="423"/>
         <source>Way type</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CDetailsTrk.cpp" line="736"/>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="435"/>
         <source>Index in all points</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CDetailsTrk.cpp" line="745"/>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="444"/>
         <source>Range</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CDetailsTrk.cpp" line="771"/>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="470"/>
         <source>From</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CDetailsTrk.cpp" line="772"/>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="471"/>
         <source>To</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CDetailsTrk.cpp" line="286"/>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="255"/>
         <source>History: %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CDetailsTrk.cpp" line="705"/>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="166"/>
+        <source>All points</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="167"/>
+        <source>Visible</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="168"/>
+        <source>Hidden</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="169"/>
+        <source>Invalid</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="170"/>
+        <source>With description</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="728"/>
         <source>Arrange...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CDetailsTrk.cpp" line="707"/>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="730"/>
         <source>Save</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Desa</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CDetailsTrk.cpp" line="708"/>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="731"/>
         <source>Save as...</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Anomena i desa...</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CDetailsTrk.cpp" line="710"/>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="733"/>
         <source>Rename...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CDetailsTrk.cpp" line="712"/>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="735"/>
         <source>Delete...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CDetailsTrk.cpp" line="714"/>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="737"/>
         <source>Reset...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CDetailsTrk.cpp" line="808"/>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="831"/>
         <source>Select the folder for your scenarios...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CDetailsTrk.cpp" line="827"/>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="850"/>
         <source>Enter a name for the scenario.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CDetailsTrk.cpp" line="851"/>
-        <location filename="../gis/trk/CDetailsTrk.cpp" line="918"/>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="874"/>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="941"/>
         <source>Save scenario...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CDetailsTrk.cpp" line="852"/>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="875"/>
         <source>&quot;%1&quot; exists already. Do you want to replace it?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CDetailsTrk.cpp" line="862"/>
-        <location filename="../gis/trk/CDetailsTrk.cpp" line="873"/>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="885"/>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="896"/>
         <source>Scenario...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CDetailsTrk.cpp" line="863"/>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="886"/>
         <source>Please check if you can write to this folder:
 %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CDetailsTrk.cpp" line="874"/>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="897"/>
         <source>The scenario &quot;%1&quot; of the track &quot;%2&quot; has unsaved changes. Do you want to save them?</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CDetailsTrk.cpp" line="901"/>
-        <location filename="../gis/trk/CDetailsTrk.cpp" line="941"/>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="924"/>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="964"/>
         <source>The scenario could not be saved.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CDetailsTrk.cpp" line="927"/>
-        <location filename="../gis/trk/CDetailsTrk.cpp" line="958"/>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="950"/>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="981"/>
         <source>&quot;%1&quot; exists already. Please enter another name.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CDetailsTrk.cpp" line="950"/>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="973"/>
         <source>Rename scenario...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CDetailsTrk.cpp" line="960"/>
-        <location filename="../gis/trk/CDetailsTrk.cpp" line="974"/>
-        <location filename="../gis/trk/CDetailsTrk.cpp" line="987"/>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="983"/>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="997"/>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="1010"/>
         <source>The scenario could not be changed.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CDetailsTrk.cpp" line="966"/>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="989"/>
         <source>Delete scenario...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CDetailsTrk.cpp" line="967"/>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="990"/>
         <source>Do you want to delete &quot;%1&quot;? Tracks with this scenario will show &quot;%2&quot;.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CDetailsTrk.cpp" line="980"/>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="1003"/>
         <source>Reset scenario...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CDetailsTrk.cpp" line="981"/>
+        <location filename="../gis/trk/CDetailsTrk.cpp" line="1004"/>
         <source>Do you want to reset &quot;%1&quot; to its default?</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1197,7 +1312,7 @@ Per a resolver aquest conflicte heu de crear i desar una còpia idèntica, forç
 <context>
     <name>CDeviceGarmin</name>
     <message>
-        <location filename="../device/CDeviceGarmin.cpp" line="334"/>
+        <location filename="../device/CDeviceGarmin.cpp" line="332"/>
         <source>Picture%1</source>
         <translation>Imatge%1</translation>
     </message>
@@ -1256,155 +1371,181 @@ Per a resolver aquest conflicte heu de crear i desar una còpia idèntica, forç
 <context>
     <name>CDiaryData</name>
     <message>
-        <location filename="../gis/prj/CDiaryData.cpp" line="235"/>
-        <location filename="../gis/prj/CDiaryData.cpp" line="291"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="261"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="273"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="325"/>
         <source>Distance</source>
         <translation type="unfinished">Distància</translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDiaryData.cpp" line="236"/>
-        <location filename="../gis/prj/CDiaryData.cpp" line="291"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="262"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="274"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="325"/>
         <source>Ascent</source>
         <translation type="unfinished">Ascens</translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDiaryData.cpp" line="237"/>
-        <location filename="../gis/prj/CDiaryData.cpp" line="291"/>
-        <location filename="../gis/prj/CDiaryData.cpp" line="346"/>
-        <location filename="../gis/prj/CDiaryData.cpp" line="543"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="263"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="275"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="325"/>
         <source>Descent</source>
         <translation type="unfinished">Descens</translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDiaryData.cpp" line="238"/>
-        <location filename="../gis/prj/CDiaryData.cpp" line="291"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="264"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="278"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="325"/>
         <source>Time moving</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDiaryData.cpp" line="239"/>
-        <location filename="../gis/prj/CDiaryData.cpp" line="291"/>
-        <location filename="../gis/prj/CDiaryData.cpp" line="348"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="265"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="325"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="379"/>
         <source>Time total</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDiaryData.cpp" line="240"/>
-        <location filename="../gis/prj/CDiaryData.cpp" line="292"/>
-        <location filename="../gis/prj/CDiaryData.cpp" line="350"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="266"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="326"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="381"/>
         <source>Speed moving</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDiaryData.cpp" line="241"/>
-        <location filename="../gis/prj/CDiaryData.cpp" line="292"/>
-        <location filename="../gis/prj/CDiaryData.cpp" line="349"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="267"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="326"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="380"/>
         <source>Speed total</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDiaryData.cpp" line="243"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="269"/>
         <source>Description</source>
         <translation type="unfinished">Descripció</translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDiaryData.cpp" line="244"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="270"/>
         <source>Comment</source>
         <translation type="unfinished">Comentari</translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDiaryData.cpp" line="245"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="271"/>
         <source>Links</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDiaryData.cpp" line="246"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="272"/>
         <source>Total</source>
         <translation type="unfinished">Total</translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDiaryData.cpp" line="247"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="280"/>
         <source>1 Track</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDiaryData.cpp" line="247"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="280"/>
         <source>%1 Tracks</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDiaryData.cpp" line="248"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="281"/>
         <source>1 Waypoint</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDiaryData.cpp" line="248"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="281"/>
         <source>%1 Waypoints</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDiaryData.cpp" line="249"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="282"/>
         <source>1 Route</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDiaryData.cpp" line="249"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="282"/>
         <source>%1 Routes</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDiaryData.cpp" line="250"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="283"/>
         <source>1 Area</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDiaryData.cpp" line="250"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="283"/>
         <source>%1 Areas</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDiaryData.cpp" line="251"/>
-        <source>%1 not on any track</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../gis/prj/CDiaryData.cpp" line="252"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="284"/>
         <source>No item matches the filter.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDiaryData.cpp" line="253"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="285"/>
         <source>Waypoint</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDiaryData.cpp" line="254"/>
-        <location filename="../gis/prj/CDiaryData.cpp" line="508"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="547"/>
         <source>Created</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDiaryData.cpp" line="255"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="289"/>
         <source>From Start</source>
         <translation type="unfinished">Des de l&apos;inici</translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDiaryData.cpp" line="255"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="276"/>
+        <source>Elevation</source>
+        <translation type="unfinished">Elevació</translation>
+    </message>
+    <message>
+        <location filename="../gis/prj/CDiaryData.cpp" line="277"/>
+        <source>Size of the area</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gis/prj/CDiaryData.cpp" line="279"/>
+        <source>Estimated time</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gis/prj/CDiaryData.cpp" line="286"/>
+        <source>Geocache description</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gis/prj/CDiaryData.cpp" line="287"/>
+        <source>Hint</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gis/prj/CDiaryData.cpp" line="288"/>
+        <source>Attributes</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gis/prj/CDiaryData.cpp" line="289"/>
         <source>To Next</source>
         <translation type="unfinished">Al Següent</translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDiaryData.cpp" line="255"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="289"/>
         <source>To End</source>
         <translation type="unfinished">Al Final</translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDiaryData.cpp" line="256"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="290"/>
         <source>Show all %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDiaryData.cpp" line="257"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="291"/>
         <source>no keywords</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1419,147 +1560,148 @@ Per a resolver aquest conflicte heu de crear i desar una còpia idèntica, forç
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDiaryData.cpp" line="258"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="293"/>
         <source>Edit name</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDiaryData.cpp" line="259"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="294"/>
         <source>Edit keywords</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDiaryData.cpp" line="260"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="295"/>
         <source>Edit description</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDiaryData.cpp" line="261"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="296"/>
         <source>Edit comment</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDiaryData.cpp" line="262"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="297"/>
         <source>Edit links</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDiaryData.cpp" line="263"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="298"/>
         <source>Edit all details</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDiaryData.cpp" line="264"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="299"/>
         <source>+ Description</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDiaryData.cpp" line="265"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="300"/>
         <source>+ Comment</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDiaryData.cpp" line="266"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="301"/>
         <source>+ Link</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDiaryData.cpp" line="305"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="337"/>
         <source>Rating</source>
         <translation type="unfinished">Valoració</translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDiaryData.cpp" line="309"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="341"/>
         <source>Keywords</source>
         <translation type="unfinished">Paraules clau</translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDiaryData.cpp" line="354"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="386"/>
         <source>Start</source>
         <translation type="unfinished">Inici</translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDiaryData.cpp" line="357"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="389"/>
         <source>End</source>
         <translation type="unfinished">Final</translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDiaryData.cpp" line="359"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="391"/>
         <source>Points</source>
         <translation type="unfinished">Punts</translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDiaryData.cpp" line="363"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="395"/>
         <source>Energy use cycling</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDiaryData.cpp" line="371"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="403"/>
         <source>Invalid elevations!</source>
         <translation type="unfinished">Elevacions invàlides!</translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDiaryData.cpp" line="374"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="406"/>
         <source>Invalid timestamps!</source>
         <translation type="unfinished">Marques horàries invàlides !</translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDiaryData.cpp" line="377"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="409"/>
         <source>Invalid positions!</source>
         <translation type="unfinished">Posicions no vàlides!</translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDiaryData.cpp" line="380"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="412"/>
         <source>Invalid slopes!</source>
         <translation type="unfinished">Pendent incorrecte!</translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDiaryData.cpp" line="394"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="426"/>
         <source>%1 lowest</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDiaryData.cpp" line="394"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="426"/>
         <source>%1 highest</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDiaryData.cpp" line="464"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="503"/>
         <source>Arrival: %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDiaryData.cpp" line="493"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="532"/>
         <source>Proximity</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDiaryData.cpp" line="496"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="540"/>
         <source>Geocache</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDiaryData.cpp" line="504"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="543"/>
         <source>Last found</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDiaryData.cpp" line="512"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="551"/>
         <source>Pictures</source>
         <translation type="unfinished">Imatges</translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDiaryData.cpp" line="547"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="583"/>
         <source>Last time routed</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDiaryData.cpp" line="549"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="585"/>
         <source>Routed with</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/prj/CDiaryData.cpp" line="606"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="645"/>
+        <location filename="../gis/prj/CDiaryData.cpp" line="671"/>
         <source>No activity</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1771,7 +1913,7 @@ Per a resolver aquest conflicte heu de crear i desar una còpia idèntica, forç
 <context>
     <name>CFilterDeleteExtension</name>
     <message>
-        <location filename="../gis/trk/filter/CFilterDeleteExtension.cpp" line="52"/>
+        <location filename="../gis/trk/filter/CFilterDeleteExtension.cpp" line="50"/>
         <source>No extension available</source>
         <translation>No hi ha extensions disponibles</translation>
     </message>
@@ -1779,17 +1921,17 @@ Per a resolver aquest conflicte heu de crear i desar una còpia idèntica, forç
 <context>
     <name>CFilterInterpolateElevation</name>
     <message>
-        <location filename="../gis/trk/filter/CFilterInterpolateElevation.cpp" line="31"/>
+        <location filename="../gis/trk/filter/CFilterInterpolateElevation.cpp" line="29"/>
         <source>coarse</source>
         <translation>ample</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/CFilterInterpolateElevation.cpp" line="32"/>
+        <location filename="../gis/trk/filter/CFilterInterpolateElevation.cpp" line="30"/>
         <source>medium</source>
         <translation>mitjà</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/CFilterInterpolateElevation.cpp" line="33"/>
+        <location filename="../gis/trk/filter/CFilterInterpolateElevation.cpp" line="31"/>
         <source>fine</source>
         <translation>fi</translation>
     </message>
@@ -1797,12 +1939,12 @@ Per a resolver aquest conflicte heu de crear i desar una còpia idèntica, forç
 <context>
     <name>CFilterLoopsCut</name>
     <message>
-        <location filename="../gis/trk/filter/CFilterLoopsCut.cpp" line="56"/>
+        <location filename="../gis/trk/filter/CFilterLoopsCut.cpp" line="54"/>
         <source>Help</source>
         <translation>Ajuda</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/CFilterLoopsCut.cpp" line="57"/>
+        <location filename="../gis/trk/filter/CFilterLoopsCut.cpp" line="55"/>
         <source>Sometimes tracks have loops.
 
 It is often the case for mountain bikes tours where the same fire road is used several times to go back uphill to a high point. Several downhill paths start from this high point and the same fire road is used again and again to go back up. The recorded track is made of several loops. However following a track made of loops on a Garmin device is difficult, as it is impossible to know in what order loops have to be ridden.
@@ -1910,12 +2052,12 @@ L&apos;únic paràmetre d&apos;entrada és la longitud del bucle mínim: així s
 <context>
     <name>CFilterSplitTrack</name>
     <message>
-        <location filename="../gis/trk/filter/CFilterSplitTrack.cpp" line="51"/>
+        <location filename="../gis/trk/filter/CFilterSplitTrack.cpp" line="49"/>
         <source>Help</source>
         <translation>Ajuda</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/CFilterSplitTrack.cpp" line="52"/>
+        <location filename="../gis/trk/filter/CFilterSplitTrack.cpp" line="50"/>
         <source>Sometimes tracks have too many points to be transferred to a gps device.
 
 This filter splits the track into multiple smaller tracks.</source>
@@ -1927,12 +2069,12 @@ Aquest filtre divideix el track en diversos tracks més petits.</translation>
 <context>
     <name>CFilterZeroSpeedDriftCleaner</name>
     <message>
-        <location filename="../gis/trk/filter/CFilterZeroSpeedDriftCleaner.cpp" line="58"/>
+        <location filename="../gis/trk/filter/CFilterZeroSpeedDriftCleaner.cpp" line="56"/>
         <source>Help</source>
         <translation>Ajuda</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/CFilterZeroSpeedDriftCleaner.cpp" line="59"/>
+        <location filename="../gis/trk/filter/CFilterZeroSpeedDriftCleaner.cpp" line="57"/>
         <source>Hide knots in the track:
 
 During a break many GPS devices continue to record. As the GPS accuracy has some variance the result is a cloud of points forming kind of a knot in the track. This leads to accumulated errors in the statistics. That&apos;s why you might want to remove them.
@@ -1964,57 +2106,57 @@ Podeu modificar els dos paràmetres per personalitzar el comportament del filtre
 <context>
     <name>CFit2Project</name>
     <message>
-        <location filename="../gis/fit2/CFit2Project.cpp" line="63"/>
+        <location filename="../gis/fit2/CFit2Project.cpp" line="79"/>
         <source>Failed to load file %1...</source>
         <translation>Error en carregar el fitxer %1...</translation>
     </message>
     <message>
-        <location filename="../gis/fit2/CFit2Project.cpp" line="223"/>
+        <location filename="../gis/fit2/CFit2Project.cpp" line="372"/>
         <source>total elapsed time: %1%2&lt;br/&gt;</source>
         <translation>Temps transcorregut total: %1%2&lt;br/&gt;</translation>
     </message>
     <message>
-        <location filename="../gis/fit2/CFit2Project.cpp" line="233"/>
+        <location filename="../gis/fit2/CFit2Project.cpp" line="382"/>
         <source>total distance: %1%2&lt;br/&gt;</source>
         <translation>Distància total: %1%2&lt;br/&gt;</translation>
     </message>
     <message>
-        <location filename="../gis/fit2/CFit2Project.cpp" line="228"/>
+        <location filename="../gis/fit2/CFit2Project.cpp" line="377"/>
         <source>total timer time: %1%2&lt;br/&gt;</source>
         <translation>Temps total del temporitzador: %1%2&lt;br/&gt;</translation>
     </message>
     <message>
-        <location filename="../gis/fit2/CFit2Project.cpp" line="238"/>
+        <location filename="../gis/fit2/CFit2Project.cpp" line="387"/>
         <source>enhanced max speed: %1%2&lt;br/&gt;</source>
         <translation>Millora de la velocitat màxima: %1%2&lt;br/&gt;</translation>
     </message>
     <message>
-        <location filename="../gis/fit2/CFit2Project.cpp" line="243"/>
+        <location filename="../gis/fit2/CFit2Project.cpp" line="392"/>
         <source>enhanced min altitude: %1%2&lt;br/&gt;</source>
         <translation>Millora de l&apos;altitud mínima: %1%2&lt;br/&gt;</translation>
     </message>
     <message>
-        <location filename="../gis/fit2/CFit2Project.cpp" line="248"/>
+        <location filename="../gis/fit2/CFit2Project.cpp" line="397"/>
         <source>enhanced max altitude: %1%2&lt;br/&gt;</source>
         <translation>Millora de l&apos;altitud màxima: %1%2&lt;br/&gt;</translation>
     </message>
     <message>
-        <location filename="../gis/fit2/CFit2Project.cpp" line="252"/>
+        <location filename="../gis/fit2/CFit2Project.cpp" line="401"/>
         <source>total calories: %1kcal&lt;br/&gt;</source>
         <translation>calories totals: %1kcal&lt;br/&gt;</translation>
     </message>
     <message>
-        <location filename="../gis/fit2/CFit2Project.cpp" line="257"/>
+        <location filename="../gis/fit2/CFit2Project.cpp" line="406"/>
         <source>total ascent: %1%2&lt;br/&gt;</source>
         <translation>ascens total: %1%2&lt;br/&gt;</translation>
     </message>
     <message>
-        <location filename="../gis/fit2/CFit2Project.cpp" line="262"/>
+        <location filename="../gis/fit2/CFit2Project.cpp" line="411"/>
         <source>total descent: %1%2&lt;br/&gt;</source>
         <translation>descens total: %1%2&lt;br/&gt;</translation>
     </message>
     <message>
-        <location filename="../gis/fit2/CFit2Project.cpp" line="266"/>
+        <location filename="../gis/fit2/CFit2Project.cpp" line="415"/>
         <source>number of laps: %1&lt;br/&gt;</source>
         <translation>Nombre de voltes: %1&lt;br/&gt;</translation>
     </message>
@@ -2363,76 +2505,81 @@ Podeu modificar els dos paràmetres per personalitzar el comportament del filtre
 <context>
     <name>CGeoSearch</name>
     <message>
-        <location filename="../gis/search/CGeoSearch.cpp" line="109"/>
+        <location filename="../gis/search/CGeoSearch.cpp" line="111"/>
         <source>Select Service</source>
         <translation>Seleccionar el Servei</translation>
     </message>
     <message>
-        <location filename="../gis/search/CGeoSearch.cpp" line="66"/>
-        <location filename="../gis/search/CGeoSearch.cpp" line="114"/>
+        <location filename="../gis/search/CGeoSearch.cpp" line="68"/>
+        <location filename="../gis/search/CGeoSearch.cpp" line="116"/>
         <source>OSM Nominatim</source>
         <translation>OSM Nominatim</translation>
     </message>
     <message>
-        <location filename="../gis/search/CGeoSearch.cpp" line="62"/>
-        <location filename="../gis/search/CGeoSearch.cpp" line="116"/>
+        <location filename="../gis/search/CGeoSearch.cpp" line="64"/>
+        <location filename="../gis/search/CGeoSearch.cpp" line="118"/>
         <source>Geonames Places</source>
         <translation>Geonames Llocs</translation>
     </message>
     <message>
-        <location filename="../gis/search/CGeoSearch.cpp" line="64"/>
-        <location filename="../gis/search/CGeoSearch.cpp" line="118"/>
+        <location filename="../gis/search/CGeoSearch.cpp" line="66"/>
+        <location filename="../gis/search/CGeoSearch.cpp" line="120"/>
         <source>Geonames Address</source>
         <translation>Geonames Adreces</translation>
     </message>
     <message>
-        <location filename="../gis/search/CGeoSearch.cpp" line="68"/>
-        <location filename="../gis/search/CGeoSearch.cpp" line="119"/>
+        <location filename="../gis/search/CGeoSearch.cpp" line="70"/>
+        <location filename="../gis/search/CGeoSearch.cpp" line="121"/>
         <source>Google</source>
         <translation>Google</translation>
     </message>
     <message>
-        <location filename="../gis/search/CGeoSearch.cpp" line="122"/>
+        <location filename="../gis/search/CGeoSearch.cpp" line="124"/>
+        <source>Geoposition</source>
+        <translation>Geoposició</translation>
+    </message>
+    <message>
+        <location filename="../gis/search/CGeoSearch.cpp" line="128"/>
         <source>Accumulative Results</source>
         <translation>Resultats Acumulats</translation>
     </message>
     <message>
-        <location filename="../gis/search/CGeoSearch.cpp" line="128"/>
+        <location filename="../gis/search/CGeoSearch.cpp" line="134"/>
         <source>Reset Results</source>
         <translation>Reinicia Resultats</translation>
     </message>
     <message>
-        <location filename="../gis/search/CGeoSearch.cpp" line="135"/>
+        <location filename="../gis/search/CGeoSearch.cpp" line="141"/>
         <source>Configure Services</source>
         <translation>Configurar Serveis</translation>
     </message>
     <message>
-        <location filename="../gis/search/CGeoSearch.cpp" line="137"/>
+        <location filename="../gis/search/CGeoSearch.cpp" line="143"/>
         <source>configure providers of geocoding search services</source>
         <translation>configurar els proveïdors dels serveis de cerca geocoding</translation>
     </message>
     <message>
-        <location filename="../gis/search/CGeoSearch.cpp" line="186"/>
+        <location filename="../gis/search/CGeoSearch.cpp" line="192"/>
         <source>no service configured - please click setup-icon in search-field</source>
         <translation>No hi ha cap servei configurat - si us plau, feu clic a la icona de configuració en el camp de cerca</translation>
     </message>
     <message>
-        <location filename="../gis/search/CGeoSearch.cpp" line="263"/>
+        <location filename="../gis/search/CGeoSearch.cpp" line="269"/>
         <source>unexpected service-identifier %1</source>
         <translation>identificador de servei inesperat %1</translation>
     </message>
     <message>
-        <location filename="../gis/search/CGeoSearch.cpp" line="360"/>
-        <location filename="../gis/search/CGeoSearch.cpp" line="405"/>
-        <location filename="../gis/search/CGeoSearch.cpp" line="473"/>
-        <location filename="../gis/search/CGeoSearch.cpp" line="597"/>
+        <location filename="../gis/search/CGeoSearch.cpp" line="366"/>
+        <location filename="../gis/search/CGeoSearch.cpp" line="411"/>
+        <location filename="../gis/search/CGeoSearch.cpp" line="479"/>
+        <location filename="../gis/search/CGeoSearch.cpp" line="603"/>
         <source>Unknown response</source>
         <translation>Resposta desconeguda</translation>
     </message>
     <message>
-        <location filename="../gis/search/CGeoSearch.cpp" line="367"/>
-        <location filename="../gis/search/CGeoSearch.cpp" line="412"/>
-        <location filename="../gis/search/CGeoSearch.cpp" line="480"/>
+        <location filename="../gis/search/CGeoSearch.cpp" line="373"/>
+        <location filename="../gis/search/CGeoSearch.cpp" line="418"/>
+        <location filename="../gis/search/CGeoSearch.cpp" line="486"/>
         <source>Error: </source>
         <translation>Error: </translation>
     </message>
@@ -2440,12 +2587,12 @@ Podeu modificar els dos paràmetres per personalitzar el comportament del filtre
 <context>
     <name>CGeoSearchWeb</name>
     <message>
-        <location filename="../gis/search/CGeoSearchWeb.cpp" line="113"/>
+        <location filename="../gis/search/CGeoSearchWeb.cpp" line="114"/>
         <source>Search Web for Position</source>
         <translation>Cerca la Posició a la Web</translation>
     </message>
     <message>
-        <location filename="../gis/search/CGeoSearchWeb.cpp" line="127"/>
+        <location filename="../gis/search/CGeoSearchWeb.cpp" line="128"/>
         <source>Configure Services</source>
         <translation>Configurar Serveis</translation>
     </message>
@@ -2496,22 +2643,22 @@ Podeu modificar els dos paràmetres per personalitzar el comportament del filtre
 <context>
     <name>CGisItemOvlArea</name>
     <message>
-        <location filename="../gis/ovl/CGisItemOvlArea.h" line="101"/>
+        <location filename="../gis/ovl/CGisItemOvlArea.h" line="103"/>
         <source>thin</source>
         <translation>prim</translation>
     </message>
     <message>
-        <location filename="../gis/ovl/CGisItemOvlArea.h" line="101"/>
+        <location filename="../gis/ovl/CGisItemOvlArea.h" line="103"/>
         <source>normal</source>
         <translation>normal</translation>
     </message>
     <message>
-        <location filename="../gis/ovl/CGisItemOvlArea.h" line="101"/>
+        <location filename="../gis/ovl/CGisItemOvlArea.h" line="103"/>
         <source>wide</source>
         <translation>ample</translation>
     </message>
     <message>
-        <location filename="../gis/ovl/CGisItemOvlArea.h" line="101"/>
+        <location filename="../gis/ovl/CGisItemOvlArea.h" line="103"/>
         <source>strong</source>
         <translation>fort</translation>
     </message>
@@ -2526,52 +2673,52 @@ Podeu modificar els dos paràmetres per personalitzar el comportament del filtre
         <translation>Àrea: %1%2</translation>
     </message>
     <message>
-        <location filename="../gis/ovl/CGisItemOvlArea.cpp" line="411"/>
+        <location filename="../gis/ovl/CGisItemOvlArea.cpp" line="408"/>
         <source>Changed area shape.</source>
         <translation>Forma de l&apos;àrea canviada.</translation>
     </message>
     <message>
-        <location filename="../gis/ovl/CGisItemOvlArea.cpp" line="418"/>
+        <location filename="../gis/ovl/CGisItemOvlArea.cpp" line="415"/>
         <source>Changed name.</source>
         <translation>Nom canviat.</translation>
     </message>
     <message>
-        <location filename="../gis/ovl/CGisItemOvlArea.cpp" line="423"/>
+        <location filename="../gis/ovl/CGisItemOvlArea.cpp" line="420"/>
         <source>Changed border width.</source>
         <translation>Amplada del contorn canviada.</translation>
     </message>
     <message>
-        <location filename="../gis/ovl/CGisItemOvlArea.cpp" line="428"/>
+        <location filename="../gis/ovl/CGisItemOvlArea.cpp" line="425"/>
         <source>Changed fill pattern.</source>
         <translation>Patró d&apos;emplenar canviat.</translation>
     </message>
     <message>
-        <location filename="../gis/ovl/CGisItemOvlArea.cpp" line="433"/>
+        <location filename="../gis/ovl/CGisItemOvlArea.cpp" line="430"/>
         <source>Changed opacity.</source>
         <translation>Opacitat canviada.</translation>
     </message>
     <message>
-        <location filename="../gis/ovl/CGisItemOvlArea.cpp" line="438"/>
+        <location filename="../gis/ovl/CGisItemOvlArea.cpp" line="435"/>
         <source>Changed comment.</source>
         <translation>Comentari canviat.</translation>
     </message>
     <message>
-        <location filename="../gis/ovl/CGisItemOvlArea.cpp" line="443"/>
+        <location filename="../gis/ovl/CGisItemOvlArea.cpp" line="440"/>
         <source>Changed description.</source>
         <translation>Descripció canviada.</translation>
     </message>
     <message>
-        <location filename="../gis/ovl/CGisItemOvlArea.cpp" line="448"/>
+        <location filename="../gis/ovl/CGisItemOvlArea.cpp" line="445"/>
         <source>Changed links</source>
         <translation>Enllaços canviats</translation>
     </message>
     <message>
-        <location filename="../gis/ovl/CGisItemOvlArea.cpp" line="456"/>
+        <location filename="../gis/ovl/CGisItemOvlArea.cpp" line="453"/>
         <source>Changed color</source>
         <translation>Color canviat</translation>
     </message>
     <message>
-        <location filename="../gis/ovl/CGisItemOvlArea.cpp" line="524"/>
+        <location filename="../gis/ovl/CGisItemOvlArea.cpp" line="521"/>
         <source>area</source>
         <translation>àrea</translation>
     </message>
@@ -2584,179 +2731,184 @@ Podeu modificar els dos paràmetres per personalitzar el comportament del filtre
         <translation>_Clona</translation>
     </message>
     <message>
-        <location filename="../gis/rte/CGisItemRte.cpp" line="245"/>
-        <location filename="../gis/rte/CGisItemRte.cpp" line="1071"/>
+        <location filename="../gis/rte/CGisItemRte.cpp" line="247"/>
+        <location filename="../gis/rte/CGisItemRte.cpp" line="1093"/>
         <source>route</source>
         <translation>itinerari</translation>
     </message>
     <message>
-        <location filename="../gis/rte/CGisItemRte.cpp" line="284"/>
+        <location filename="../gis/rte/CGisItemRte.cpp" line="286"/>
         <source>track</source>
         <translation>track</translation>
     </message>
     <message>
-        <location filename="../gis/rte/CGisItemRte.cpp" line="304"/>
+        <location filename="../gis/rte/CGisItemRte.cpp" line="306"/>
         <source>Changed name.</source>
         <translation>Nom canviat.</translation>
     </message>
     <message>
-        <location filename="../gis/rte/CGisItemRte.cpp" line="309"/>
+        <location filename="../gis/rte/CGisItemRte.cpp" line="311"/>
         <source>Changed comment</source>
         <translation>Comentari canviat</translation>
     </message>
     <message>
-        <location filename="../gis/rte/CGisItemRte.cpp" line="314"/>
+        <location filename="../gis/rte/CGisItemRte.cpp" line="316"/>
         <source>Changed description</source>
         <translation>Descripció canviada</translation>
     </message>
     <message>
-        <location filename="../gis/rte/CGisItemRte.cpp" line="319"/>
+        <location filename="../gis/rte/CGisItemRte.cpp" line="321"/>
         <source>Changed links</source>
         <translation>Enllaços canviats</translation>
     </message>
     <message>
-        <location filename="../gis/rte/CGisItemRte.cpp" line="332"/>
+        <location filename="../gis/rte/CGisItemRte.cpp" line="334"/>
         <source>Length: %1%2</source>
         <translation>Llargada: %1%2</translation>
     </message>
     <message>
-        <location filename="../gis/rte/CGisItemRte.cpp" line="340"/>
-        <location filename="../gis/rte/CGisItemRte.cpp" line="558"/>
+        <location filename="../gis/rte/CGisItemRte.cpp" line="342"/>
+        <location filename="../gis/rte/CGisItemRte.cpp" line="580"/>
         <source>Time: %1%2</source>
         <translation>Temps: %1%2</translation>
     </message>
     <message>
-        <location filename="../gis/rte/CGisItemRte.cpp" line="560"/>
+        <location filename="../gis/rte/CGisItemRte.cpp" line="417"/>
+        <source>Routed %1 with %2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gis/rte/CGisItemRte.cpp" line="582"/>
         <source>Distance: %1%2</source>
         <translation>Distància: %1%2</translation>
     </message>
     <message>
-        <location filename="../gis/rte/CGisItemRte.cpp" line="919"/>
+        <location filename="../gis/rte/CGisItemRte.cpp" line="941"/>
         <source>Go straight</source>
         <translation>Segueix recte</translation>
     </message>
     <message>
-        <location filename="../gis/rte/CGisItemRte.cpp" line="922"/>
+        <location filename="../gis/rte/CGisItemRte.cpp" line="944"/>
         <source>Turn left</source>
         <translation>Gira a l&apos;esquerra</translation>
     </message>
     <message>
-        <location filename="../gis/rte/CGisItemRte.cpp" line="925"/>
+        <location filename="../gis/rte/CGisItemRte.cpp" line="947"/>
         <source>Turn slightly left</source>
         <translation>Gira lleugerament a l&apos;esquerra</translation>
     </message>
     <message>
-        <location filename="../gis/rte/CGisItemRte.cpp" line="928"/>
+        <location filename="../gis/rte/CGisItemRte.cpp" line="950"/>
         <source>Turn sharply left</source>
         <translation>Fes un gir tancat a l&apos;esquerra</translation>
     </message>
     <message>
-        <location filename="../gis/rte/CGisItemRte.cpp" line="931"/>
+        <location filename="../gis/rte/CGisItemRte.cpp" line="953"/>
         <source>Turn right</source>
         <translation>Gira a la dreta</translation>
     </message>
     <message>
-        <location filename="../gis/rte/CGisItemRte.cpp" line="934"/>
+        <location filename="../gis/rte/CGisItemRte.cpp" line="956"/>
         <source>Turn slightly right</source>
         <translation>Gira lleugerament a la dreta</translation>
     </message>
     <message>
-        <location filename="../gis/rte/CGisItemRte.cpp" line="937"/>
+        <location filename="../gis/rte/CGisItemRte.cpp" line="959"/>
         <source>Turn sharply right</source>
         <translation>Fes un gir tancat a la dreta</translation>
     </message>
     <message>
-        <location filename="../gis/rte/CGisItemRte.cpp" line="940"/>
+        <location filename="../gis/rte/CGisItemRte.cpp" line="962"/>
         <source>Keep left</source>
         <translation>Manteniu-vos a l&apos;esquerra</translation>
     </message>
     <message>
-        <location filename="../gis/rte/CGisItemRte.cpp" line="943"/>
+        <location filename="../gis/rte/CGisItemRte.cpp" line="965"/>
         <source>Keep right</source>
         <translation>Manteniu-vos a la dreta</translation>
     </message>
     <message>
-        <location filename="../gis/rte/CGisItemRte.cpp" line="946"/>
+        <location filename="../gis/rte/CGisItemRte.cpp" line="968"/>
         <source>U-turn left</source>
         <translation>Canvia de sentit cap a l&apos;esquerra</translation>
     </message>
     <message>
-        <location filename="../gis/rte/CGisItemRte.cpp" line="949"/>
+        <location filename="../gis/rte/CGisItemRte.cpp" line="971"/>
         <source>U-turn</source>
         <translation>Canvia de sentit</translation>
     </message>
     <message>
-        <location filename="../gis/rte/CGisItemRte.cpp" line="952"/>
+        <location filename="../gis/rte/CGisItemRte.cpp" line="974"/>
         <source>U-turn right</source>
         <translation>Canvia de sentit cap a la dreta</translation>
     </message>
     <message>
-        <location filename="../gis/rte/CGisItemRte.cpp" line="955"/>
+        <location filename="../gis/rte/CGisItemRte.cpp" line="977"/>
         <source>Roundabout exit %1</source>
         <translation>Sortida %1 de la rotonda</translation>
     </message>
     <message>
-        <location filename="../gis/rte/CGisItemRte.cpp" line="958"/>
+        <location filename="../gis/rte/CGisItemRte.cpp" line="980"/>
         <source>Roundabout left exit %1</source>
         <translation>Sortida %1 esquerra de la rotonda</translation>
     </message>
     <message>
-        <location filename="../gis/rte/CGisItemRte.cpp" line="961"/>
+        <location filename="../gis/rte/CGisItemRte.cpp" line="983"/>
         <source>Exit left</source>
         <translation>Sortida a l&apos;esquerra</translation>
     </message>
     <message>
-        <location filename="../gis/rte/CGisItemRte.cpp" line="964"/>
+        <location filename="../gis/rte/CGisItemRte.cpp" line="986"/>
         <source>Exit right</source>
         <translation>Sortida a la dreta</translation>
     </message>
     <message>
-        <location filename="../gis/rte/CGisItemRte.cpp" line="966"/>
+        <location filename="../gis/rte/CGisItemRte.cpp" line="988"/>
         <source>Start</source>
         <translation>Inici</translation>
     </message>
     <message>
-        <location filename="../gis/rte/CGisItemRte.cpp" line="968"/>
+        <location filename="../gis/rte/CGisItemRte.cpp" line="990"/>
         <source>Destination</source>
         <translation> Destinació</translation>
     </message>
     <message>
-        <location filename="../gis/rte/CGisItemRte.cpp" line="972"/>
+        <location filename="../gis/rte/CGisItemRte.cpp" line="994"/>
         <source>, %1 degrees</source>
         <translation>, %1 graus</translation>
     </message>
     <message>
-        <location filename="../gis/rte/CGisItemRte.cpp" line="985"/>
+        <location filename="../gis/rte/CGisItemRte.cpp" line="1007"/>
         <source>Follow the route for %1%2 or %3%4</source>
         <translation>Seguir la ruta per %1%2 o per %3%4</translation>
     </message>
     <message>
-        <location filename="../gis/rte/CGisItemRte.cpp" line="334"/>
+        <location filename="../gis/rte/CGisItemRte.cpp" line="336"/>
         <source>Length: -</source>
         <translation>Llargada: -</translation>
     </message>
     <message>
-        <location filename="../gis/rte/CGisItemRte.cpp" line="342"/>
+        <location filename="../gis/rte/CGisItemRte.cpp" line="344"/>
         <source>Time: -</source>
         <translation>Temps: -</translation>
     </message>
     <message>
-        <location filename="../gis/rte/CGisItemRte.cpp" line="351"/>
+        <location filename="../gis/rte/CGisItemRte.cpp" line="353"/>
         <source>%1%2 %3, %4%5 %6</source>
         <translation>%1%2 %3, %4%5 %6</translation>
     </message>
     <message>
-        <location filename="../gis/rte/CGisItemRte.cpp" line="356"/>
+        <location filename="../gis/rte/CGisItemRte.cpp" line="358"/>
         <source>Last time routed:&lt;br/&gt;%1</source>
         <translation>Enrutat per darrera vegada :&lt;br/&gt;%1</translation>
     </message>
     <message>
-        <location filename="../gis/rte/CGisItemRte.cpp" line="359"/>
+        <location filename="../gis/rte/CGisItemRte.cpp" line="361"/>
         <source>with %1</source>
         <translation>amb %1</translation>
     </message>
     <message>
-        <location filename="../gis/rte/CGisItemRte.cpp" line="664"/>
+        <location filename="../gis/rte/CGisItemRte.cpp" line="686"/>
         <source>Changed route points.</source>
         <translation>Punts de la ruta canviats.</translation>
     </message>
@@ -2790,134 +2942,132 @@ Podeu modificar els dos paràmetres per personalitzar el comportament del filtre
         <translation>Error en llegir les dades.</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CGisItemTrk.cpp" line="187"/>
+        <location filename="../gis/trk/CGisItemTrk.cpp" line="189"/>
         <source>_Clone</source>
         <translation>_Clona</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CGisItemTrk.cpp" line="333"/>
+        <location filename="../gis/trk/CGisItemTrk.cpp" line="335"/>
         <source>Changed trackpoints, sacrificed all previous data.</source>
         <translation>Punts del track canviats, les dades antigues s&apos;han perdut.</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CGisItemTrk.cpp" line="449"/>
+        <location filename="../gis/trk/CGisItemTrk.cpp" line="525"/>
         <source>Time: %1%2, Speed: %3%4</source>
         <translation>Temps: %1%2, Velocitat: %3%4</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CGisItemTrk.cpp" line="451"/>
+        <location filename="../gis/trk/CGisItemTrk.cpp" line="527"/>
         <source>Time: -, Speed: -</source>
         <translation>Temps: -, Velocitat: -</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CGisItemTrk.cpp" line="458"/>
+        <location filename="../gis/trk/CGisItemTrk.cpp" line="534"/>
         <source>Moving: %1%2, Speed: %3%4</source>
         <translation>Moviment: %1%2, Velocitat: %3%4</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CGisItemTrk.cpp" line="460"/>
+        <location filename="../gis/trk/CGisItemTrk.cpp" line="536"/>
         <source>Moving: -, Speed: -</source>
         <translation>Moviment: -, Velocitat: -</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CGisItemTrk.cpp" line="483"/>
+        <location filename="../gis/trk/CGisItemTrk.cpp" line="558"/>
         <source>Points: %1 (%2)</source>
         <translation>Punts: %1 (%2)</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CGisItemTrk.cpp" line="487"/>
+        <location filename="../gis/trk/CGisItemTrk.cpp" line="562"/>
         <source>Energy Use Cycling: %L1</source>
         <translation>Energia Utilitzada En Ciclisme: %L1</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CGisItemTrk.cpp" line="492"/>
+        <location filename="../gis/trk/CGisItemTrk.cpp" line="660"/>
         <source>Invalid elevations!</source>
         <translation>Elevacions invàlides!</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CGisItemTrk.cpp" line="497"/>
+        <location filename="../gis/trk/CGisItemTrk.cpp" line="661"/>
         <source>Invalid timestamps!</source>
         <translation>Marques horàries invàlides !</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CGisItemTrk.cpp" line="502"/>
+        <location filename="../gis/trk/CGisItemTrk.cpp" line="662"/>
         <source>Invalid positions!</source>
         <translation>Posicions no vàlides!</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CGisItemTrk.cpp" line="514"/>
+        <location filename="../gis/trk/CGisItemTrk.cpp" line="571"/>
         <source>Activities: %1</source>
         <translation>Activitats: %1</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CGisItemTrk.cpp" line="628"/>
+        <location filename="../gis/trk/CGisItemTrk.cpp" line="718"/>
         <source>Index: %1</source>
         <translation>Index: %1</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CGisItemTrk.cpp" line="630"/>
+        <location filename="../gis/trk/CGisItemTrk.cpp" line="720"/>
         <source>Index: visible %1, total %2</source>
         <translation>Índex: visible %1, total %2</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CGisItemTrk.cpp" line="682"/>
+        <location filename="../gis/trk/CGisItemTrk.cpp" line="728"/>
         <source>Ele.</source>
         <translation>Ele.</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CGisItemTrk.cpp" line="685"/>
+        <location filename="../gis/trk/CGisItemTrk.cpp" line="731"/>
         <source>Slope</source>
         <translation>Pendent</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CGisItemTrk.cpp" line="689"/>
+        <location filename="../gis/trk/CGisItemTrk.cpp" line="735"/>
         <source>Speed</source>
         <translation>Velocitat</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CGisItemTrk.cpp" line="693"/>
+        <location filename="../gis/trk/CGisItemTrk.cpp" line="739"/>
         <source>Surface</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CGisItemTrk.cpp" line="728"/>
+        <location filename="../gis/trk/CGisItemTrk.cpp" line="774"/>
         <source>Info</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Info</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CGisItemTrk.cpp" line="677"/>
+        <location filename="../gis/trk/CGisItemTrk.cpp" line="765"/>
         <source>... and %1 tags not displayed</source>
         <translation>... i no es mostren %1 etiquetes</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CGisItemTrk.cpp" line="1361"/>
-        <location filename="../gis/trk/CGisItemTrk.cpp" line="1372"/>
-        <location filename="../gis/trk/CGisItemTrk.cpp" line="1452"/>
-        <location filename="../gis/trk/CGisItemTrk.cpp" line="1492"/>
-        <location filename="../gis/trk/CGisItemTrk.cpp" line="1652"/>
-        <location filename="../gis/trk/CGisItemTrk.cpp" line="2948"/>
+        <location filename="../gis/trk/CGisItemTrk.cpp" line="1524"/>
+        <location filename="../gis/trk/CGisItemTrk.cpp" line="1535"/>
+        <location filename="../gis/trk/CGisItemTrk.cpp" line="1615"/>
+        <location filename="../gis/trk/CGisItemTrk.cpp" line="1655"/>
+        <location filename="../gis/trk/CGisItemTrk.cpp" line="1815"/>
+        <location filename="../gis/trk/CGisItemTrk.cpp" line="3277"/>
         <source>track</source>
         <translation>track</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CGisItemTrk.cpp" line="1576"/>
+        <location filename="../gis/trk/CGisItemTrk.cpp" line="1739"/>
         <source>Hide point %1.</source>
         <translation>Amagar punt %1.</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CGisItemTrk.cpp" line="1578"/>
+        <location filename="../gis/trk/CGisItemTrk.cpp" line="1741"/>
         <source>Hide points %1..%2.</source>
         <translation>Amagar punts %1..%2.</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CGisItemTrk.cpp" line="377"/>
-        <location filename="../gis/trk/CGisItemTrk.cpp" line="1833"/>
+        <location filename="../gis/trk/CGisItemTrk.cpp" line="399"/>
         <source>min.</source>
         <translation>mín.</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CGisItemTrk.cpp" line="377"/>
-        <location filename="../gis/trk/CGisItemTrk.cpp" line="1833"/>
+        <location filename="../gis/trk/CGisItemTrk.cpp" line="399"/>
         <source>max.</source>
         <translation>màx.</translation>
     </message>
@@ -2932,132 +3082,145 @@ Podeu modificar els dos paràmetres per personalitzar el comportament del filtre
         <translation>màx</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CGisItemTrk.cpp" line="434"/>
+        <location filename="../gis/trk/CGisItemTrk.cpp" line="510"/>
         <source>Length: %1%2</source>
         <translation>Llargada: %1%2</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CGisItemTrk.cpp" line="467"/>
+        <location filename="../gis/trk/CGisItemTrk.cpp" line="542"/>
+        <location filename="../gis/trk/CGisItemTrk.cpp" line="641"/>
         <source>Start</source>
         <translation>Inici</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CGisItemTrk.cpp" line="475"/>
+        <location filename="../gis/trk/CGisItemTrk.cpp" line="550"/>
+        <location filename="../gis/trk/CGisItemTrk.cpp" line="642"/>
         <source>End</source>
         <translation>Final</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CGisItemTrk.cpp" line="507"/>
+        <location filename="../gis/trk/CGisItemTrk.cpp" line="663"/>
         <source>Invalid slopes!</source>
         <translation>Pendent incorrecte!</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CGisItemTrk.cpp" line="581"/>
+        <location filename="../gis/trk/CGisItemTrk.cpp" line="626"/>
         <source>Length</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CGisItemTrk.cpp" line="592"/>
+        <location filename="../gis/trk/CGisItemTrk.cpp" line="637"/>
         <source>Time</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CGisItemTrk.cpp" line="593"/>
+        <location filename="../gis/trk/CGisItemTrk.cpp" line="638"/>
         <source>Moving</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CGisItemTrk.cpp" line="607"/>
+        <location filename="../gis/trk/CGisItemTrk.cpp" line="643"/>
         <source>Points</source>
         <translation type="unfinished">Punts</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CGisItemTrk.cpp" line="607"/>
+        <location filename="../gis/trk/CGisItemTrk.cpp" line="464"/>
+        <location filename="../gis/trk/CGisItemTrk.cpp" line="643"/>
         <source>%1 of %2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CGisItemTrk.cpp" line="611"/>
+        <location filename="../gis/trk/CGisItemTrk.cpp" line="438"/>
+        <source>moving, %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gis/trk/CGisItemTrk.cpp" line="462"/>
+        <source>Points: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gis/trk/CGisItemTrk.cpp" line="647"/>
         <source>Energy</source>
         <translation type="unfinished">Energia</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CGisItemTrk.cpp" line="1408"/>
+        <location filename="../gis/trk/CGisItemTrk.cpp" line="1571"/>
         <source>Permanently removed points %1..%2</source>
         <translation>S&apos;han suprimit definitivament els punts %1..%2</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CGisItemTrk.cpp" line="1419"/>
+        <location filename="../gis/trk/CGisItemTrk.cpp" line="1582"/>
         <source>Track Point Info...</source>
         <translation>Info del Punt del Track...</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CGisItemTrk.cpp" line="1420"/>
+        <location filename="../gis/trk/CGisItemTrk.cpp" line="1583"/>
         <source>Enter some text to be attached to this track point:</source>
         <translation>Introduïr un text associat a aquest punt del track:</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CGisItemTrk.cpp" line="1427"/>
+        <location filename="../gis/trk/CGisItemTrk.cpp" line="1590"/>
         <source>Add track point desc.: %1</source>
         <translation>Afegit un punt al track desc.: %1</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CGisItemTrk.cpp" line="1435"/>
+        <location filename="../gis/trk/CGisItemTrk.cpp" line="1598"/>
         <source>Changed track point desc.: %1</source>
         <translation>Cambiat un punt al track desc.: %1</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CGisItemTrk.cpp" line="1443"/>
+        <location filename="../gis/trk/CGisItemTrk.cpp" line="1606"/>
         <source>Removed track point desc.</source>
         <translation>Suprimit un punt al track desc.</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CGisItemTrk.cpp" line="1614"/>
+        <location filename="../gis/trk/CGisItemTrk.cpp" line="1777"/>
         <source>Delete point %1.</source>
         <translation>Suprimeix el punt %1.</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CGisItemTrk.cpp" line="1616"/>
+        <location filename="../gis/trk/CGisItemTrk.cpp" line="1779"/>
         <source>Delete points %1..%2.</source>
         <translation>Suprimeix els punts %1..%2.</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CGisItemTrk.cpp" line="1639"/>
+        <location filename="../gis/trk/CGisItemTrk.cpp" line="1802"/>
         <source>Show points.</source>
         <translation>Mostrar els punts.</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CGisItemTrk.cpp" line="2335"/>
+        <location filename="../gis/trk/CGisItemTrk.cpp" line="2614"/>
         <source>Changed name</source>
         <translation>Nom canviat</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CGisItemTrk.cpp" line="2340"/>
+        <location filename="../gis/trk/CGisItemTrk.cpp" line="2619"/>
         <source>Changed comment</source>
         <translation>Comentari canviat</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CGisItemTrk.cpp" line="2345"/>
+        <location filename="../gis/trk/CGisItemTrk.cpp" line="2624"/>
         <source>Changed description</source>
         <translation>Descripció canviada</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CGisItemTrk.cpp" line="2350"/>
+        <location filename="../gis/trk/CGisItemTrk.cpp" line="2629"/>
         <source>Changed links</source>
         <translation>Enllaços canviats</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CGisItemTrk.cpp" line="2358"/>
+        <location filename="../gis/trk/CGisItemTrk.cpp" line="2637"/>
         <source>Changed elevation of point %1 to %2 %3</source>
         <translation>Elevació dels punts %1 to %2 %3 canviada</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CGisItemTrk.cpp" line="2381"/>
+        <location filename="../gis/trk/CGisItemTrk.cpp" line="2660"/>
         <source>Changed activity to &apos;%1&apos; for complete track.</source>
         <translation>Activitat de tot el track canviada a &apos;%1&apos;.</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CGisItemTrk.cpp" line="2407"/>
+        <location filename="../gis/trk/CGisItemTrk.cpp" line="2686"/>
         <source>Changed activity to &apos;%1&apos; for range(%2..%3).</source>
         <translation>Activitat del rang(%2..%3) canviada a &apos;%1&apos;.</translation>
     </message>
@@ -3203,431 +3366,447 @@ Podeu modificar els dos paràmetres per personalitzar el comportament del filtre
     </message>
     <message>
         <location filename="../gis/wpt/CGisItemWpt.cpp" line="333"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="413"/>
         <source>Last found: %1</source>
         <translation>Darrer trobat: %1</translation>
     </message>
     <message>
         <location filename="../gis/wpt/CGisItemWpt.cpp" line="341"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="417"/>
         <source>Project created: %1</source>
         <translation>S&apos;ha creat el projecte: %1</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="375"/>
         <source>Created: %1</source>
-        <translation>Creat: %1</translation>
+        <translation type="vanished">Creat: %1</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="439"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="381"/>
+        <source>proximity</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="389"/>
+        <source>elevation</source>
+        <translation type="unfinished">elevació</translation>
+    </message>
+    <message>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="406"/>
+        <source>Log geocache</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="463"/>
         <source>Changed name</source>
         <translation>Nom canviat</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="446"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="470"/>
         <source>Changed position</source>
         <translation>Posició canviada</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="451"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="475"/>
         <source>Changed elevation</source>
         <translation>Elevació canviada</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="458"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="482"/>
         <source>Removed proximity</source>
         <translation>Proximitat eliminada</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="461"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="485"/>
         <source>Changed proximity</source>
         <translation>Proximitat canviada</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="479"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="503"/>
         <source>Changed icon</source>
         <translation>Icona canviada</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="484"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="508"/>
         <source>Changed comment</source>
         <translation>Comentari canviat</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="489"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="513"/>
         <source>Changed description</source>
         <translation>Descripció canviada</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="494"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="518"/>
         <source>Changed links</source>
         <translation>Enllaços canviats</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="499"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="523"/>
         <source>Changed images</source>
         <translation>Imatges canviades</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="506"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="530"/>
         <source>Add image</source>
         <translation>Afegir imatge</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="514"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="538"/>
         <source>Changed timestamp</source>
         <translation>Marca horària canviada</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="998"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1011"/>
         <source>QMS Attribute Flag</source>
         <translation>Indicador Atribut QMS</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="999"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1012"/>
         <source>Dogs</source>
         <translation>Gossos</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1000"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1013"/>
         <source>Access or parking fee</source>
         <translation>Accés o pàrquing de pagament</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1001"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1014"/>
         <source>Climbing gear</source>
         <translation>Material d&apos;escalada</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1002"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1015"/>
         <source>Boat</source>
         <translation>Vaixell</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1003"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1016"/>
         <source>Scuba gear</source>
         <translation>Material de submarinisme</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1004"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1017"/>
         <source>Recommended for kids</source>
         <translation>Recomanat per a infants</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1005"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1018"/>
         <source>Takes less than an hour</source>
         <translation>Durada inferior a una hora</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1006"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1019"/>
         <source>Scenic view</source>
         <translation>Vista panoràmica</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1007"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1020"/>
         <source>Significant hike</source>
         <translation>Caminada important</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1008"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1021"/>
         <source>Difficult climbing</source>
         <translation>Escalada difícil</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1009"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1022"/>
         <source>May require wading</source>
         <translation>Potser cal creuar un riu</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1010"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1023"/>
         <source>May require swimming</source>
         <translation>Potser cal nedar</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1011"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1024"/>
         <source>Available at all times</source>
         <translation>Disponible en tot moment</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1012"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1025"/>
         <source>Recommended at night</source>
         <translation>Recomanat de nit</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1013"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1026"/>
         <source>Available during winter</source>
         <translation>Disponible a l&apos;hivern</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1015"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1028"/>
         <source>Poison plants</source>
         <translation>Plantes verinoses</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1016"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1029"/>
         <source>Dangerous Animals</source>
         <translation>Animals perillosos</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1017"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1030"/>
         <source>Ticks</source>
         <translation>Paparres</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1018"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1031"/>
         <source>Abandoned mines</source>
         <translation>Mines abandonades</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1019"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1032"/>
         <source>Cliff / falling rocks</source>
         <translation>Penya-segat / caiguda de roques</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1020"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1033"/>
         <source>Hunting</source>
         <translation>Caça</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1021"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1034"/>
         <source>Dangerous area</source>
         <translation>Àrea perillosa</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1022"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1035"/>
         <source>Wheelchair accessible</source>
         <translation>Accés adaptat per a minusvàlids</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1023"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1036"/>
         <source>Parking available</source>
         <translation>Aparcament disponible</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1024"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1037"/>
         <source>Public transportation</source>
         <translation>Transport públic</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1025"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1038"/>
         <source>Drinking water nearby</source>
         <translation>Aigua potable a prop</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1026"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1039"/>
         <source>Public restrooms nearby</source>
         <translation>Banys públics a prop</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1027"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1040"/>
         <source>Telephone nearby</source>
         <translation>Telèfon a prop</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1028"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1041"/>
         <source>Picnic tables nearby</source>
         <translation>Taules per a menjar a prop</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1029"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1042"/>
         <source>Camping available</source>
         <translation>Possibilitat de fer càmping</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1030"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1043"/>
         <source>Bicycles</source>
         <translation>Bicicletes</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1031"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1044"/>
         <source>Motorcycles</source>
         <translation>Motos</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1032"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1045"/>
         <source>Quads</source>
         <translation>Quads</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1033"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1046"/>
         <source>Off-road vehicles</source>
         <translation>Vehicles tot terreny</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1034"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1047"/>
         <source>Snowmobiles</source>
         <translation>Motos de neu</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1035"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1048"/>
         <source>Horses</source>
         <translation>Cavalls</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1036"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1049"/>
         <source>Campfires</source>
         <translation>Lloc per a fer foc</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1037"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1050"/>
         <source>Thorns</source>
         <translation>Espines</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1038"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1051"/>
         <source>Stealth required</source>
         <translation>Cal amagarse</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1039"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1052"/>
         <source>Stroller accessible</source>
         <translation>Accessible per a cotxets</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1040"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1053"/>
         <source>Needs maintenance</source>
         <translation>Necessita manteniment</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1041"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1054"/>
         <source>Watch for livestock</source>
         <translation>Anar en compte amb el bestiar</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1042"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1055"/>
         <source>Flashlight required</source>
         <translation>Cal una llanterna</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1044"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1057"/>
         <source>Truck Driver/RV</source>
         <translation>Camioner/RV</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1045"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1058"/>
         <source>Field Puzzle</source>
         <translation>Camp Puzzle</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1046"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1059"/>
         <source>UV Light Required</source>
         <translation>Cal un llum UV</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1047"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1060"/>
         <source>Snowshoes</source>
         <translation>Botes d&apos;esquí</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1048"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1061"/>
         <source>Cross Country Skis</source>
         <translation>Esquís de fons</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1049"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1062"/>
         <source>Special Tool Required</source>
         <translation>Cal una eina especial</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1050"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1063"/>
         <source>Night Cache</source>
         <translation>Cerca Nocturna</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1051"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1064"/>
         <source>Park and Grab</source>
         <translation>Aparcament amb Serveis</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1052"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1065"/>
         <source>Abandoned Structure</source>
         <translation>Estructura abandonada</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1053"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1066"/>
         <source>Short hike (less than 1km)</source>
         <translation>Caminada curta (menys d&apos;1 km)</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1054"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1067"/>
         <source>Medium hike (1km-10km)</source>
         <translation>Caminada mitjana (1km-10km)</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1055"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1068"/>
         <source>Long Hike (+10km)</source>
         <translation>Caminada llarga (+10km)</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1056"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1069"/>
         <source>Fuel Nearby</source>
         <translation>Gasolina a prop</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1057"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1070"/>
         <source>Food Nearby</source>
         <translation>Menjar a prop</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1058"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1071"/>
         <source>Wireless Beacon</source>
         <translation>Punt WiFi</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1059"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1072"/>
         <source>Partnership cache</source>
         <translation>Cerca en equip</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1060"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1073"/>
         <source>Seasonal Access</source>
         <translation>Accés de Temporada</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1061"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1074"/>
         <source>Tourist Friendly</source>
         <translation>Turístic</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1062"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1075"/>
         <source>Tree Climbing</source>
         <translation>Grimpar a Arbres</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1063"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1076"/>
         <source>Front Yard (Private Residence)</source>
         <translation>Pati (Residència Particular)</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1064"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1077"/>
         <source>Teamwork Required</source>
         <translation>Cal treballar en equip</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1065"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1078"/>
         <source>GeoTour</source>
         <translation>GeoTour</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1084"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1097"/>
         <source> by </source>
         <translation>per</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1141"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1154"/>
         <source>waypoint</source>
         <translation>fita</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1207"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1220"/>
         <source>archived</source>
         <translation>arxivat</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1209"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1222"/>
         <source>available</source>
         <translation>disponible</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1211"/>
+        <location filename="../gis/wpt/CGisItemWpt.cpp" line="1224"/>
         <source>not available</source>
         <translation>no disponible</translation>
     </message>
@@ -3635,149 +3814,149 @@ Podeu modificar els dos paràmetres per personalitzar el comportament del filtre
 <context>
     <name>CGisListDB</name>
     <message>
-        <location filename="../gis/CGisListDB.cpp" line="83"/>
+        <location filename="../gis/CGisListDB.cpp" line="77"/>
         <source>Due to changes in the database system QMapShack forgot about the filename of your database &apos;%1&apos;. You have to select it again in the next step.</source>
         <translation>Degut a canvis en el sistema de base de dades, QMapShack desconeix el nom de fitxer de la vostra base de dades &apos;%1&apos;. Heu de seleccionar-la de nou en el següent pas.</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListDB.cpp" line="87"/>
+        <location filename="../gis/CGisListDB.cpp" line="81"/>
         <source>Select database file.</source>
         <translation>Selecciona el fitxer de base de dades</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListDB.cpp" line="115"/>
+        <location filename="../gis/CGisListDB.cpp" line="109"/>
         <source>Add Database</source>
         <translation>Afegeix base de dades</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListDB.cpp" line="119"/>
+        <location filename="../gis/CGisListDB.cpp" line="113"/>
         <source>Add Folder</source>
         <translation>Afegir Carpeta</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListDB.cpp" line="121"/>
+        <location filename="../gis/CGisListDB.cpp" line="115"/>
         <source>Rename Folder</source>
         <translation>Canvia el nom de la Carpeta</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListDB.cpp" line="123"/>
+        <location filename="../gis/CGisListDB.cpp" line="117"/>
         <source>Copy Folder</source>
         <translation>Còpia la carpeta</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListDB.cpp" line="125"/>
+        <location filename="../gis/CGisListDB.cpp" line="119"/>
         <source>Move Folder</source>
         <translation>Moure Carpeta</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListDB.cpp" line="127"/>
+        <location filename="../gis/CGisListDB.cpp" line="121"/>
         <source>Delete Folder</source>
         <translation>Suprimeix Carpeta</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListDB.cpp" line="130"/>
+        <location filename="../gis/CGisListDB.cpp" line="124"/>
         <source>Import from Files...</source>
         <translation>Importar de Fitxers...</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListDB.cpp" line="132"/>
+        <location filename="../gis/CGisListDB.cpp" line="126"/>
         <source>Export to GPX...</source>
         <translation>Exportar a GPX...</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListDB.cpp" line="136"/>
-        <location filename="../gis/CGisListDB.cpp" line="155"/>
+        <location filename="../gis/CGisListDB.cpp" line="130"/>
+        <location filename="../gis/CGisListDB.cpp" line="149"/>
         <source>Delete Item</source>
         <translation>Suprimeix l&apos;element</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListDB.cpp" line="140"/>
+        <location filename="../gis/CGisListDB.cpp" line="134"/>
         <source>Search Database</source>
         <translation>Cercant Base de Dades</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListDB.cpp" line="142"/>
+        <location filename="../gis/CGisListDB.cpp" line="136"/>
         <source>Sync. with Database</source>
         <translation>Sinc. amb Base de Dades</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListDB.cpp" line="144"/>
+        <location filename="../gis/CGisListDB.cpp" line="138"/>
         <source>Remove Database</source>
         <translation>Suprimir base de dades</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListDB.cpp" line="152"/>
+        <location filename="../gis/CGisListDB.cpp" line="146"/>
         <source>Empty</source>
         <translation>Buit</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListDB.cpp" line="433"/>
+        <location filename="../gis/CGisListDB.cpp" line="427"/>
         <source>Remove database...</source>
         <translation>Suprimir base de dades...</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListDB.cpp" line="434"/>
+        <location filename="../gis/CGisListDB.cpp" line="428"/>
         <source>Do you really want to remove &apos;%1&apos; from the list?</source>
         <translation>Esteu segurs que voleu suprimir &apos;%1&apos; de la llista?</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListDB.cpp" line="490"/>
+        <location filename="../gis/CGisListDB.cpp" line="484"/>
         <source>Delete database folder...</source>
         <translation>Suprimeix la carpeta de les bases de dades...</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListDB.cpp" line="491"/>
+        <location filename="../gis/CGisListDB.cpp" line="485"/>
         <source>Are you sure you want to delete selected folders and all subfolders from the database?</source>
         <translation>Segur que voleu suprimir de la base de dades les carpetes seleccionades i totes les subcarpetes?</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListDB.cpp" line="633"/>
+        <location filename="../gis/CGisListDB.cpp" line="627"/>
         <source>Bad operation....</source>
         <translation>Operació incorrecta...</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListDB.cpp" line="634"/>
+        <location filename="../gis/CGisListDB.cpp" line="628"/>
         <source>The target folder is a subfolder of the one to move. This will not work.</source>
         <translation>La carpeta destí és una subcarpeta d&apos;una de les que voleu moure. No es pot fer aquesta operació.</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListDB.cpp" line="689"/>
+        <location filename="../gis/CGisListDB.cpp" line="683"/>
         <source>Folder name...</source>
         <translation>Nom de la carpeta...</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListDB.cpp" line="689"/>
+        <location filename="../gis/CGisListDB.cpp" line="683"/>
         <source>Rename folder:</source>
         <translation>Canvia el nom de la carpeta:</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListDB.cpp" line="708"/>
-        <location filename="../gis/CGisListDB.cpp" line="728"/>
+        <location filename="../gis/CGisListDB.cpp" line="702"/>
+        <location filename="../gis/CGisListDB.cpp" line="722"/>
         <source>Remove items...</source>
         <translation>Suprimir elements...</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListDB.cpp" line="709"/>
+        <location filename="../gis/CGisListDB.cpp" line="703"/>
         <source>Are you sure you want to delete all items from Lost&amp;Found? This will remove them permanently.</source>
         <translation>Voleu esborrar tots els elements de Perdut i Trobat? Això els eliminarà de forma permament.</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListDB.cpp" line="729"/>
+        <location filename="../gis/CGisListDB.cpp" line="723"/>
         <source>Are you sure you want to delete all selected items from Lost&amp;Found? This will remove them permanently.</source>
         <translation>Voleu suprimir tots els elements seleccionats de Perdut i Trobat? Això els eliminarà de forma permament.</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListDB.cpp" line="801"/>
+        <location filename="../gis/CGisListDB.cpp" line="795"/>
         <source>Are you sure you want to delete &apos;%1&apos; from folder &apos;%2&apos;?</source>
         <translation>Segur que voleu suprimir &apos;%1&apos; de la carpeta &apos;%2&apos;?</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListDB.cpp" line="802"/>
+        <location filename="../gis/CGisListDB.cpp" line="796"/>
         <source>Delete...</source>
         <translation>Suprimeix...</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListDB.cpp" line="970"/>
+        <location filename="../gis/CGisListDB.cpp" line="964"/>
         <source>Import GIS Data...</source>
         <translation>Importar Dades GIS...</translation>
     </message>
@@ -3789,308 +3968,305 @@ Podeu modificar els dos paràmetres per personalitzar el comportament del filtre
         <translation type="vanished">Edita...</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="120"/>
+        <location filename="../gis/CGisListWks.cpp" line="108"/>
         <source>Show on Map</source>
         <translation>Mostra en el Mapa</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="122"/>
+        <location filename="../gis/CGisListWks.cpp" line="110"/>
         <source>Hide from Map</source>
         <translation>Amagar del Mapa</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="126"/>
+        <location filename="../gis/CGisListWks.cpp" line="114"/>
         <source>Sort by Time</source>
         <translation>Ordena per Hora</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="129"/>
+        <location filename="../gis/CGisListWks.cpp" line="117"/>
         <source>Sort by Name</source>
         <translation>Ordena per Nom</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="145"/>
+        <location filename="../gis/CGisListWks.cpp" line="134"/>
+        <location filename="../gis/CGisListWks.cpp" line="1055"/>
         <source>Save</source>
         <translation>Desa</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="149"/>
+        <location filename="../gis/CGisListWks.cpp" line="139"/>
         <source>Save as GPX 1.1 w/o ext...</source>
         <translation>Desa com a GPX 1.1 sense ext...</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="150"/>
+        <location filename="../gis/CGisListWks.cpp" line="141"/>
         <source>Send to Devices</source>
         <translation>Envia als Dispositius</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="152"/>
+        <location filename="../gis/CGisListWks.cpp" line="143"/>
         <source>Sync. with Database</source>
         <translation>Sinc. amb Base de Dades</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="155"/>
+        <location filename="../gis/CGisListWks.cpp" line="145"/>
         <source>Close</source>
         <translation>Tanca</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="158"/>
+        <location filename="../gis/CGisListWks.cpp" line="149"/>
         <source>Update Project on Device</source>
         <translation>Modifica el Projecte en el Dispositiu</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="161"/>
-        <location filename="../gis/CGisListWks.cpp" line="171"/>
+        <location filename="../gis/CGisListWks.cpp" line="159"/>
         <source>Delete</source>
         <translation>Suprimeix</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="164"/>
+        <location filename="../gis/CGisListWks.cpp" line="153"/>
         <source>Edit...</source>
         <translation>Edita...</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="119"/>
-        <location filename="../gis/CGisListWks.cpp" line="169"/>
+        <location filename="../gis/CGisListWks.cpp" line="157"/>
         <source>Copy to...</source>
         <translation>Còpia a...</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="131"/>
+        <location filename="../gis/CGisListWks.cpp" line="119"/>
         <source>Sort by Rating</source>
         <translation>Ordenar per Valoració</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="132"/>
+        <location filename="../gis/CGisListWks.cpp" line="120"/>
         <source>Filter Project</source>
         <translation>Filtra per Projecte</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="135"/>
+        <location filename="../gis/CGisListWks.cpp" line="123"/>
         <source>Autom. Save</source>
         <translation>Desa autom.</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="138"/>
+        <location filename="../gis/CGisListWks.cpp" line="126"/>
         <source>Active Project</source>
         <translation>Projecte actiu</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="142"/>
+        <location filename="../gis/CGisListWks.cpp" line="130"/>
         <source>Autom. Sync. w. Device</source>
         <translation>Autom. Sinc. amb Dispositiu</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="146"/>
+        <location filename="../gis/CGisListWks.cpp" line="136"/>
         <source>Save as...</source>
         <translation>Anomena i desa...</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="167"/>
+        <location filename="../gis/CGisListWks.cpp" line="155"/>
         <source>Set Tags</source>
         <translation>Assigna Etiquetes</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="177"/>
+        <location filename="../gis/CGisListWks.cpp" line="166"/>
         <source>Select Range</source>
         <translation>Selecciona Interval</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="179"/>
+        <location filename="../gis/CGisListWks.cpp" line="168"/>
         <source>Edit Track Points</source>
         <translation>Edita els Punts del Track</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="181"/>
+        <location filename="../gis/CGisListWks.cpp" line="170"/>
         <source>Reverse Track</source>
         <translation>Invertir Track</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="183"/>
+        <location filename="../gis/CGisListWks.cpp" line="172"/>
         <source>Combine Tracks</source>
         <translation>Unir Tracks</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="185"/>
+        <location filename="../gis/CGisListWks.cpp" line="174"/>
         <source>Replace Elevation by DEM</source>
         <translation>Substitueix l&apos;elevació amb DEM</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="188"/>
+        <location filename="../gis/CGisListWks.cpp" line="177"/>
         <source>Copy Track with Waypoints</source>
         <translation>Còpia el track amb les Fites</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="190"/>
+        <location filename="../gis/CGisListWks.cpp" line="179"/>
         <source>Convert to Route</source>
         <translation>Convertir a Itinerari</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="192"/>
+        <location filename="../gis/CGisListWks.cpp" line="181"/>
         <source>Convert to Area</source>
         <translation>Convertir a Àrea</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="194"/>
-        <location filename="../gis/CGisListWks.cpp" line="230"/>
+        <location filename="../gis/CGisListWks.cpp" line="183"/>
         <source>Toggle Nogo-Line</source>
         <translation>Commuta Nogo-Line</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="199"/>
+        <location filename="../gis/CGisListWks.cpp" line="188"/>
         <source>Show Bubble</source>
         <translation>Mostra la Bombolla</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="202"/>
+        <location filename="../gis/CGisListWks.cpp" line="191"/>
         <source>Move Waypoint</source>
         <translation>Moure la Fita</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="203"/>
+        <location filename="../gis/CGisListWks.cpp" line="193"/>
         <source>Proj. Waypoint...</source>
         <translation>Proj. Fita...</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="205"/>
+        <location filename="../gis/CGisListWks.cpp" line="195"/>
         <source>Change Radius</source>
         <translation>Canviar radi</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="210"/>
-        <location filename="../gis/CGisListWks.cpp" line="236"/>
+        <location filename="../gis/CGisListWks.cpp" line="220"/>
         <source>Toggle Nogo-Area</source>
         <translation>Commuta Nogo-Area</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="207"/>
+        <location filename="../gis/CGisListWks.cpp" line="197"/>
         <source>Delete Radius</source>
         <translation>Suprimeix radi</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="216"/>
+        <location filename="../gis/CGisListWks.cpp" line="203"/>
         <source>Route Instructions</source>
         <translation>Instruccions de l&apos;Itinerari</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="220"/>
+        <location filename="../gis/CGisListWks.cpp" line="206"/>
         <source>Calculate Route</source>
         <translation>Calcular l&apos;Itinerari</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="222"/>
+        <location filename="../gis/CGisListWks.cpp" line="208"/>
         <source>Reset Route</source>
         <translation>Reinicia Ruta</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="224"/>
+        <location filename="../gis/CGisListWks.cpp" line="210"/>
         <source>Edit Route</source>
         <translation>Edita la Ruta</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="225"/>
+        <location filename="../gis/CGisListWks.cpp" line="212"/>
         <source>Reverse Route</source>
         <translation>Invertir ruta</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="228"/>
+        <location filename="../gis/CGisListWks.cpp" line="214"/>
         <source>Convert to Track</source>
         <translation>Convertir a track</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="234"/>
+        <location filename="../gis/CGisListWks.cpp" line="218"/>
         <source>Edit Area Points</source>
         <translation>Edita els Punts de l&apos;Àrea</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="473"/>
+        <location filename="../gis/CGisListWks.cpp" line="455"/>
         <source>Workspace: Project</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="475"/>
+        <location filename="../gis/CGisListWks.cpp" line="457"/>
         <source>Workspace: Item</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="477"/>
+        <location filename="../gis/CGisListWks.cpp" line="459"/>
         <source>Workspace: Track</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="479"/>
+        <location filename="../gis/CGisListWks.cpp" line="461"/>
         <source>Workspace: Waypoint</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="481"/>
+        <location filename="../gis/CGisListWks.cpp" line="463"/>
         <source>Workspace: Route</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="483"/>
+        <location filename="../gis/CGisListWks.cpp" line="465"/>
         <source>Workspace: Area</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="1037"/>
+        <location filename="../gis/CGisListWks.cpp" line="1048"/>
         <source>Sort &amp; Filter</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="1042"/>
+        <location filename="../gis/CGisListWks.cpp" line="1053"/>
         <source>Project</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Projecte</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="1049"/>
+        <location filename="../gis/CGisListWks.cpp" line="1060"/>
         <source>Synchronize</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="1069"/>
+        <location filename="../gis/CGisListWks.cpp" line="1080"/>
         <source>Details Setup</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="1073"/>
-        <location filename="../gis/CGisListWks.cpp" line="1162"/>
+        <location filename="../gis/CGisListWks.cpp" line="1132"/>
+        <location filename="../gis/CGisListWks.cpp" line="1222"/>
         <source>Set Track Color</source>
         <translation>Definir color de la ruta</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="704"/>
+        <location filename="../gis/CGisListWks.cpp" line="715"/>
         <source>Drop items...</source>
         <translation>Deixar anar elements...</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="1983"/>
-        <location filename="../gis/CGisListWks.cpp" line="2046"/>
+        <location filename="../gis/CGisListWks.cpp" line="2184"/>
+        <location filename="../gis/CGisListWks.cpp" line="2246"/>
         <source>&lt;b&gt;Update devices&lt;/b&gt;&lt;p&gt;Update %1&lt;br/&gt;Please wait...&lt;/p&gt;</source>
         <translation>&lt;b&gt;Modifica els dispositius &lt;/b&gt;&lt;p&gt;Modifica %1&lt;br/&gt;Si us plau, espereu...&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="174"/>
+        <location filename="../gis/CGisListWks.cpp" line="163"/>
         <source>Track Information</source>
         <translation>Informació del Track</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="212"/>
+        <location filename="../gis/CGisListWks.cpp" line="199"/>
         <source>Copy position</source>
         <translation>Còpia la posició</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="241"/>
+        <location filename="../gis/CGisListWks.cpp" line="225"/>
         <source>Create Route...</source>
         <translation>Crear una Ruta...</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="243"/>
+        <location filename="../gis/CGisListWks.cpp" line="227"/>
         <source>Change Proximity...</source>
         <translation>Canvia la proximitat...</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="245"/>
+        <location filename="../gis/CGisListWks.cpp" line="229"/>
         <source>Change Icon...</source>
         <translation>Canvia la Icona...</translation>
     </message>
@@ -4099,37 +4275,37 @@ Podeu modificar els dos paràmetres per personalitzar el comportament del filtre
         <translation type="vanished">S&apos;està desant l&apos;espai de treball. Espera.</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="1152"/>
+        <location filename="../gis/CGisListWks.cpp" line="1212"/>
         <source>Waypoints</source>
         <translation>Fites</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="1156"/>
+        <location filename="../gis/CGisListWks.cpp" line="1216"/>
         <source>Wayp. &amp; Tracks</source>
         <translation>Fites i Tracks</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="1158"/>
+        <location filename="../gis/CGisListWks.cpp" line="1218"/>
         <source>Tracks</source>
         <translation>Tracks</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="1449"/>
+        <location filename="../gis/CGisListWks.cpp" line="1612"/>
         <source>Close all projects...</source>
         <translation>Tancar tots els projectes...</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="1449"/>
+        <location filename="../gis/CGisListWks.cpp" line="1612"/>
         <source>This will remove all projects from the workspace.</source>
         <translation>S&apos;eliminaran tots els projectes de l&apos;espai de treball.</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="1474"/>
+        <location filename="../gis/CGisListWks.cpp" line="1644"/>
         <source>Delete project...</source>
         <translation>Suprimeix el projecte...</translation>
     </message>
     <message>
-        <location filename="../gis/CGisListWks.cpp" line="1475"/>
+        <location filename="../gis/CGisListWks.cpp" line="1645"/>
         <source>Do you really want to delete %1?</source>
         <translation>Esteu segur que voleu suprimir %1?</translation>
     </message>
@@ -4171,7 +4347,7 @@ Podeu modificar els dos paràmetres per personalitzar el comportament del filtre
 <context>
     <name>CGisWorkspace</name>
     <message>
-        <location filename="../gis/CGisWorkspace.cpp" line="134"/>
+        <location filename="../gis/CGisWorkspace.cpp" line="136"/>
         <source>Load project...</source>
         <translation>Carregar projecte...</translation>
     </message>
@@ -4180,32 +4356,32 @@ Podeu modificar els dos paràmetres per personalitzar el comportament del filtre
         <translation type="vanished">El projecte «%1» ja és a l&apos;espai de treball.</translation>
     </message>
     <message>
-        <location filename="../gis/CGisWorkspace.cpp" line="135"/>
+        <location filename="../gis/CGisWorkspace.cpp" line="137"/>
         <source>The project &quot;%1&quot; has the same project key as the project &quot;%2&quot;, which is already in the workspace. A project is identified by its key, not by its name or file name. Copying a project file copies its key, too.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/CGisWorkspace.cpp" line="204"/>
+        <location filename="../gis/CGisWorkspace.cpp" line="206"/>
         <source>&lt;b&gt;Item Selection: &lt;/b&gt;Item selected from workspace list. Click on the map to switch back to normal mouse selection behavior.</source>
         <translation>&lt;b&gt;Selecció d&apos;Element: &lt;/b&gt;Element seleccionat de la llista d&apos;espais de treball. Feu clic en el mapa per a tornar al comportament normal de selecció del ratolí.</translation>
     </message>
     <message>
-        <location filename="../gis/CGisWorkspace.cpp" line="579"/>
+        <location filename="../gis/CGisWorkspace.cpp" line="582"/>
         <source>Copy items...</source>
         <translation>Còpia elements...</translation>
     </message>
     <message>
-        <location filename="../gis/CGisWorkspace.cpp" line="605"/>
+        <location filename="../gis/CGisWorkspace.cpp" line="614"/>
         <source>Change waypoint symbols.</source>
         <translation>Canviar el símbol de les fites.</translation>
     </message>
     <message>
-        <location filename="../gis/CGisWorkspace.cpp" line="790"/>
+        <location filename="../gis/CGisWorkspace.cpp" line="799"/>
         <source>Undefined Waypoint Symbol</source>
         <translation>Símbol de Fita no definit</translation>
     </message>
     <message>
-        <location filename="../gis/CGisWorkspace.cpp" line="791"/>
+        <location filename="../gis/CGisWorkspace.cpp" line="800"/>
         <source>QMapShack couldn&apos;t automatically assign a waypoint icon to one of the POIs you want to convert to a waypoint.
 
 Do you want to choose an icon for each new waypoint for which no icon could be found?
@@ -4216,27 +4392,27 @@ S&apos;ha d&apos;escollir una icona per a cada nova fita que no tingui una icona
 Si escolliu &apos;No&apos; s&apos;assignarà la darrera icona de fita utilitzada.</translation>
     </message>
     <message>
-        <location filename="../gis/CGisWorkspace.cpp" line="864"/>
+        <location filename="../gis/CGisWorkspace.cpp" line="873"/>
         <source>Cut Track...</source>
         <translation>Tallar el Track...</translation>
     </message>
     <message>
-        <location filename="../gis/CGisWorkspace.cpp" line="864"/>
+        <location filename="../gis/CGisWorkspace.cpp" line="873"/>
         <source>Do you want to delete the original track?</source>
         <translation>Voleu suprimir el track original?</translation>
     </message>
     <message>
-        <location filename="../gis/CGisWorkspace.cpp" line="1074"/>
+        <location filename="../gis/CGisWorkspace.cpp" line="1128"/>
         <source>Enter new proximity range.</source>
         <translation>Inroduir un nou rang de proximitat.</translation>
     </message>
     <message>
-        <location filename="../gis/CGisWorkspace.cpp" line="1075"/>
+        <location filename="../gis/CGisWorkspace.cpp" line="1129"/>
         <source>Is no-go area</source>
         <translation>És una àrea no-go</translation>
     </message>
     <message>
-        <location filename="../gis/CGisWorkspace.cpp" line="979"/>
+        <location filename="../gis/CGisWorkspace.cpp" line="989"/>
         <source>Set Scenario</source>
         <translation type="unfinished"></translation>
     </message>
@@ -4268,27 +4444,27 @@ línia %2, columna %3:
         <translation>No és un fitxer GPX: %1</translation>
     </message>
     <message>
-        <location filename="../gis/gpx/CGpxProject.cpp" line="253"/>
+        <location filename="../gis/gpx/CGpxProject.cpp" line="252"/>
         <source>File exists ...</source>
         <translation>El fitxer existeix ...</translation>
     </message>
     <message>
-        <location filename="../gis/gpx/CGpxProject.cpp" line="254"/>
+        <location filename="../gis/gpx/CGpxProject.cpp" line="253"/>
         <source>The file exists and it has not been created by QMapShack. If you press &apos;yes&apos; all data in this file will be lost. Even if this file contains GPX data and has been loaded by QMapShack, QMapShack might not be able to load and store all elements of this file.  Those elements will be lost. I recommend to use another file. &lt;b&gt;Do you really want to overwrite the file?&lt;/b&gt;</source>
         <translation>Aquest fitxer ja existeix i no s&apos;ha creat a QMapShack. Si premeu &apos;sí&apos; es perdrà tota la informació d&apos;aquest fitxer. Fins i tot si aquest fitxer té informació GPX i s&apos;ha carregat a QMapShack, QMapShack no pot carregar i emmagatzemar tota la informació existent en aquest fitxer.  La informació es perdrà. Recomano utilitzar un altre fitxer. &lt;b&gt;Segur que voleu sobreescriure el fitxer?&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="../gis/gpx/CGpxProject.cpp" line="365"/>
+        <location filename="../gis/gpx/CGpxProject.cpp" line="364"/>
         <source>Failed to create file &apos;%1&apos;</source>
         <translation>Ha fallat la creació del fitxer &apos;%1&apos;</translation>
     </message>
     <message>
-        <location filename="../gis/gpx/CGpxProject.cpp" line="374"/>
+        <location filename="../gis/gpx/CGpxProject.cpp" line="373"/>
         <source>Failed to write file &apos;%1&apos;</source>
         <translation>Error en escriure al fitxer &apos;%1&apos;</translation>
     </message>
     <message>
-        <location filename="../gis/gpx/CGpxProject.cpp" line="383"/>
+        <location filename="../gis/gpx/CGpxProject.cpp" line="382"/>
         <source>Saving GIS data failed...</source>
         <translation>Error desant dades GIS...</translation>
     </message>
@@ -4329,8 +4505,8 @@ línia %2, columna %3:
 <context>
     <name>CHelp</name>
     <message>
-        <location filename="../../common/help/CHelp.cpp" line="46"/>
-        <location filename="../../common/help/CHelp.cpp" line="98"/>
+        <location filename="../../common/help/CHelp.cpp" line="47"/>
+        <location filename="../../common/help/CHelp.cpp" line="101"/>
         <source>Help</source>
         <translation>Ajuda</translation>
     </message>
@@ -4433,17 +4609,17 @@ línia %2, columna %3:
 <context>
     <name>CInvalidTrk</name>
     <message>
-        <location filename="../gis/trk/CInvalidTrk.cpp" line="41"/>
+        <location filename="../gis/trk/CInvalidTrk.cpp" line="40"/>
         <source>The track &apos;%1&apos; has %2 invalid points out of %3 visible points. Do you want to remove invalid points now?</source>
         <translation>El track &apos;%1&apos; té %2 punts invàlids dels %3 punts visibles. Voleu suprimir els punts invàlids ara?</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CInvalidTrk.cpp" line="60"/>
+        <location filename="../gis/trk/CInvalidTrk.cpp" line="57"/>
         <source>Show Details...</source>
         <translation>Mostra els detalls ...</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CInvalidTrk.cpp" line="65"/>
+        <location filename="../gis/trk/CInvalidTrk.cpp" line="62"/>
         <source>Hide Details...</source>
         <translation>Amaga els detalls ...</translation>
     </message>
@@ -4451,241 +4627,241 @@ línia %2, columna %3:
 <context>
     <name>CKnownExtension</name>
     <message>
-        <location filename="../gis/trk/CKnownExtension.cpp" line="105"/>
-        <location filename="../gis/trk/CKnownExtension.cpp" line="145"/>
+        <location filename="../gis/trk/CKnownExtension.cpp" line="109"/>
+        <location filename="../gis/trk/CKnownExtension.cpp" line="149"/>
         <source>Speed</source>
         <comment>extLongName</comment>
         <translation>Velocitat</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CKnownExtension.cpp" line="86"/>
-        <location filename="../gis/trk/CKnownExtension.cpp" line="101"/>
-        <location filename="../gis/trk/CKnownExtension.cpp" line="119"/>
+        <location filename="../gis/trk/CKnownExtension.cpp" line="90"/>
+        <location filename="../gis/trk/CKnownExtension.cpp" line="105"/>
+        <location filename="../gis/trk/CKnownExtension.cpp" line="123"/>
         <source>Cadence</source>
         <comment>extShortName</comment>
         <translation>Cadència</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CKnownExtension.cpp" line="66"/>
+        <location filename="../gis/trk/CKnownExtension.cpp" line="70"/>
         <source>Air Temp.</source>
         <comment>extShortName</comment>
         <translation>Temp. de l&apos;Aire</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CKnownExtension.cpp" line="66"/>
+        <location filename="../gis/trk/CKnownExtension.cpp" line="70"/>
         <source>Air Temperature</source>
         <comment>extLongName</comment>
         <translation>Temperatura de l&apos;Aire</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CKnownExtension.cpp" line="71"/>
+        <location filename="../gis/trk/CKnownExtension.cpp" line="75"/>
         <source>Water Temp.</source>
         <comment>extShortName</comment>
         <translation>Temp. de l&apos;Aigua</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CKnownExtension.cpp" line="71"/>
+        <location filename="../gis/trk/CKnownExtension.cpp" line="75"/>
         <source>Water Temperature</source>
         <comment>extLongName</comment>
         <translation>Temperatura de l&apos;Aigua</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CKnownExtension.cpp" line="75"/>
+        <location filename="../gis/trk/CKnownExtension.cpp" line="79"/>
         <source>Depth</source>
         <comment>extShortName</comment>
         <translation>Profunditat</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CKnownExtension.cpp" line="75"/>
+        <location filename="../gis/trk/CKnownExtension.cpp" line="79"/>
         <source>Depth</source>
         <comment>extLongName</comment>
         <translation>Profunditat</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CKnownExtension.cpp" line="81"/>
-        <location filename="../gis/trk/CKnownExtension.cpp" line="98"/>
+        <location filename="../gis/trk/CKnownExtension.cpp" line="85"/>
+        <location filename="../gis/trk/CKnownExtension.cpp" line="102"/>
         <source>Heart R.</source>
         <comment>extShortName</comment>
         <translation>Ritme cardíac</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CKnownExtension.cpp" line="81"/>
-        <location filename="../gis/trk/CKnownExtension.cpp" line="98"/>
+        <location filename="../gis/trk/CKnownExtension.cpp" line="85"/>
+        <location filename="../gis/trk/CKnownExtension.cpp" line="102"/>
         <source>Heart Rate</source>
         <comment>extLongName</comment>
         <translation>Ritme Cardíac</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CKnownExtension.cpp" line="86"/>
-        <location filename="../gis/trk/CKnownExtension.cpp" line="101"/>
-        <location filename="../gis/trk/CKnownExtension.cpp" line="119"/>
+        <location filename="../gis/trk/CKnownExtension.cpp" line="90"/>
+        <location filename="../gis/trk/CKnownExtension.cpp" line="105"/>
+        <location filename="../gis/trk/CKnownExtension.cpp" line="123"/>
         <source>Cadence</source>
         <comment>extLongName</comment>
         <translation>Cadència</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CKnownExtension.cpp" line="91"/>
+        <location filename="../gis/trk/CKnownExtension.cpp" line="95"/>
         <source>Power</source>
         <comment>extShortName</comment>
         <translation>Potència</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CKnownExtension.cpp" line="91"/>
+        <location filename="../gis/trk/CKnownExtension.cpp" line="95"/>
         <source>Power</source>
         <comment>extLongName</comment>
         <translation>Potència</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CKnownExtension.cpp" line="105"/>
-        <location filename="../gis/trk/CKnownExtension.cpp" line="145"/>
-        <location filename="../gis/trk/CKnownExtension.cpp" line="155"/>
-        <location filename="../gis/trk/CKnownExtension.cpp" line="189"/>
+        <location filename="../gis/trk/CKnownExtension.cpp" line="109"/>
+        <location filename="../gis/trk/CKnownExtension.cpp" line="149"/>
+        <location filename="../gis/trk/CKnownExtension.cpp" line="159"/>
         <location filename="../gis/trk/CKnownExtension.cpp" line="193"/>
+        <location filename="../gis/trk/CKnownExtension.cpp" line="197"/>
         <source>Speed</source>
         <comment>extShortName</comment>
         <translation>Velocitat</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CKnownExtension.cpp" line="108"/>
+        <location filename="../gis/trk/CKnownExtension.cpp" line="112"/>
         <source>Accel.</source>
         <comment>extShortName</comment>
         <translation>Accel.</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CKnownExtension.cpp" line="108"/>
+        <location filename="../gis/trk/CKnownExtension.cpp" line="112"/>
         <source>Acceleration</source>
         <comment>extLongName</comment>
         <translation>Accel·leració</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CKnownExtension.cpp" line="113"/>
+        <location filename="../gis/trk/CKnownExtension.cpp" line="117"/>
         <source>Course</source>
         <comment>extShortName</comment>
         <translation>Camí</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CKnownExtension.cpp" line="113"/>
+        <location filename="../gis/trk/CKnownExtension.cpp" line="117"/>
         <source>Course</source>
         <comment>extLongName</comment>
         <translation>Camí</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CKnownExtension.cpp" line="123"/>
+        <location filename="../gis/trk/CKnownExtension.cpp" line="127"/>
         <source>Temp.</source>
         <comment>extShortName</comment>
         <translation>Temp.</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CKnownExtension.cpp" line="123"/>
+        <location filename="../gis/trk/CKnownExtension.cpp" line="127"/>
         <source>Temperature</source>
         <comment>extLongName</comment>
         <translation>Temperatura</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CKnownExtension.cpp" line="126"/>
+        <location filename="../gis/trk/CKnownExtension.cpp" line="130"/>
         <source>Dist.</source>
         <comment>extShortName</comment>
         <translation>Dist.</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CKnownExtension.cpp" line="126"/>
+        <location filename="../gis/trk/CKnownExtension.cpp" line="130"/>
         <source>Distance</source>
         <comment>extLongName</comment>
         <translation>Distància</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CKnownExtension.cpp" line="132"/>
-        <location filename="../gis/trk/CKnownExtension.cpp" line="197"/>
+        <location filename="../gis/trk/CKnownExtension.cpp" line="136"/>
+        <location filename="../gis/trk/CKnownExtension.cpp" line="201"/>
         <source>Ele.</source>
         <comment>extShortName</comment>
         <translation>Ele.</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CKnownExtension.cpp" line="132"/>
+        <location filename="../gis/trk/CKnownExtension.cpp" line="136"/>
         <source>Elevation</source>
         <comment>extLongName</comment>
         <translation>Elevació</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CKnownExtension.cpp" line="136"/>
+        <location filename="../gis/trk/CKnownExtension.cpp" line="140"/>
         <source>Energy</source>
         <comment>extShortName</comment>
         <translation>Energia</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CKnownExtension.cpp" line="136"/>
+        <location filename="../gis/trk/CKnownExtension.cpp" line="140"/>
         <source>Energy</source>
         <comment>extLongName</comment>
         <translation>Energia</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CKnownExtension.cpp" line="141"/>
+        <location filename="../gis/trk/CKnownExtension.cpp" line="145"/>
         <source>Sea Lev. Pres.</source>
         <comment>extShortName</comment>
         <translation>Pres Niv. Mar.</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CKnownExtension.cpp" line="141"/>
+        <location filename="../gis/trk/CKnownExtension.cpp" line="145"/>
         <source>Sea Level Pressure</source>
         <comment>extLongName</comment>
         <translation>Pressió a Nivell de Mar</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CKnownExtension.cpp" line="150"/>
+        <location filename="../gis/trk/CKnownExtension.cpp" line="154"/>
         <source>v. Speed</source>
         <comment>extShortName</comment>
         <translation>v. Velocitat</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CKnownExtension.cpp" line="150"/>
+        <location filename="../gis/trk/CKnownExtension.cpp" line="154"/>
         <source>Vertical Speed</source>
         <comment>extLongName</comment>
         <translation>Velocitat Vertical</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CKnownExtension.cpp" line="155"/>
+        <location filename="../gis/trk/CKnownExtension.cpp" line="159"/>
         <source>Speed (device)</source>
         <comment>extLongName</comment>
         <translation>Velocitat (dispositiu)</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CKnownExtension.cpp" line="159"/>
+        <location filename="../gis/trk/CKnownExtension.cpp" line="163"/>
         <source>Distance</source>
         <comment>extShortName</comment>
         <translation>Distància</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CKnownExtension.cpp" line="159"/>
+        <location filename="../gis/trk/CKnownExtension.cpp" line="163"/>
         <source>Distance (device)</source>
         <comment>extLongName</comment>
         <translation>Distància (dispositiu)</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CKnownExtension.cpp" line="165"/>
+        <location filename="../gis/trk/CKnownExtension.cpp" line="169"/>
         <source>Resp. Rate</source>
         <comment>extShortName</comment>
         <translation>Freqüència Resp.</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CKnownExtension.cpp" line="165"/>
+        <location filename="../gis/trk/CKnownExtension.cpp" line="169"/>
         <source>Respiration Rate</source>
         <comment>extLongName</comment>
         <translation>Freqüència Respiratòria</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CKnownExtension.cpp" line="182"/>
+        <location filename="../gis/trk/CKnownExtension.cpp" line="186"/>
         <source>Slope</source>
         <comment>extShortName</comment>
         <translation>Pendent</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CKnownExtension.cpp" line="189"/>
+        <location filename="../gis/trk/CKnownExtension.cpp" line="193"/>
         <source>Speed over Distance*</source>
         <comment>extLongName</comment>
         <translation>Velocitat per Distància*</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CKnownExtension.cpp" line="193"/>
+        <location filename="../gis/trk/CKnownExtension.cpp" line="197"/>
         <source>Speed over Time*</source>
         <comment>extLongName</comment>
         <translation>Velocitat per Temps*</translation>
@@ -4739,61 +4915,61 @@ línia %2, columna %3:
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CKnownExtension.cpp" line="197"/>
+        <location filename="../gis/trk/CKnownExtension.cpp" line="201"/>
         <source>Elevation*</source>
         <comment>extLongName</comment>
         <translation>Elevació*</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CKnownExtension.cpp" line="202"/>
+        <location filename="../gis/trk/CKnownExtension.cpp" line="226"/>
         <source>Progress</source>
         <comment>extShortName</comment>
         <translation>Progrés</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CKnownExtension.cpp" line="202"/>
+        <location filename="../gis/trk/CKnownExtension.cpp" line="226"/>
         <source>Progress*</source>
         <comment>extLongName</comment>
         <translation>Progrés*</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CKnownExtension.cpp" line="206"/>
+        <location filename="../gis/trk/CKnownExtension.cpp" line="230"/>
         <source>Terr. Slope</source>
         <comment>extShortName</comment>
         <translation>Terr. Pendent</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CKnownExtension.cpp" line="206"/>
+        <location filename="../gis/trk/CKnownExtension.cpp" line="230"/>
         <source>Terrain Slope*</source>
         <comment>extLongName</comment>
         <translation>Pendent del Terreny*</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CKnownExtension.cpp" line="210"/>
+        <location filename="../gis/trk/CKnownExtension.cpp" line="234"/>
         <source>Surface</source>
         <comment>extShortName</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CKnownExtension.cpp" line="210"/>
+        <location filename="../gis/trk/CKnownExtension.cpp" line="234"/>
         <source>Surface*</source>
         <comment>extLongName</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CKnownExtension.cpp" line="215"/>
+        <location filename="../gis/trk/CKnownExtension.cpp" line="239"/>
         <source>Way Type</source>
         <comment>extShortName</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CKnownExtension.cpp" line="215"/>
+        <location filename="../gis/trk/CKnownExtension.cpp" line="239"/>
         <source>Way Type*</source>
         <comment>extLongName</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CKnownExtension.cpp" line="182"/>
+        <location filename="../gis/trk/CKnownExtension.cpp" line="186"/>
         <source>Slope*</source>
         <translation>Pendent*</translation>
     </message>
@@ -4806,47 +4982,47 @@ línia %2, columna %3:
         <translation>Informació de l&apos;interval:</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CListTrkPts.cpp" line="112"/>
+        <location filename="../gis/trk/CListTrkPts.cpp" line="111"/>
         <source>Time</source>
         <translation>Temps</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CListTrkPts.cpp" line="113"/>
+        <location filename="../gis/trk/CListTrkPts.cpp" line="112"/>
         <source>Ele.</source>
         <translation>Ele.</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CListTrkPts.cpp" line="113"/>
+        <location filename="../gis/trk/CListTrkPts.cpp" line="112"/>
         <source>Delta</source>
         <translation>Delta</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CListTrkPts.cpp" line="114"/>
+        <location filename="../gis/trk/CListTrkPts.cpp" line="113"/>
         <source>Dist.</source>
         <translation>Dist.</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CListTrkPts.cpp" line="114"/>
+        <location filename="../gis/trk/CListTrkPts.cpp" line="113"/>
         <source>Speed</source>
         <translation>Velocitat</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CListTrkPts.cpp" line="115"/>
+        <location filename="../gis/trk/CListTrkPts.cpp" line="114"/>
         <source>Slope</source>
         <translation>Pendent</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CListTrkPts.cpp" line="115"/>
+        <location filename="../gis/trk/CListTrkPts.cpp" line="114"/>
         <source>Ascent</source>
         <translation>Ascens</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CListTrkPts.cpp" line="116"/>
+        <location filename="../gis/trk/CListTrkPts.cpp" line="115"/>
         <source>Descent</source>
         <translation>Descens</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CListTrkPts.cpp" line="116"/>
+        <location filename="../gis/trk/CListTrkPts.cpp" line="115"/>
         <source>Position</source>
         <translation>Posició</translation>
     </message>
@@ -4924,99 +5100,99 @@ línia %2, columna %3:
 <context>
     <name>CMainWindow</name>
     <message>
-        <location filename="../CMainWindow.cpp" line="683"/>
+        <location filename="../CMainWindow.cpp" line="702"/>
         <source>Select folder...</source>
         <translation>Seleccionar Carpeta...</translation>
     </message>
     <message>
-        <location filename="../CMainWindow.cpp" line="1015"/>
+        <location filename="../CMainWindow.cpp" line="1036"/>
         <source>Use &lt;b&gt;Menu-&gt;View-&gt;Add Map View&lt;/b&gt; to open a new view. Or &lt;b&gt;Menu-&gt;File-&gt;Load Map View&lt;/b&gt; to restore a saved one. Or click &lt;a href=&apos;NewView&apos;&gt;here&lt;/a&gt;.</source>
         <translation>Utilitza &lt;b&gt;Menu-&gt;Vista-&gt;Afegir Vista de Mapa&lt;/b&gt; per obrir una nova vista. O &lt;b&gt;Menu-&gt;Fitxer-&gt;Carregar Vista Mapa&lt;/b&gt; per a recuperar-ne una de guardada. O clic &lt;a href=&apos;NewView&apos;&gt;aquí&lt;/a&gt;.</translation>
     </message>
     <message>
-        <location filename="../CMainWindow.cpp" line="1159"/>
+        <location filename="../CMainWindow.cpp" line="1193"/>
         <source>Ele.: %1%2</source>
         <translation>Ele.: %1%2</translation>
     </message>
     <message>
-        <location filename="../CMainWindow.cpp" line="1169"/>
+        <location filename="../CMainWindow.cpp" line="1203"/>
         <source>Slope: %1%2</source>
         <comment>terrain</comment>
         <translation>Pendent: %1%2</translation>
     </message>
     <message>
-        <location filename="../CMainWindow.cpp" line="1181"/>
+        <location filename="../CMainWindow.cpp" line="1215"/>
         <source>[Grid: %1]</source>
         <translation>[Quadrícula: %1]</translation>
     </message>
     <message>
-        <location filename="../CMainWindow.cpp" line="1335"/>
+        <location filename="../CMainWindow.cpp" line="1374"/>
         <source>Load GIS Data...</source>
         <translation>Carregar Dades GIS...</translation>
     </message>
     <message>
-        <location filename="../CMainWindow.cpp" line="1362"/>
+        <location filename="../CMainWindow.cpp" line="1401"/>
         <source>Select output file</source>
         <translation>Selecciona el fitxer de sortida</translation>
     </message>
     <message>
-        <location filename="../CMainWindow.cpp" line="1362"/>
-        <location filename="../CMainWindow.cpp" line="1386"/>
+        <location filename="../CMainWindow.cpp" line="1401"/>
+        <location filename="../CMainWindow.cpp" line="1425"/>
         <source>QMapShack View (*.view)</source>
         <translation>Vista QMapShack (*.view)</translation>
     </message>
     <message>
-        <location filename="../CMainWindow.cpp" line="1386"/>
+        <location filename="../CMainWindow.cpp" line="1425"/>
         <source>Select file to load</source>
         <translation>Selecciona el fitxer a carregar</translation>
     </message>
     <message>
-        <location filename="../CMainWindow.cpp" line="1399"/>
+        <location filename="../CMainWindow.cpp" line="1438"/>
         <source>Can not add view...</source>
         <translation>No es pot afegir la vista...</translation>
     </message>
     <message>
-        <location filename="../CMainWindow.cpp" line="1400"/>
+        <location filename="../CMainWindow.cpp" line="1439"/>
         <source>The view is already loaded as &apos;%1&apos;. You have to close it before loading it again.</source>
         <translation>La vista ja està carregada com &apos;%1&apos;. S&apos;ha de tancar abans de tornar-la a carregar.</translation>
     </message>
     <message>
-        <location filename="../CMainWindow.cpp" line="1624"/>
+        <location filename="../CMainWindow.cpp" line="1663"/>
         <source>Rename View...</source>
         <translation>Canvia el nom de la Vista</translation>
     </message>
     <message>
-        <location filename="../CMainWindow.cpp" line="1624"/>
+        <location filename="../CMainWindow.cpp" line="1663"/>
         <source>Enter new name for view</source>
         <translation>Introduir el nou nom de la vista</translation>
     </message>
     <message>
-        <location filename="../CMainWindow.cpp" line="1767"/>
+        <location filename="../CMainWindow.cpp" line="1806"/>
         <source>Fatal...</source>
         <translation>Fatal...</translation>
     </message>
     <message>
-        <location filename="../CMainWindow.cpp" line="1768"/>
+        <location filename="../CMainWindow.cpp" line="1807"/>
         <source>QMapShack detected a badly installed Proj library. Please contact the package maintainer of your distribution to fix it.</source>
         <translation>QMapShack ha detectat una biblioteca Proj mal instal·lada. Si us plau, per a solucionar-ho poseu-vos en contacte amb el gestor de paquets de la vostra distribució.</translation>
     </message>
     <message>
-        <location filename="../CMainWindow.cpp" line="1795"/>
+        <location filename="../CMainWindow.cpp" line="1834"/>
         <source>Help</source>
         <translation type="unfinished">Ajuda</translation>
     </message>
     <message>
-        <location filename="../CMainWindow.cpp" line="1796"/>
+        <location filename="../CMainWindow.cpp" line="1835"/>
         <source>The help pages are missing (%1). Please reinstall QMapShack.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../CMainWindow.cpp" line="1863"/>
+        <location filename="../CMainWindow.cpp" line="1904"/>
         <source>To link map views all map views must have the same projection and scale type. The function &apos;Link Map Views&apos; will be switched off, now.</source>
         <translation>Per a enllaçar vistes de mapes, tots els mapes han de tenir el mateix tipus de projecció i la mateixa escala. La funció &apos;Enllaç a la Vista Mapa&apos; ara es pot desactivar.</translation>
     </message>
     <message>
-        <location filename="../CMainWindow.cpp" line="1866"/>
+        <location filename="../CMainWindow.cpp" line="1907"/>
         <source>Link Map Views...</source>
         <translation>Enllaç a la Vista Mapa...</translation>
     </message>
@@ -5029,6 +5205,59 @@ línia %2, columna %3:
         <location filename="../misc.h" line="57"/>
         <source>Failed to open %1 with error %2</source>
         <translation>Error en obrir %1 error %2</translation>
+    </message>
+</context>
+<context>
+    <name>CMapExportImgDialog</name>
+    <message>
+        <location filename="../map/CMapExportImgDialog.cpp" line="33"/>
+        <source>Map: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../map/CMapExportImgDialog.cpp" line="43"/>
+        <source>Export</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../map/CMapExportImgDialog.cpp" line="84"/>
+        <source>Abort</source>
+        <translation type="unfinished">Interrompre</translation>
+    </message>
+    <message>
+        <location filename="../map/CMapExportImgDialog.cpp" line="84"/>
+        <source>The export is still running.
+
+Abort it and remove the incomplete file?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../map/CMapExportImgDialog.cpp" line="111"/>
+        <source>Select target file...</source>
+        <translation type="unfinished">Selecciona el fitxer destí...</translation>
+    </message>
+    <message>
+        <location filename="../map/CMapExportImgDialog.cpp" line="111"/>
+        <source>Garmin IMG (*.img)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../map/CMapExportImgDialog.cpp" line="125"/>
+        <source>Replace file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../map/CMapExportImgDialog.cpp" line="126"/>
+        <source>%1 already exists.
+
+Do you want to replace it?</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../map/CMapExportImgDialog.cpp" line="166"/>
+        <source>Removed the incomplete file %1.
+</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -5630,47 +5859,47 @@ Retorn als tipus interns..</translation>
 <context>
     <name>CMapItemDelegate</name>
     <message>
-        <location filename="../map/CMapItemDelegate.cpp" line="227"/>
+        <location filename="../map/CMapItemDelegate.cpp" line="244"/>
         <source>inactive</source>
         <translation>Desactivat</translation>
     </message>
     <message>
-        <location filename="../map/CMapItemDelegate.cpp" line="230"/>
+        <location filename="../map/CMapItemDelegate.cpp" line="247"/>
         <source>active</source>
         <translation>actiu</translation>
     </message>
     <message>
-        <location filename="../map/CMapItemDelegate.cpp" line="233"/>
+        <location filename="../map/CMapItemDelegate.cpp" line="250"/>
         <source>missing</source>
         <translation>perdut</translation>
     </message>
     <message>
-        <location filename="../map/CMapItemDelegate.cpp" line="237"/>
+        <location filename="../map/CMapItemDelegate.cpp" line="254"/>
         <source>-</source>
         <translation>-</translation>
     </message>
     <message>
-        <location filename="../map/CMapItemDelegate.cpp" line="357"/>
+        <location filename="../map/CMapItemDelegate.cpp" line="374"/>
         <source>This file can be slow to draw on the map. Click here to see how to speed it up.</source>
         <translation>Dibuixar aquest fitxer al mapa pot ser molt lent. Fes clic aquí per saber com accelerar el procés.</translation>
     </message>
     <message>
-        <location filename="../map/CMapItemDelegate.cpp" line="360"/>
+        <location filename="../map/CMapItemDelegate.cpp" line="377"/>
         <source>Deactivate %1</source>
         <translation>Desactivar %1</translation>
     </message>
     <message>
-        <location filename="../map/CMapItemDelegate.cpp" line="360"/>
+        <location filename="../map/CMapItemDelegate.cpp" line="377"/>
         <source>Activate %1</source>
         <translation>Activar %1</translation>
     </message>
     <message>
-        <location filename="../map/CMapItemDelegate.cpp" line="364"/>
+        <location filename="../map/CMapItemDelegate.cpp" line="381"/>
         <source>%1 is not visible at current scale</source>
         <translation>a l&apos;escala actual %1 no és pot veure</translation>
     </message>
     <message>
-        <location filename="../map/CMapItemDelegate.cpp" line="365"/>
+        <location filename="../map/CMapItemDelegate.cpp" line="382"/>
         <source>%1 is visible at current scale</source>
         <translation>a l&apos;escala actual %1 és pot veure</translation>
     </message>
@@ -5678,7 +5907,7 @@ Retorn als tipus interns..</translation>
 <context>
     <name>CMapList</name>
     <message>
-        <location filename="../map/CMapList.cpp" line="312"/>
+        <location filename="../map/CMapList.cpp" line="330"/>
         <source>Where do you want to store maps?</source>
         <translation>On vols desar els mapes?</translation>
     </message>
@@ -6005,52 +6234,52 @@ Estructura desconeguda.</translation>
 <context>
     <name>CMouseNormal</name>
     <message>
-        <location filename="../mouse/CMouseNormal.cpp" line="382"/>
+        <location filename="../mouse/CMouseNormal.cpp" line="401"/>
         <source>Add POI %1 as Waypoint</source>
         <translation>Afegir Punt d&apos;Interès %1 com una Fita</translation>
     </message>
     <message>
-        <location filename="../mouse/CMouseNormal.cpp" line="387"/>
+        <location filename="../mouse/CMouseNormal.cpp" line="406"/>
         <source>Zoom in to add POIs as Waypoints</source>
         <translation>Amplia per a afegir Punt d&apos;Interès com una Fita</translation>
     </message>
     <message>
-        <location filename="../mouse/CMouseNormal.cpp" line="393"/>
+        <location filename="../mouse/CMouseNormal.cpp" line="412"/>
         <source>Add Waypoint</source>
         <translation>Afegir Fita</translation>
     </message>
     <message>
-        <location filename="../mouse/CMouseNormal.cpp" line="395"/>
+        <location filename="../mouse/CMouseNormal.cpp" line="414"/>
         <source>Add Track</source>
         <translation>Afegir Track</translation>
     </message>
     <message>
-        <location filename="../mouse/CMouseNormal.cpp" line="397"/>
+        <location filename="../mouse/CMouseNormal.cpp" line="416"/>
         <source>Add Route</source>
         <translation>Afegir Ruta</translation>
     </message>
     <message>
-        <location filename="../mouse/CMouseNormal.cpp" line="399"/>
+        <location filename="../mouse/CMouseNormal.cpp" line="418"/>
         <source>Add Area</source>
         <translation>Afegir Àrea</translation>
     </message>
     <message>
-        <location filename="../mouse/CMouseNormal.cpp" line="402"/>
+        <location filename="../mouse/CMouseNormal.cpp" line="421"/>
         <source>Ruler</source>
         <translation>Regle</translation>
     </message>
     <message>
-        <location filename="../mouse/CMouseNormal.cpp" line="405"/>
+        <location filename="../mouse/CMouseNormal.cpp" line="424"/>
         <source>Select Items On Map</source>
         <translation>Selecciona elements en el Mapa</translation>
     </message>
     <message>
-        <location filename="../mouse/CMouseNormal.cpp" line="409"/>
+        <location filename="../mouse/CMouseNormal.cpp" line="428"/>
         <source>Copy position</source>
         <translation>Còpia la posició</translation>
     </message>
     <message>
-        <location filename="../mouse/CMouseNormal.cpp" line="411"/>
+        <location filename="../mouse/CMouseNormal.cpp" line="430"/>
         <source>Copy position (Grid)</source>
         <translation>Còpia la posició (Quadrícula)</translation>
     </message>
@@ -6148,39 +6377,52 @@ Estructura desconeguda.</translation>
 <context>
     <name>CMouseSelect</name>
     <message>
-        <location filename="../mouse/CMouseSelect.cpp" line="38"/>
+        <location filename="../mouse/CMouseSelect.cpp" line="39"/>
         <source>&lt;b&gt;Select Items On Map&lt;/b&gt;&lt;br/&gt;Select a rectangular area on the map. Use the left mouse button and move the mouse. Abort with a right click. Adjust the selection by point-click-move on the corners.</source>
         <translation>&lt;b&gt;Seleccionar Elements del Mapa&lt;/b&gt;&lt;br/&gt;Selecciona una àrea rectangular en el mapa. Fes clic en el botó esquerra del ratolí i mou el ratolí. Fes clic al botó dret per interrompre. Per a ajustar la selecció apunta-fes clic-mou el ratolí a les cantonades.</translation>
     </message>
     <message>
-        <location filename="../mouse/CMouseSelect.cpp" line="113"/>
+        <location filename="../mouse/CMouseSelect.cpp" line="115"/>
         <source>&lt;b&gt;Selected:&lt;/b&gt;&lt;br/&gt;</source>
         <translation>&lt;b&gt;Seleccionats:&lt;/b&gt;&lt;br/&gt;</translation>
     </message>
     <message>
-        <location filename="../mouse/CMouseSelect.cpp" line="119"/>
+        <location filename="../mouse/CMouseSelect.cpp" line="121"/>
         <source>%1 waypoints&lt;br/&gt;</source>
         <translation>%1 fites&lt;br/&gt;</translation>
     </message>
     <message>
-        <location filename="../mouse/CMouseSelect.cpp" line="131"/>
+        <location filename="../mouse/CMouseSelect.cpp" line="133"/>
         <source>%1 POIs&lt;br/&gt;</source>
         <translation>%1 Punt d&apos;Interès&lt;br/&gt;</translation>
     </message>
     <message>
-        <location filename="../mouse/CMouseSelect.cpp" line="115"/>
+        <location filename="../mouse/CMouseSelect.cpp" line="117"/>
         <source>%1 tracks&lt;br/&gt;</source>
         <translation>%1 tracks&lt;br/&gt;</translation>
     </message>
     <message>
-        <location filename="../mouse/CMouseSelect.cpp" line="123"/>
+        <location filename="../mouse/CMouseSelect.cpp" line="125"/>
         <source>%1 routes&lt;br/&gt;</source>
         <translation>%1 rutes&lt;br/&gt;</translation>
     </message>
     <message>
-        <location filename="../mouse/CMouseSelect.cpp" line="127"/>
+        <location filename="../mouse/CMouseSelect.cpp" line="129"/>
         <source>%1 areas&lt;br/&gt;</source>
         <translation>%1 àrees&lt;br/&gt;</translation>
+    </message>
+</context>
+<context>
+    <name>CPanelMover</name>
+    <message>
+        <location filename="../canvas/CPanelMover.cpp" line="67"/>
+        <source>Drag to move, with Ctrl it does not snap to other panels. Right-click for the default position.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../canvas/CPanelMover.cpp" line="68"/>
+        <source>Default Position</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -6326,72 +6568,72 @@ Estructura desconeguda.</translation>
 <context>
     <name>CPlotController</name>
     <message>
-        <location filename="../plot/CPlotController.cpp" line="54"/>
+        <location filename="../plot/CPlotController.cpp" line="60"/>
         <source>Distance</source>
         <translation type="unfinished">Distància</translation>
     </message>
     <message>
-        <location filename="../plot/CPlotController.cpp" line="176"/>
+        <location filename="../plot/CPlotController.cpp" line="437"/>
         <source>GPS</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../plot/CPlotController.cpp" line="178"/>
+        <location filename="../plot/CPlotController.cpp" line="434"/>
         <source>DEM</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../plot/CPlotController.cpp" line="233"/>
+        <location filename="../plot/CPlotController.cpp" line="449"/>
         <source>Interp.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../plot/CPlotController.cpp" line="255"/>
+        <location filename="../plot/CPlotController.cpp" line="405"/>
         <source>Time</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../plot/CPlotController.cpp" line="342"/>
+        <location filename="../plot/CPlotController.cpp" line="363"/>
         <source>Elevation (DEM)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../plot/CPlotController.cpp" line="464"/>
+        <location filename="../plot/CPlotController.cpp" line="649"/>
         <source>Reset Range</source>
         <translation type="unfinished">Reiniciar l&apos;Interval</translation>
     </message>
     <message>
-        <location filename="../plot/CPlotController.cpp" line="465"/>
+        <location filename="../plot/CPlotController.cpp" line="650"/>
         <source>Save...</source>
         <translation type="unfinished">Desa...</translation>
     </message>
     <message>
-        <location filename="../plot/CPlotController.cpp" line="467"/>
+        <location filename="../plot/CPlotController.cpp" line="652"/>
         <source>Add Waypoint</source>
         <translation type="unfinished">Afegir Fita</translation>
     </message>
     <message>
-        <location filename="../plot/CPlotController.cpp" line="468"/>
+        <location filename="../plot/CPlotController.cpp" line="653"/>
         <source>Add Trackpoint Info</source>
         <translation type="unfinished">Afegir Informació del Punt del Track.</translation>
     </message>
     <message>
-        <location filename="../plot/CPlotController.cpp" line="470"/>
+        <location filename="../plot/CPlotController.cpp" line="655"/>
         <source>Cut Track...</source>
         <translation type="unfinished">Tallar el Track...</translation>
     </message>
     <message>
-        <location filename="../plot/CPlotController.cpp" line="478"/>
+        <location filename="../plot/CPlotController.cpp" line="661"/>
         <source>Show Labels</source>
         <translation type="unfinished">Mostra les Etiquetes</translation>
     </message>
     <message>
-        <location filename="../plot/CPlotController.cpp" line="508"/>
+        <location filename="../plot/CPlotController.cpp" line="691"/>
         <source>Select output file</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Selecciona el fitxer de sortida</translation>
     </message>
     <message>
-        <location filename="../plot/CPlotController.cpp" line="391"/>
+        <location filename="../plot/CPlotController.cpp" line="402"/>
         <source>No values selected. Right click and choose &quot;Graph...&quot; to select them.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -6437,7 +6679,7 @@ Estructura desconeguda.</translation>
 <context>
     <name>CPlotRenderer</name>
     <message>
-        <location filename="../plot/CPlotRenderer.cpp" line="212"/>
+        <location filename="../plot/CPlotRenderer.cpp" line="238"/>
         <source>No data for this track</source>
         <translation type="unfinished"></translation>
     </message>
@@ -6445,113 +6687,113 @@ Estructura desconeguda.</translation>
 <context>
     <name>CPlotSetupDialog</name>
     <message>
-        <location filename="../plot/CPlotSetupDialog.cpp" line="44"/>
+        <location filename="../plot/CPlotSetupDialog.cpp" line="52"/>
         <source>Value</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../plot/CPlotSetupDialog.cpp" line="45"/>
+        <location filename="../plot/CPlotSetupDialog.cpp" line="53"/>
         <source>Axis</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../plot/CPlotSetupDialog.cpp" line="46"/>
+        <location filename="../plot/CPlotSetupDialog.cpp" line="54"/>
         <source>Filled</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../plot/CPlotSetupDialog.cpp" line="62"/>
+        <location filename="../plot/CPlotSetupDialog.cpp" line="61"/>
         <source>All values are lines.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../plot/CPlotSetupDialog.cpp" line="64"/>
-        <location filename="../plot/CPlotSetupDialog.cpp" line="85"/>
+        <location filename="../plot/CPlotSetupDialog.cpp" line="63"/>
+        <location filename="../plot/CPlotSetupDialog.cpp" line="81"/>
         <source>None</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../plot/CPlotSetupDialog.cpp" line="86"/>
+        <location filename="../plot/CPlotSetupDialog.cpp" line="81"/>
         <source>Line on the x axis</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../plot/CPlotSetupDialog.cpp" line="87"/>
+        <location filename="../plot/CPlotSetupDialog.cpp" line="81"/>
         <source>Fill</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../plot/CPlotSetupDialog.cpp" line="74"/>
+        <location filename="../plot/CPlotSetupDialog.cpp" line="97"/>
         <source>%1 (no data)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../plot/CPlotSetupDialog.cpp" line="78"/>
+        <location filename="../plot/CPlotSetupDialog.cpp" line="101"/>
         <source>Left</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../plot/CPlotSetupDialog.cpp" line="79"/>
+        <location filename="../plot/CPlotSetupDialog.cpp" line="102"/>
         <source>Right</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../plot/CPlotSetupDialog.cpp" line="85"/>
+        <location filename="../plot/CPlotSetupDialog.cpp" line="108"/>
         <source>The filled value is drawn behind the others, which are lines.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../plot/CPlotSetupDialog.cpp" line="122"/>
+        <location filename="../plot/CPlotSetupDialog.cpp" line="116"/>
         <source>The colour of the line</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../plot/CPlotSetupDialog.cpp" line="162"/>
+        <location filename="../plot/CPlotSetupDialog.cpp" line="157"/>
         <source>Blue</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Blau</translation>
     </message>
     <message>
-        <location filename="../plot/CPlotSetupDialog.cpp" line="162"/>
+        <location filename="../plot/CPlotSetupDialog.cpp" line="157"/>
         <source>Red</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Vermell</translation>
     </message>
     <message>
-        <location filename="../plot/CPlotSetupDialog.cpp" line="162"/>
+        <location filename="../plot/CPlotSetupDialog.cpp" line="157"/>
         <source>Yellow</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Groc</translation>
     </message>
     <message>
-        <location filename="../plot/CPlotSetupDialog.cpp" line="162"/>
+        <location filename="../plot/CPlotSetupDialog.cpp" line="157"/>
         <source>Green</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Verd</translation>
     </message>
     <message>
-        <location filename="../plot/CPlotSetupDialog.cpp" line="163"/>
+        <location filename="../plot/CPlotSetupDialog.cpp" line="158"/>
         <source>Purple</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../plot/CPlotSetupDialog.cpp" line="163"/>
+        <location filename="../plot/CPlotSetupDialog.cpp" line="158"/>
         <source>Cyan</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Cian</translation>
     </message>
     <message>
-        <location filename="../plot/CPlotSetupDialog.cpp" line="163"/>
+        <location filename="../plot/CPlotSetupDialog.cpp" line="158"/>
         <source>Orange</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../plot/CPlotSetupDialog.cpp" line="163"/>
+        <location filename="../plot/CPlotSetupDialog.cpp" line="158"/>
         <source>Grey</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../plot/CPlotSetupDialog.cpp" line="165"/>
+        <location filename="../plot/CPlotSetupDialog.cpp" line="161"/>
         <source>By its place in the graph</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../plot/CPlotSetupDialog.cpp" line="154"/>
+        <location filename="../plot/CPlotSetupDialog.cpp" line="215"/>
         <source>This value works over time only.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -6559,7 +6801,7 @@ Estructura desconeguda.</translation>
 <context>
     <name>CPlotTrack</name>
     <message>
-        <location filename="../plot/CPlotTrack.cpp" line="60"/>
+        <location filename="../plot/CPlotTrack.cpp" line="58"/>
         <source>Show the whole track. The mouse wheel zooms in around the point in focus.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -6567,12 +6809,12 @@ Estructura desconeguda.</translation>
 <context>
     <name>CPlotWidget</name>
     <message>
-        <location filename="../plot/CPlotWidget.cpp" line="79"/>
+        <location filename="../plot/CPlotWidget.cpp" line="85"/>
         <source>Reset Zoom</source>
         <translation type="unfinished">Reinicia Zoom</translation>
     </message>
     <message>
-        <location filename="../plot/CPlotWidget.cpp" line="214"/>
+        <location filename="../plot/CPlotWidget.cpp" line="289"/>
         <source>Hold CTRL key for vertical zoom, only.
 Hold ALT key for horizontal zoom, only.</source>
         <translation type="unfinished">Mantenir premuda la tecla CTRL només per a zoom vertical.
@@ -6796,7 +7038,7 @@ y: %4 m/px</translation>
         <translation>Temps transcorregut: %1</translation>
     </message>
     <message>
-        <location filename="../helpers/CProgressDialog.cpp" line="117"/>
+        <location filename="../helpers/CProgressDialog.cpp" line="115"/>
         <source>Elapsed time: %1 seconds.</source>
         <translation>Temps transcorregut: %1 segons.</translation>
     </message>
@@ -7100,61 +7342,61 @@ no és una definició de coordenada vàlida en el sistema:
         <translation>perfil: %1, alternativa: %2</translation>
     </message>
     <message>
-        <location filename="../gis/rte/router/CRouterBRouter.cpp" line="295"/>
+        <location filename="../gis/rte/router/CRouterBRouter.cpp" line="296"/>
         <source>Calculate route failed.</source>
         <translation>Ha fallat el càlcul de l&apos;itinerari.</translation>
     </message>
     <message>
-        <location filename="../gis/rte/router/CRouterBRouter.cpp" line="335"/>
-        <location filename="../gis/rte/router/CRouterBRouter.cpp" line="449"/>
+        <location filename="../gis/rte/router/CRouterBRouter.cpp" line="339"/>
+        <location filename="../gis/rte/router/CRouterBRouter.cpp" line="459"/>
         <source>this version of BRouter does not support more than 1 nogo-area</source>
         <translation>aquesta versió de BRouter no permet més d&apos;1 zona-nogo</translation>
     </message>
     <message>
-        <location filename="../gis/rte/router/CRouterBRouter.cpp" line="344"/>
-        <location filename="../gis/rte/router/CRouterBRouter.cpp" line="456"/>
+        <location filename="../gis/rte/router/CRouterBRouter.cpp" line="348"/>
+        <location filename="../gis/rte/router/CRouterBRouter.cpp" line="466"/>
         <source>response is empty</source>
         <translation>resposta buida</translation>
     </message>
     <message>
-        <location filename="../gis/rte/router/CRouterBRouter.cpp" line="350"/>
-        <location filename="../gis/rte/router/CRouterBRouter.cpp" line="465"/>
+        <location filename="../gis/rte/router/CRouterBRouter.cpp" line="354"/>
+        <location filename="../gis/rte/router/CRouterBRouter.cpp" line="475"/>
         <source>Failed to parse BRouter response (line %1): %2</source>
         <translation>Ha fallat l&apos;ànàlisi de la resposta de BRouter (línia %1): %2</translation>
     </message>
     <message>
-        <location filename="../gis/rte/router/CRouterBRouter.cpp" line="391"/>
+        <location filename="../gis/rte/router/CRouterBRouter.cpp" line="402"/>
         <source>Bad response from server: %1</source>
         <translation>Resposta dolenta del servidor: %1</translation>
     </message>
     <message>
-        <location filename="../gis/rte/router/CRouterBRouter.cpp" line="432"/>
+        <location filename="../gis/rte/router/CRouterBRouter.cpp" line="443"/>
         <source>&lt;b&gt;BRouter&lt;/b&gt;&lt;br/&gt;Routing request sent to server. Please wait...</source>
         <translation>&lt;b&gt;BRouter&lt;/b&gt;&lt;br/&gt;La petició d&apos;Itinerari s&apos;ha enviat al servidor. Si us plau, espereu...</translation>
     </message>
     <message>
-        <location filename="../gis/rte/router/CRouterBRouter.cpp" line="323"/>
-        <location filename="../gis/rte/router/CRouterBRouter.cpp" line="436"/>
+        <location filename="../gis/rte/router/CRouterBRouter.cpp" line="327"/>
+        <location filename="../gis/rte/router/CRouterBRouter.cpp" line="447"/>
         <source>Calculate route with %1</source>
         <translation>Calcular l&apos;itinerari amb %1</translation>
     </message>
     <message>
-        <location filename="../gis/rte/router/CRouterBRouter.cpp" line="485"/>
+        <location filename="../gis/rte/router/CRouterBRouter.cpp" line="495"/>
         <source>&lt;b&gt;BRouter&lt;/b&gt;&lt;br/&gt;Bad response from server:&lt;br/&gt;%1</source>
         <translation>&lt;b&gt;BRouter&lt;/b&gt;&lt;br/&gt;Resposta dolenta del servidor:&lt;br/&gt;%1</translation>
     </message>
     <message>
-        <location filename="../gis/rte/router/CRouterBRouter.cpp" line="479"/>
+        <location filename="../gis/rte/router/CRouterBRouter.cpp" line="489"/>
         <source>&lt;br/&gt;Calculation time: %1s</source>
         <translation>&lt;br/&gt;Calculant el temps: %1s</translation>
     </message>
     <message>
-        <location filename="../gis/rte/router/CRouterBRouter.cpp" line="521"/>
+        <location filename="../gis/rte/router/CRouterBRouter.cpp" line="531"/>
         <source>BRouter (Version %1.%2.%3)</source>
         <translation>BRouter (Versió %1.%2.%3)</translation>
     </message>
     <message>
-        <location filename="../gis/rte/router/CRouterBRouter.cpp" line="562"/>
+        <location filename="../gis/rte/router/CRouterBRouter.cpp" line="572"/>
         <source>online</source>
         <translation>En línia</translation>
     </message>
@@ -7942,13 +8184,13 @@ S&apos;ignorarà la base de dades asociada &apos;%3&apos;</translation>
     </message>
     <message>
         <location filename="../gis/rte/router/CRouterRoutino.cpp" line="394"/>
-        <location filename="../gis/rte/router/CRouterRoutino.cpp" line="470"/>
+        <location filename="../gis/rte/router/CRouterRoutino.cpp" line="471"/>
         <source>Required profile &apos;%1&apos; is not in the current profiles file.</source>
         <translation>Cal el perfil &apos;%1&apos; que no és al fitxer de perfils actual.</translation>
     </message>
     <message>
         <location filename="../gis/rte/router/CRouterRoutino.cpp" line="424"/>
-        <location filename="../gis/rte/router/CRouterRoutino.cpp" line="498"/>
+        <location filename="../gis/rte/router/CRouterRoutino.cpp" line="499"/>
         <source>Calculate route with %1</source>
         <translation>Calcular l&apos;itinerari amb %1</translation>
     </message>
@@ -8780,17 +9022,17 @@ Per a configurar l&apos;accés s&apos;ha de saber l&apos;adreça IP del disposit
 <context>
     <name>CScreenshotDialog</name>
     <message>
-        <location filename="../print/CScreenshotDialog.cpp" line="35"/>
+        <location filename="../print/CScreenshotDialog.cpp" line="36"/>
         <source>&lt;b&gt;Screenshot&lt;/b&gt;&lt;br/&gt;You can save or print a screenshot of your current map view. If the track profile is shown in it&apos;s own window it is appended to the screenshot. Check the pre-view below. </source>
         <translation>&lt;b&gt;Captura de pantalla&lt;/b&gt;&lt;br/&gt;Es pot guardar o imprimir una captura de pantalla de la vista activa de mapa. Si el perfil del track es mostra en la mateixa vista, s&apos;afegirà a la captura de pantalla. Comprova-ho en la visualització de baix. </translation>
     </message>
     <message>
-        <location filename="../print/CScreenshotDialog.cpp" line="57"/>
+        <location filename="../print/CScreenshotDialog.cpp" line="58"/>
         <source>Save screenshot...</source>
         <translation>Guardar la captura de pantalla...</translation>
     </message>
     <message>
-        <location filename="../print/CScreenshotDialog.cpp" line="102"/>
+        <location filename="../print/CScreenshotDialog.cpp" line="103"/>
         <source>Print Screenshot...</source>
         <translation>Imprimir la captura de pantalla...</translation>
     </message>
@@ -9753,7 +9995,7 @@ Cancel·lat a petició de l&apos;usuari.
 </translation>
     </message>
     <message>
-        <location filename="../../common/shell/CShell.cpp" line="179"/>
+        <location filename="../../common/shell/CShell.cpp" line="187"/>
         <source>!!! done !!!
 </source>
         <translation>¡¡¡ fet !!!
@@ -9763,12 +10005,12 @@ Cancel·lat a petició de l&apos;usuari.
 <context>
     <name>CShortcutSetupDialog</name>
     <message>
-        <location filename="../helpers/CShortcutSetupDialog.cpp" line="126"/>
+        <location filename="../helpers/CShortcutSetupDialog.cpp" line="138"/>
         <source>Shortcut already in use</source>
         <translation>Drecera ja en ús</translation>
     </message>
     <message>
-        <location filename="../helpers/CShortcutSetupDialog.cpp" line="127"/>
+        <location filename="../helpers/CShortcutSetupDialog.cpp" line="139"/>
         <source>The shortcut &apos;%1&apos; is already assigned to &apos;%2&apos;. Do you want to reassign it to &apos;%3&apos;?</source>
         <translation>La drecera &apos;%1&apos; està assignada a &apos;%2&apos;. Voleu La voleu reassignar a &apos;%3&apos;?</translation>
     </message>
@@ -10425,11 +10667,6 @@ from %2, built %3</source>
     <name>CSurfaceWidget</name>
     <message>
         <location filename="../gis/trk/surface/CSurfaceWidget.cpp" line="50"/>
-        <location filename="../gis/trk/surface/CSurfaceWidget.cpp" line="110"/>
-        <location filename="../gis/trk/surface/CSurfaceWidget.cpp" line="117"/>
-        <location filename="../gis/trk/surface/CSurfaceWidget.cpp" line="124"/>
-        <location filename="../gis/trk/surface/CSurfaceWidget.cpp" line="128"/>
-        <location filename="../gis/trk/surface/CSurfaceWidget.cpp" line="137"/>
         <source>Surfaces</source>
         <translation type="unfinished"></translation>
     </message>
@@ -10444,39 +10681,39 @@ from %2, built %3</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/surface/CSurfaceWidget.cpp" line="111"/>
+        <location filename="../gis/trk/surface/CSurfaceWidget.cpp" line="110"/>
         <source>The surface database covering this track is switched off. Switch it on in %1.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/surface/CSurfaceWidget.cpp" line="112"/>
-        <location filename="../gis/trk/surface/CSurfaceWidget.cpp" line="120"/>
+        <location filename="../gis/trk/surface/CSurfaceWidget.cpp" line="111"/>
+        <location filename="../gis/trk/surface/CSurfaceWidget.cpp" line="118"/>
         <source>Tool</source>
         <translation type="unfinished">Eina</translation>
     </message>
     <message>
-        <location filename="../gis/trk/surface/CSurfaceWidget.cpp" line="112"/>
-        <location filename="../gis/trk/surface/CSurfaceWidget.cpp" line="120"/>
+        <location filename="../gis/trk/surface/CSurfaceWidget.cpp" line="111"/>
+        <location filename="../gis/trk/surface/CSurfaceWidget.cpp" line="118"/>
         <source>Create Surface Database</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/surface/CSurfaceWidget.cpp" line="118"/>
+        <location filename="../gis/trk/surface/CSurfaceWidget.cpp" line="116"/>
         <source>No surface database covers this track. Build one from an OpenStreetMap extract (.osm.pbf, e.g. from download.geofabrik.de) with %1.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/surface/CSurfaceWidget.cpp" line="124"/>
+        <location filename="../gis/trk/surface/CSurfaceWidget.cpp" line="122"/>
         <source>Analyzing the track...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/surface/CSurfaceWidget.cpp" line="129"/>
+        <location filename="../gis/trk/surface/CSurfaceWidget.cpp" line="126"/>
         <source>Surfaces are shown for tracks in a project. Copy the track into a project to see them.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/surface/CSurfaceWidget.cpp" line="137"/>
+        <location filename="../gis/trk/surface/CSurfaceWidget.cpp" line="134"/>
         <source>The track is too short.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -10484,91 +10721,86 @@ from %2, built %3</source>
 <context>
     <name>CTableTrk</name>
     <message>
-        <location filename="../gis/trk/CTableTrk.cpp" line="90"/>
+        <location filename="../gis/trk/CTableTrk.cpp" line="207"/>
         <source>Time</source>
         <translation>Hora</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CTableTrk.cpp" line="91"/>
+        <location filename="../gis/trk/CTableTrk.cpp" line="209"/>
         <source>Ele.</source>
         <translation>Ele.</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CTableTrk.cpp" line="92"/>
+        <location filename="../gis/trk/CTableTrk.cpp" line="211"/>
         <source>Delta</source>
         <translation>Delta</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CTableTrk.cpp" line="93"/>
+        <location filename="../gis/trk/CTableTrk.cpp" line="213"/>
         <source>Dist.</source>
         <translation>Dist.</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CTableTrk.cpp" line="94"/>
+        <location filename="../gis/trk/CTableTrk.cpp" line="215"/>
         <source>Speed</source>
         <translation>Velocitat</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CTableTrk.cpp" line="95"/>
+        <location filename="../gis/trk/CTableTrk.cpp" line="217"/>
         <source>Slope</source>
         <translation>Pendent</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CTableTrk.cpp" line="96"/>
+        <location filename="../gis/trk/CTableTrk.cpp" line="219"/>
         <source>Ascent</source>
         <translation>Ascens</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CTableTrk.cpp" line="97"/>
+        <location filename="../gis/trk/CTableTrk.cpp" line="221"/>
         <source>Descent</source>
         <translation>Descens</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CTableTrk.cpp" line="98"/>
+        <location filename="../gis/trk/CTableTrk.cpp" line="223"/>
         <source>Position</source>
         <translation>Posició</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CTableTrk.cpp" line="152"/>
+        <location filename="../gis/trk/CTableTrk.cpp" line="260"/>
         <source>Double click to edit elevation value</source>
         <translation>Doble clic per a editar el valor de l&apos;elevació</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CTableTrk.cpp" line="180"/>
-        <location filename="../gis/trk/CTableTrk.cpp" line="186"/>
-        <location filename="../gis/trk/CTableTrk.cpp" line="189"/>
-        <location filename="../gis/trk/CTableTrk.cpp" line="193"/>
-        <location filename="../gis/trk/CTableTrk.cpp" line="203"/>
-        <location filename="../gis/trk/CTableTrk.cpp" line="205"/>
+        <location filename="../gis/trk/CTableTrk.cpp" line="347"/>
         <source>%1%2</source>
         <translation>%1%2</translation>
     </message>
     <message>
         <location filename="../gis/trk/CTableTrk.cpp" line="702"/>
         <source>Add Waypoint</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Afegir Fita</translation>
     </message>
     <message>
         <location filename="../gis/trk/CTableTrk.cpp" line="707"/>
         <source>Add Trackpoint Info</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Afegir Informació del Punt del Track.</translation>
     </message>
     <message>
         <location filename="../gis/trk/CTableTrk.cpp" line="714"/>
         <source>Cut Track...</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Tallar el Track...</translation>
     </message>
     <message>
         <location filename="../gis/trk/CTableTrk.cpp" line="731"/>
         <location filename="../gis/trk/CTableTrk.cpp" line="748"/>
         <source>Hide Points</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Amaga els Punts</translation>
     </message>
     <message>
         <location filename="../gis/trk/CTableTrk.cpp" line="737"/>
         <location filename="../gis/trk/CTableTrk.cpp" line="753"/>
         <source>Show Points</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Mostrar els punts</translation>
     </message>
     <message>
         <location filename="../gis/trk/CTableTrk.cpp" line="759"/>
@@ -10583,25 +10815,25 @@ from %2, built %3</source>
     <message>
         <location filename="../gis/trk/CTableTrk.cpp" line="766"/>
         <source>Reset Range</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Reiniciar l&apos;Interval</translation>
     </message>
 </context>
 <context>
     <name>CTableTrkInfo</name>
     <message>
-        <location filename="../gis/trk/CTableTrkInfo.cpp" line="26"/>
+        <location filename="../gis/trk/CTableTrkInfo.cpp" line="31"/>
         <source>Edit...</source>
         <translation>Edita...</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CTableTrkInfo.cpp" line="27"/>
+        <location filename="../gis/trk/CTableTrkInfo.cpp" line="32"/>
         <source>Delete</source>
         <translation>Suprimeix</translation>
     </message>
     <message>
         <location filename="../gis/trk/CTableTrkInfo.cpp" line="60"/>
         <source>Distance</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Distància</translation>
     </message>
     <message>
         <location filename="../gis/trk/CTableTrkInfo.cpp" line="61"/>
@@ -10609,7 +10841,7 @@ from %2, built %3</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CTableTrkInfo.cpp" line="54"/>
+        <location filename="../gis/trk/CTableTrkInfo.cpp" line="62"/>
         <source>Description</source>
         <translation>Descripció</translation>
     </message>
@@ -10617,17 +10849,17 @@ from %2, built %3</source>
 <context>
     <name>CTcxProject</name>
     <message>
-        <location filename="../gis/tcx/CTcxProject.cpp" line="74"/>
+        <location filename="../gis/tcx/CTcxProject.cpp" line="73"/>
         <source>Failed to load file %1...</source>
         <translation>Error en carregar el fitxer %1...</translation>
     </message>
     <message>
-        <location filename="../gis/tcx/CTcxProject.cpp" line="92"/>
+        <location filename="../gis/tcx/CTcxProject.cpp" line="91"/>
         <source>Failed to open %1</source>
         <translation>Error en obrir %1</translation>
     </message>
     <message>
-        <location filename="../gis/tcx/CTcxProject.cpp" line="99"/>
+        <location filename="../gis/tcx/CTcxProject.cpp" line="98"/>
         <source>Failed to read: %1
 line %2, column %3:
  %4</source>
@@ -10636,78 +10868,78 @@ línia %2, columna %3:
  %4</translation>
     </message>
     <message>
-        <location filename="../gis/tcx/CTcxProject.cpp" line="109"/>
+        <location filename="../gis/tcx/CTcxProject.cpp" line="108"/>
         <source>Not a TCX file: %1</source>
         <translation>No és un fitxer TCX: %1</translation>
     </message>
     <message>
-        <location filename="../gis/tcx/CTcxProject.cpp" line="117"/>
+        <location filename="../gis/tcx/CTcxProject.cpp" line="116"/>
         <source>This TCX file contains at least 1 workout, but neither an activity nor a course. As workouts do not contain position data, they can not be imported to QMapShack.</source>
         <translation>Aquest fitxer TCX conté almenys 1 exercici, però cap activitat o camí. Els exercicis que no tenen dades de posició, no es poden importar a QMapShack.</translation>
     </message>
     <message>
-        <location filename="../gis/tcx/CTcxProject.cpp" line="121"/>
+        <location filename="../gis/tcx/CTcxProject.cpp" line="120"/>
         <source>This TCX file does not contain any activity or course: %1</source>
         <translation>Aquest fitxer TCX no conté cap activitat ni cap camí: %1</translation>
     </message>
     <message>
-        <location filename="../gis/tcx/CTcxProject.cpp" line="337"/>
+        <location filename="../gis/tcx/CTcxProject.cpp" line="335"/>
         <source>File exists ...</source>
         <translation>El fitxer ja existeix ...</translation>
     </message>
     <message>
-        <location filename="../gis/tcx/CTcxProject.cpp" line="338"/>
+        <location filename="../gis/tcx/CTcxProject.cpp" line="336"/>
         <source>The file exists and it has not been created by QMapShack. If you press &apos;yes&apos; all data in this file will be lost. Even if this file contains data and has been loaded by QMapShack, QMapShack might not be able to load and store all elements of this file.  Those elements will be lost. I recommend to use another file. &lt;b&gt;Do you really want to overwrite the file?&lt;/b&gt;</source>
         <translation>Aquest fitxer ja existeix i no s&apos;ha creat a QMapShack. Si premeu &apos;si&apos; es perdrà tota la informació d&apos;aquest fitxer. Fins i tot si aquest fitxer té informació i s&apos;ha carregat a QMapShack, QMapShack no pot carregar i emmagatzemar tota la informació existent en aquest fitxer. La informació es perdrà. Recomano utilitzar un altre fitxer. Segur que voleu sobreescriure el fitxer?</translation>
     </message>
     <message>
-        <location filename="../gis/tcx/CTcxProject.cpp" line="378"/>
+        <location filename="../gis/tcx/CTcxProject.cpp" line="375"/>
         <source>The track &lt;b&gt;%1&lt;/b&gt; you have selected contains trackpoints with invalid timestamps. Device might not accept the generated TCX course file if left as is. &lt;b&gt;Do you want to apply a filter with constant speed (10 m/s) and continue?&lt;/b&gt;</source>
         <translation>El track &lt;b&gt;%1&lt;/b&gt; que heu seleccionat conté punts de track amb marques horàries invàlides. Pot ser que el dispositiu no accepti el fitxer de camí TCX que s&apos;ha generat si ho deixeu així. &lt;b&gt;Voleu aplicar un filtre amb velocitat constant de (10 m/s) i continuar?&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="../gis/tcx/CTcxProject.cpp" line="404"/>
+        <location filename="../gis/tcx/CTcxProject.cpp" line="401"/>
         <source>Course</source>
         <translation>Camí</translation>
     </message>
     <message>
-        <location filename="../gis/tcx/CTcxProject.cpp" line="405"/>
+        <location filename="../gis/tcx/CTcxProject.cpp" line="402"/>
         <source>Activity</source>
         <translation>Activitat</translation>
     </message>
     <message>
-        <location filename="../gis/tcx/CTcxProject.cpp" line="406"/>
+        <location filename="../gis/tcx/CTcxProject.cpp" line="403"/>
         <source>Cancel</source>
         <translation>Cancel·la</translation>
     </message>
     <message>
-        <location filename="../gis/tcx/CTcxProject.cpp" line="377"/>
+        <location filename="../gis/tcx/CTcxProject.cpp" line="374"/>
         <source>Track with invalid timestamps...</source>
         <translation>Track amb marques horàries invàlides...</translation>
     </message>
     <message>
-        <location filename="../gis/tcx/CTcxProject.cpp" line="397"/>
+        <location filename="../gis/tcx/CTcxProject.cpp" line="394"/>
         <source>Activity or course?</source>
         <translation>Activitat o camí?</translation>
     </message>
     <message>
-        <location filename="../gis/tcx/CTcxProject.cpp" line="399"/>
+        <location filename="../gis/tcx/CTcxProject.cpp" line="396"/>
         <source>QMapShack does not know how track &lt;b&gt;%1&lt;/b&gt; should be saved. &lt;b&gt;Do you want to save it as a course or as an activity? &lt;/b&gt;Remember that only waypoints close enough to the track will be saved when saving as a course. Waypoints will not be saved when saving as an activity.</source>
         <translation>QMapShack no sap en quin format vols desar el track &lt;b&gt;%1&lt;/b&gt; . &lt;b&gt;El vols desar com a camí o com a activitat ? &lt;/b&gt;Si el deseu com a camí, sols es desaran les fites molt properes al track. Si el deseu com a activitat les fites no es desaran.</translation>
     </message>
     <message>
-        <location filename="../gis/tcx/CTcxProject.cpp" line="490"/>
+        <location filename="../gis/tcx/CTcxProject.cpp" line="481"/>
         <source>Failed to create file &apos;%1&apos;</source>
         <translation>Ha fallat la creació del fitxer &apos;%1&apos;</translation>
     </message>
     <message>
-        <location filename="../gis/tcx/CTcxProject.cpp" line="509"/>
+        <location filename="../gis/tcx/CTcxProject.cpp" line="498"/>
         <source>Failed to write file &apos;%1&apos;</source>
         <translation>Error en escriure al fitxer &apos;%1&apos;</translation>
     </message>
     <message>
-        <location filename="../gis/tcx/CTcxProject.cpp" line="493"/>
-        <location filename="../gis/tcx/CTcxProject.cpp" line="510"/>
+        <location filename="../gis/tcx/CTcxProject.cpp" line="483"/>
+        <location filename="../gis/tcx/CTcxProject.cpp" line="499"/>
         <source>Saving GIS data failed...</source>
         <translation>Error desant dades GIS...</translation>
     </message>
@@ -10787,24 +11019,113 @@ línia %2, columna %3:
     </message>
 </context>
 <context>
+    <name>CToolExportImg</name>
+    <message>
+        <location filename="../../common/export/CToolExportImg.cpp" line="29"/>
+        <source>required</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../common/export/CToolExportImg.cpp" line="33"/>
+        <source>default: 1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../common/export/CToolExportImg.cpp" line="34"/>
+        <location filename="../../common/export/CToolExportImg.cpp" line="35"/>
+        <source>default: the description</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../common/export/CToolExportImg.cpp" line="36"/>
+        <source>default: empty</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../common/export/CToolExportImg.cpp" line="37"/>
+        <source>default: none</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../common/export/CToolExportImg.cpp" line="38"/>
+        <source>default: 20</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../common/export/CToolExportImg.cpp" line="57"/>
+        <source>The map&apos;s name. The device lists the map by it in its map list. At most 50 characters.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../common/export/CToolExportImg.cpp" line="60"/>
+        <source>The number of the map&apos;s first tile, 8 digits; a large map has several tiles, numbered on from this one. Every map on a device needs numbers of its own: maps whose numbers overlap get in each other&apos;s way.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../common/export/CToolExportImg.cpp" line="63"/>
+        <source>Identifies the map on the device, 1 to 65535. Every map on a device needs a family ID of its own.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../common/export/CToolExportImg.cpp" line="65"/>
+        <source>Product within the family, 1 to 65535. Stored in the map; where a device shows or uses it is not known.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../common/export/CToolExportImg.cpp" line="68"/>
+        <source>Name of the map family. Stored in the map; where a device shows it is not known.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../common/export/CToolExportImg.cpp" line="70"/>
+        <source>Name of the map series. Stored in the map; where a device shows it is not known.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../common/export/CToolExportImg.cpp" line="72"/>
+        <source>Name of the area the map covers. Stored in the map; where a device shows it is not known.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../common/export/CToolExportImg.cpp" line="74"/>
+        <source>Copyright notice. Stored in the map; where a device shows it is not known.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../common/export/CToolExportImg.cpp" line="76"/>
+        <source>0 to 255. Where maps overlap, the one with the higher value is drawn on top.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../common/export/CToolExportImg.cpp" line="146"/>
+        <source>Export failed</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../common/export/CToolExportImg.cpp" line="147"/>
+        <source>Could not create a temporary folder: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>CTrkArrangeDialog</name>
     <message>
-        <location filename="../gis/trk/CTrkArrangeDialog.cpp" line="170"/>
+        <location filename="../gis/trk/CTrkArrangeDialog.cpp" line="177"/>
         <source>Map</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CTrkArrangeDialog.cpp" line="184"/>
+        <location filename="../gis/trk/CTrkArrangeDialog.cpp" line="179"/>
         <source>Summary</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CTrkArrangeDialog.cpp" line="186"/>
+        <location filename="../gis/trk/CTrkArrangeDialog.cpp" line="181"/>
         <source>Activities</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CTrkArrangeDialog.cpp" line="188"/>
+        <location filename="../gis/trk/CTrkArrangeDialog.cpp" line="183"/>
         <source>Comment</source>
         <translation type="unfinished">Comentari</translation>
     </message>
@@ -10814,47 +11135,47 @@ línia %2, columna %3:
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CTrkArrangeDialog.cpp" line="190"/>
+        <location filename="../gis/trk/CTrkArrangeDialog.cpp" line="187"/>
         <source>Surface</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CTrkArrangeDialog.cpp" line="174"/>
+        <location filename="../gis/trk/CTrkArrangeDialog.cpp" line="189"/>
         <source>Track point information</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CTrkArrangeDialog.cpp" line="176"/>
+        <location filename="../gis/trk/CTrkArrangeDialog.cpp" line="191"/>
         <source>Track points</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CTrkArrangeDialog.cpp" line="180"/>
+        <location filename="../gis/trk/CTrkArrangeDialog.cpp" line="195"/>
         <source>Graph</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CTrkArrangeDialog.cpp" line="191"/>
+        <location filename="../gis/trk/CTrkArrangeDialog.cpp" line="206"/>
         <source>Graph %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CTrkArrangeDialog.cpp" line="192"/>
+        <location filename="../gis/trk/CTrkArrangeDialog.cpp" line="207"/>
         <source>Graph %1: %2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CTrkArrangeDialog.cpp" line="254"/>
+        <location filename="../gis/trk/CTrkArrangeDialog.cpp" line="268"/>
         <source>Row %1 is in use. Make smaller or take out: %2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CTrkArrangeDialog.cpp" line="266"/>
+        <location filename="../gis/trk/CTrkArrangeDialog.cpp" line="280"/>
         <source>Column %1 is in use. Make smaller or take out: %2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CTrkArrangeDialog.cpp" line="499"/>
+        <location filename="../gis/trk/CTrkArrangeDialog.cpp" line="506"/>
         <source>New graph</source>
         <translation type="unfinished"></translation>
     </message>
@@ -10862,122 +11183,122 @@ línia %2, columna %3:
 <context>
     <name>CTrkFilterWindow</name>
     <message>
-        <location filename="../gis/trk/CTrkFilterWindow.cpp" line="67"/>
+        <location filename="../gis/trk/CTrkFilterWindow.cpp" line="81"/>
         <source>Reduce visible track points</source>
         <translation>Redueix els punts visibles del track</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CTrkFilterWindow.cpp" line="68"/>
+        <location filename="../gis/trk/CTrkFilterWindow.cpp" line="82"/>
         <source>Hide Points (Douglas Peuker)</source>
         <translation type="unfinished">Amagar Punts (Douglas Peuker)</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CTrkFilterWindow.cpp" line="70"/>
+        <location filename="../gis/trk/CTrkFilterWindow.cpp" line="84"/>
         <source>Hide Zero Speed Drift</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CTrkFilterWindow.cpp" line="72"/>
+        <location filename="../gis/trk/CTrkFilterWindow.cpp" line="86"/>
         <source>Hide Invalid Points</source>
         <translation type="unfinished">Amagar Punts Invàlids</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CTrkFilterWindow.cpp" line="73"/>
+        <location filename="../gis/trk/CTrkFilterWindow.cpp" line="87"/>
         <source>Reset Hidden Track Points</source>
         <translation type="unfinished">Reinicia els Punts Amagats del Track</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CTrkFilterWindow.cpp" line="74"/>
+        <location filename="../gis/trk/CTrkFilterWindow.cpp" line="88"/>
         <source>Remove Track Points</source>
         <translation type="unfinished">Suprimeix Punts del Track</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CTrkFilterWindow.cpp" line="76"/>
+        <location filename="../gis/trk/CTrkFilterWindow.cpp" line="90"/>
         <source>Change elevation of track points</source>
         <translation>Canvia l&apos;elevació dels punts del track</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CTrkFilterWindow.cpp" line="77"/>
+        <location filename="../gis/trk/CTrkFilterWindow.cpp" line="91"/>
         <source>Smooth Profile (Median Method)</source>
         <translation type="unfinished">Perfil Suau (Median Mètode)</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CTrkFilterWindow.cpp" line="79"/>
+        <location filename="../gis/trk/CTrkFilterWindow.cpp" line="93"/>
         <source>Interpolate Elevation Data</source>
         <translation type="unfinished">Interpolar Dades d&apos;Altitud</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CTrkFilterWindow.cpp" line="82"/>
+        <location filename="../gis/trk/CTrkFilterWindow.cpp" line="96"/>
         <source>Replace Elevation Data</source>
         <translation type="unfinished">Substitueix les Dades d&apos;Altitud</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CTrkFilterWindow.cpp" line="83"/>
+        <location filename="../gis/trk/CTrkFilterWindow.cpp" line="97"/>
         <source>Offset Elevation</source>
         <translation type="unfinished">Desplaçament de la Elevació</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CTrkFilterWindow.cpp" line="85"/>
+        <location filename="../gis/trk/CTrkFilterWindow.cpp" line="99"/>
         <source>Change timestamp of track points</source>
         <translation>Canvia la data i hora dels punts del track</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CTrkFilterWindow.cpp" line="86"/>
+        <location filename="../gis/trk/CTrkFilterWindow.cpp" line="100"/>
         <source>Change Time</source>
         <translation type="unfinished">Canviar l&apos;Hora</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CTrkFilterWindow.cpp" line="87"/>
+        <location filename="../gis/trk/CTrkFilterWindow.cpp" line="101"/>
         <source>Obscure Timestamps</source>
         <translation type="unfinished">Marques horàries inhabituals</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CTrkFilterWindow.cpp" line="88"/>
+        <location filename="../gis/trk/CTrkFilterWindow.cpp" line="102"/>
         <source>Change Speed</source>
         <translation type="unfinished">Canviar Velocitat</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CTrkFilterWindow.cpp" line="90"/>
+        <location filename="../gis/trk/CTrkFilterWindow.cpp" line="104"/>
         <source>Miscellaneous</source>
         <translation>Miscel·lània</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CTrkFilterWindow.cpp" line="92"/>
+        <location filename="../gis/trk/CTrkFilterWindow.cpp" line="106"/>
         <source>Remove Extension from all Track Points</source>
         <translation type="unfinished">Suprimir l&apos;extensió de tots els Punts del Track</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CTrkFilterWindow.cpp" line="94"/>
+        <location filename="../gis/trk/CTrkFilterWindow.cpp" line="108"/>
         <source>Split Segments into Tracks</source>
         <translation type="unfinished">Divideix els segments en Tracks</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CTrkFilterWindow.cpp" line="96"/>
+        <location filename="../gis/trk/CTrkFilterWindow.cpp" line="110"/>
         <source>Convert track subpoints to points</source>
         <translation type="unfinished">Convertir a punts els subpunts del track</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CTrkFilterWindow.cpp" line="98"/>
+        <location filename="../gis/trk/CTrkFilterWindow.cpp" line="112"/>
         <source>Calculate Terrain Slope</source>
         <translation type="unfinished">Calcular el Pendent del Terreny</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CTrkFilterWindow.cpp" line="100"/>
+        <location filename="../gis/trk/CTrkFilterWindow.cpp" line="114"/>
         <source>Change Start Point</source>
         <translation type="unfinished">Canviar el punt d&apos;inici</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CTrkFilterWindow.cpp" line="102"/>
+        <location filename="../gis/trk/CTrkFilterWindow.cpp" line="116"/>
         <source>Cut Loops</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CTrkFilterWindow.cpp" line="103"/>
+        <location filename="../gis/trk/CTrkFilterWindow.cpp" line="117"/>
         <source>Split Track</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CTrkFilterWindow.cpp" line="114"/>
+        <location filename="../gis/trk/CTrkFilterWindow.cpp" line="134"/>
         <source>Filter: %1</source>
         <translation type="unfinished"></translation>
     </message>
@@ -10985,27 +11306,27 @@ línia %2, columna %3:
 <context>
     <name>CTrkInfoPanel</name>
     <message>
-        <location filename="../gis/trk/CTrkInfoPanel.cpp" line="100"/>
+        <location filename="../gis/trk/CTrkInfoPanel.cpp" line="119"/>
         <source>Activities are listed when the track has more than one.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CTrkInfoPanel.cpp" line="118"/>
+        <location filename="../gis/trk/CTrkInfoPanel.cpp" line="136"/>
         <source>Edit: %1 · %2 · %3</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CTrkInfoPanel.cpp" line="119"/>
+        <location filename="../gis/trk/CTrkInfoPanel.cpp" line="137"/>
         <source>description</source>
         <translation type="unfinished">descripció</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CTrkInfoPanel.cpp" line="120"/>
+        <location filename="../gis/trk/CTrkInfoPanel.cpp" line="138"/>
         <source>comment</source>
         <translation type="unfinished">comentari</translation>
     </message>
     <message>
-        <location filename="../gis/trk/CTrkInfoPanel.cpp" line="121"/>
+        <location filename="../gis/trk/CTrkInfoPanel.cpp" line="139"/>
         <source>links</source>
         <translation type="unfinished"></translation>
     </message>
@@ -11014,13 +11335,13 @@ línia %2, columna %3:
     <name>CTrkReadout</name>
     <message>
         <location filename="../gis/trk/CTrkReadout.cpp" line="109"/>
-        <location filename="../gis/trk/CTrkReadout.cpp" line="193"/>
+        <location filename="../gis/trk/CTrkReadout.cpp" line="206"/>
         <source>Point</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../gis/trk/CTrkReadout.cpp" line="109"/>
-        <location filename="../gis/trk/CTrkReadout.cpp" line="196"/>
+        <location filename="../gis/trk/CTrkReadout.cpp" line="209"/>
         <source>Range</source>
         <translation type="unfinished"></translation>
     </message>
@@ -11030,28 +11351,30 @@ línia %2, columna %3:
     <message>
         <location filename="../gis/trk/CTrkScenarioStore.cpp" line="90"/>
         <source>Standard</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Estàndard</translation>
     </message>
 </context>
 <context>
     <name>CTrkStyleWindow</name>
     <message>
-        <location filename="../gis/trk/CTrkStyleWindow.cpp" line="39"/>
+        <location filename="../gis/trk/CTrkStyleWindow.cpp" line="38"/>
         <source>Automatic (track&apos;s range)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CTrkStyleWindow.cpp" line="41"/>
+        <location filename="../gis/trk/CTrkStyleWindow.cpp" line="39"/>
+        <location filename="../gis/trk/CTrkStyleWindow.cpp" line="42"/>
         <source>This track</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CTrkStyleWindow.cpp" line="42"/>
+        <location filename="../gis/trk/CTrkStyleWindow.cpp" line="40"/>
+        <location filename="../gis/trk/CTrkStyleWindow.cpp" line="43"/>
         <source>All tracks</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/CTrkStyleWindow.cpp" line="88"/>
+        <location filename="../gis/trk/CTrkStyleWindow.cpp" line="89"/>
         <source>Style: %1</source>
         <translation type="unfinished"></translation>
     </message>
@@ -11061,19 +11384,19 @@ línia %2, columna %3:
     <message>
         <location filename="../gis/tnv/CTwoNavProject.cpp" line="75"/>
         <location filename="../gis/tnv/CTwoNavProject.cpp" line="161"/>
-        <location filename="../gis/tnv/serialization.cpp" line="512"/>
-        <location filename="../gis/tnv/serialization.cpp" line="539"/>
-        <location filename="../gis/tnv/serialization.cpp" line="549"/>
-        <location filename="../gis/tnv/serialization.cpp" line="565"/>
-        <location filename="../gis/tnv/serialization.cpp" line="591"/>
-        <location filename="../gis/tnv/serialization.cpp" line="649"/>
+        <location filename="../gis/tnv/serialization.cpp" line="513"/>
+        <location filename="../gis/tnv/serialization.cpp" line="540"/>
+        <location filename="../gis/tnv/serialization.cpp" line="550"/>
+        <location filename="../gis/tnv/serialization.cpp" line="566"/>
+        <location filename="../gis/tnv/serialization.cpp" line="593"/>
+        <location filename="../gis/tnv/serialization.cpp" line="651"/>
         <source>Error...</source>
         <translation>Error...</translation>
     </message>
     <message>
         <location filename="../gis/tnv/CTwoNavProject.cpp" line="76"/>
         <location filename="../gis/tnv/CTwoNavProject.cpp" line="161"/>
-        <location filename="../gis/tnv/serialization.cpp" line="513"/>
+        <location filename="../gis/tnv/serialization.cpp" line="514"/>
         <source>Failed to open %1.</source>
         <translation>Error en obrir %1.</translation>
     </message>
@@ -11083,15 +11406,15 @@ línia %2, columna %3:
         <translation>Desa les dades GIS a...</translation>
     </message>
     <message>
-        <location filename="../gis/tnv/serialization.cpp" line="540"/>
-        <location filename="../gis/tnv/serialization.cpp" line="550"/>
+        <location filename="../gis/tnv/serialization.cpp" line="541"/>
+        <location filename="../gis/tnv/serialization.cpp" line="551"/>
         <source>Only support lon/lat WGS 84 format.</source>
         <translation>Sols s&apos;admet lon/lat en format WGS 84.</translation>
     </message>
     <message>
-        <location filename="../gis/tnv/serialization.cpp" line="565"/>
-        <location filename="../gis/tnv/serialization.cpp" line="591"/>
-        <location filename="../gis/tnv/serialization.cpp" line="649"/>
+        <location filename="../gis/tnv/serialization.cpp" line="566"/>
+        <location filename="../gis/tnv/serialization.cpp" line="593"/>
+        <location filename="../gis/tnv/serialization.cpp" line="651"/>
         <source>Failed to read data.</source>
         <translation>Error en llegir les dades.</translation>
     </message>
@@ -11486,2031 +11809,2031 @@ El fitxer(s) original %3 encara existeix com a %4 - es podrà esborrar manualmen
 <context>
     <name>CWptIconManager</name>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="71"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="77"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="83"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="89"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="95"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="101"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="107"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="113"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="119"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="125"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="131"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="137"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="143"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="149"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="155"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="161"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="167"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="173"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="179"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="185"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="191"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="197"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="203"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="209"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="215"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="221"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="227"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="233"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="239"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="245"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="251"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="257"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="263"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="269"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="275"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="281"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="287"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="293"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="299"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="305"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="311"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="317"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="323"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="329"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="335"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="341"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="347"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="353"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="359"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="365"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="371"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="377"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="383"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="389"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="395"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="401"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="407"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="413"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="419"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="425"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="431"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="437"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="443"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="449"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="455"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="461"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="467"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="473"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="479"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="485"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="491"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="497"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="503"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="509"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="515"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="521"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="527"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="533"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="539"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="545"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="551"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="557"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="563"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="569"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="575"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="581"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="587"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="593"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="599"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="605"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="611"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="617"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="623"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="629"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="62"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="68"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="74"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="80"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="86"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="92"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="98"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="104"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="110"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="116"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="122"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="128"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="134"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="140"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="146"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="152"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="158"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="164"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="170"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="176"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="182"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="188"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="194"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="200"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="206"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="212"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="218"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="224"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="230"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="236"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="242"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="248"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="254"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="260"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="266"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="272"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="278"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="284"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="290"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="296"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="302"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="308"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="314"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="320"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="326"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="332"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="338"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="344"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="350"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="356"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="362"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="368"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="374"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="380"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="386"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="392"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="398"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="404"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="410"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="416"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="422"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="428"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="434"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="440"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="446"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="452"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="458"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="464"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="470"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="476"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="482"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="488"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="494"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="500"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="506"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="512"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="518"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="524"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="530"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="536"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="542"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="548"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="554"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="560"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="566"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="572"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="578"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="584"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="590"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="596"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="602"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="608"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="614"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="620"/>
         <source>markers</source>
         <translation>marcadors</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="78"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="84"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="90"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="96"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="630"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="69"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="75"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="81"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="87"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="621"/>
         <source>dot</source>
         <translation>punt</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="78"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="84"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="90"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="96"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="69"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="75"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="81"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="87"/>
         <source>city</source>
         <translation>ciutat</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="102"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="108"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="114"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="528"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="540"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="691"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="93"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="99"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="105"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="519"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="531"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="682"/>
         <source>flag</source>
         <translation>bandera</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="102"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="120"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="138"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="156"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="174"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="192"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="210"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="228"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="246"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="264"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="282"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="300"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="318"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="336"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="354"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="372"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="390"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="408"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="426"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="444"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="462"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="480"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="498"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="946"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="964"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="970"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="976"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1000"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="93"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="111"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="129"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="147"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="165"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="183"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="201"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="219"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="237"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="255"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="273"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="291"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="309"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="327"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="345"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="363"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="381"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="399"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="417"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="435"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="453"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="471"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="489"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="937"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="955"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="961"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="967"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="991"/>
         <source>red</source>
         <translation>vermell</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="108"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="126"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="144"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="162"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="180"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="198"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="216"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="234"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="252"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="270"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="288"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="306"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="324"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="342"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="360"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="378"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="396"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="414"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="432"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="450"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="468"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="486"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="504"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="934"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="99"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="117"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="135"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="153"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="171"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="189"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="207"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="225"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="243"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="261"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="279"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="297"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="315"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="333"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="351"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="369"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="387"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="405"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="423"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="441"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="459"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="477"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="495"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="925"/>
         <source>blue</source>
         <translation>blau</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="114"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="132"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="150"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="168"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="186"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="204"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="222"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="240"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="258"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="276"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="294"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="312"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="330"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="348"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="366"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="384"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="402"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="420"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="438"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="456"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="474"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="492"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="510"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="940"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="946"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="952"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="970"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="994"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="105"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="123"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="141"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="159"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="177"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="195"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="213"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="231"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="249"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="267"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="285"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="303"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="321"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="339"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="357"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="375"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="393"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="411"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="429"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="447"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="465"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="483"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="501"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="931"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="937"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="943"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="961"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="985"/>
         <source>green</source>
         <translation>verd</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="120"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="126"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="132"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="111"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="117"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="123"/>
         <source>pin</source>
         <translation>fixar</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="138"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="144"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="150"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="129"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="135"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="141"/>
         <source>block</source>
         <translation>bloca</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="138"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="144"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="150"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="156"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="162"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="168"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="174"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="180"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="186"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="192"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="198"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="204"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="210"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="216"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="222"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="228"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="234"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="240"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="246"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="252"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="258"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="129"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="135"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="141"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="147"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="153"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="159"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="165"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="171"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="177"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="183"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="189"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="195"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="201"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="207"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="213"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="219"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="225"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="231"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="237"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="243"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="249"/>
         <source>shape</source>
         <translation>forma</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="156"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="162"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="168"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="600"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="770"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="776"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="782"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="147"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="153"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="159"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="591"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="761"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="767"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="773"/>
         <source>circle</source>
         <translation>cercle</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="174"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="180"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="186"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="165"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="171"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="177"/>
         <source>diamond</source>
         <translation>rombe</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="192"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="198"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="204"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="183"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="189"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="195"/>
         <source>oval</source>
         <translation>oval</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="210"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="216"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="222"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="201"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="207"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="213"/>
         <source>rectangle</source>
         <translation>rectangle</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="228"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="234"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="240"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="618"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="624"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="219"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="225"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="231"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="609"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="615"/>
         <source>square</source>
         <translation>quadrat</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="246"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="252"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="258"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="237"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="243"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="249"/>
         <source>triangle</source>
         <translation>triangle</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="264"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="270"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="276"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="282"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="288"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="294"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="300"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="306"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="312"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="318"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="324"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="330"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="255"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="261"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="267"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="273"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="279"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="285"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="291"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="297"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="303"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="309"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="315"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="321"/>
         <source>letter</source>
         <translation>carta</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="264"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="270"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="276"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="282"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="288"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="294"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="300"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="306"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="312"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="318"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="324"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="330"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="336"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="342"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="348"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="354"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="360"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="366"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="372"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="378"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="384"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="390"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="396"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="402"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="408"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="414"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="420"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="426"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="432"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="438"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="444"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="450"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="456"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="462"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="468"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="474"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="480"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="486"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="492"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="498"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="504"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="510"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="255"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="261"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="267"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="273"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="279"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="285"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="291"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="297"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="303"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="309"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="315"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="321"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="327"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="333"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="339"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="345"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="351"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="357"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="363"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="369"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="375"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="381"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="387"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="393"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="399"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="405"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="411"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="417"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="423"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="429"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="435"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="441"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="447"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="453"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="459"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="465"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="471"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="477"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="483"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="489"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="495"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="501"/>
         <source>alphanumerical</source>
         <translation>alfanumèric</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="336"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="342"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="348"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="354"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="360"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="366"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="372"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="378"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="384"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="390"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="396"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="402"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="408"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="414"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="420"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="426"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="432"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="438"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="444"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="450"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="456"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="462"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="468"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="474"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="480"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="486"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="492"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="498"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="504"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="510"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="327"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="333"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="339"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="345"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="351"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="357"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="363"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="369"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="375"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="381"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="387"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="393"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="399"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="405"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="411"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="417"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="423"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="429"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="435"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="441"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="447"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="453"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="459"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="465"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="471"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="477"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="483"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="489"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="495"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="501"/>
         <source>number</source>
         <translation>número</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="516"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="507"/>
         <source>residence</source>
         <translation> residència</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="516"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1164"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1170"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1176"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1182"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1194"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1200"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1230"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1236"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1254"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1284"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1356"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1362"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1386"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1398"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1404"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1410"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1428"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1440"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1446"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1476"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1482"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1488"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1494"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1500"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1506"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1518"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1530"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1536"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1542"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1548"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1578"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1590"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1608"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1620"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1626"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1632"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1638"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1644"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="507"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1155"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1161"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1167"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1173"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1185"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1191"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1221"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1227"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1245"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1275"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1347"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1353"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1377"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1389"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1395"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1401"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1419"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1431"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1437"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1467"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1473"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1479"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1485"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1491"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1497"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1509"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1521"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1527"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1533"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1539"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1569"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1581"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1599"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1611"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1617"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1623"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1629"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1635"/>
         <source>building</source>
         <translation>edifici</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="522"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="513"/>
         <source>favorite</source>
         <translation>preferit</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="534"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="525"/>
         <source>crossing</source>
         <translation>cruïlla</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="546"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="537"/>
         <source>trail head</source>
         <translation>inici de camí</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="552"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="543"/>
         <source>bike trail</source>
         <translation>ruta de bicicleta</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="606"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="612"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="597"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="603"/>
         <source>smiley</source>
         <translation>somriure</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1765"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1756"/>
         <source>Final Location</source>
         <translation>Ubicació Final</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1771"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1762"/>
         <source>Physical Stage</source>
         <translation> Etapa Física</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1777"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1768"/>
         <source>Reference Waypoint</source>
         <translation>Fita de referència</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1783"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1774"/>
         <source>Trailhead</source>
         <translation> Inici del camí</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1789"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1780"/>
         <source>Virtual Stage</source>
         <translation>Etapa Virtual</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1868"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1859"/>
         <source>afro</source>
         <translation>afro</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1874"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1865"/>
         <source>alien</source>
         <translation>extraterrestre</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1880"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1871"/>
         <source>ball cap</source>
         <translation>gorra de pilota</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1886"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1877"/>
         <source>big ears</source>
         <translation>orelles grans</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1892"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1883"/>
         <source>biker</source>
         <translation>ciclista</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1898"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1889"/>
         <source>bug</source>
         <translation>insecte</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1904"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1895"/>
         <source>cat</source>
         <translation>gat</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1910"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1901"/>
         <source>dog</source>
         <translation>gos</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="630"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="621"/>
         <source>waypoint</source>
         <translation>fita</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="637"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="643"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="628"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="634"/>
         <source>anchor</source>
         <translation>ancora</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="679"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="685"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="670"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="676"/>
         <source>beacon</source>
         <translation>balisa</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="697"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="703"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="688"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="694"/>
         <source>diver down flag</source>
         <translation>bandera de bus a l&apos;aigua</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="709"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="700"/>
         <source>man overboard</source>
         <translation>home a l&apos;aigua</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="715"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="721"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="727"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="706"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="712"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="718"/>
         <source>area</source>
         <translation>àrea</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="921"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="927"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="933"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="939"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="945"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="951"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="957"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="963"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="969"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="975"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="981"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="987"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="993"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="999"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="912"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="918"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="924"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="930"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="936"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="942"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="948"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="954"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="960"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="966"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="972"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="978"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="984"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="990"/>
         <source>navaid</source>
         <translation>ajuda a la navegació</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="922"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="913"/>
         <source>amber</source>
         <translation>ambre</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="928"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="919"/>
         <source>black</source>
         <translation>negre</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="673"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="952"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="976"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="988"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="994"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1000"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="664"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="943"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="967"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="979"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="985"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="991"/>
         <source>white</source>
         <translation>blanc</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="958"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="949"/>
         <source>orange</source>
         <translation>taronja</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="982"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="973"/>
         <source>violet</source>
         <translation>violeta</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1006"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1012"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1018"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1024"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1030"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1036"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1042"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1048"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1054"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1060"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1066"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1072"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1078"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1084"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1090"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1096"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1102"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1108"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1114"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1120"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1126"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1132"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1138"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1144"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1150"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1156"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="997"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1003"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1009"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1015"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1021"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1027"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1033"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1039"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1045"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1051"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1057"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1063"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1069"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1075"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1081"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1087"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1093"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1099"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1105"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1111"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1117"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1123"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1129"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1135"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1141"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1147"/>
         <source>cycling</source>
         <translation>ciclisme</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1007"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1013"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1019"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1025"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="998"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1004"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1010"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1016"/>
         <source>category</source>
         <translation>categoria</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1031"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1022"/>
         <source>danger</source>
         <translation>perill</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1037"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1028"/>
         <source>first aid</source>
         <translation>primers auxilis</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1043"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1386"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1392"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1398"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1404"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1410"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1452"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1626"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1632"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1638"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1644"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1034"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1377"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1383"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1389"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1395"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1401"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1443"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1617"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1623"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1629"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1635"/>
         <source>food</source>
         <translation>menjar</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1049"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1040"/>
         <source>generic</source>
         <translation>genèric</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1055"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1046"/>
         <source>hors category</source>
         <translation>fora de categoria</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1061"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1052"/>
         <source>left</source>
         <translation>esquerra</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1067"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1058"/>
         <source>right</source>
         <translation>dreta</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1073"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1064"/>
         <source>sprint</source>
         <translation>esprint</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1079"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1070"/>
         <source>straight</source>
         <translation>recte</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1085"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1076"/>
         <source>summit</source>
         <translation>cim</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1091"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1082"/>
         <source>valley</source>
         <translation>vall</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1097"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1088"/>
         <source>water</source>
         <translation>aigua</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1103"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1094"/>
         <source>left fork</source>
         <translation>bifurcació esquerra</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1109"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1100"/>
         <source>right fork</source>
         <translation>bifurcació dreta</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1115"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1106"/>
         <source>middle fork</source>
         <translation>bifurcació central</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1121"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1112"/>
         <source>slight left</source>
         <translation>una mica a l&apos;esquerra</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1127"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1118"/>
         <source>sharp left</source>
         <translation>ben a l&apos;esquerra</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1133"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1124"/>
         <source>slight right</source>
         <translation>una mica a la dreta</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1139"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1130"/>
         <source>sharp right</source>
         <translation>ben a la dreta</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1145"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1136"/>
         <source>uturn</source>
         <translation>Canvia de sentit</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1151"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1142"/>
         <source>start</source>
         <translation>inici</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1157"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1148"/>
         <source>end</source>
         <translation>final</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1163"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1169"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1175"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1181"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1187"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1193"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1199"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1205"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1211"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1217"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1223"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1229"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1235"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1241"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1247"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1253"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1259"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1265"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1271"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1277"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1283"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1289"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1295"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1301"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1307"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1313"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1319"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1325"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1331"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1337"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1343"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1349"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1355"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1361"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1367"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1373"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1379"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1385"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1391"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1397"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1403"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1409"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1415"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1421"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1427"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1433"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1439"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1445"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1451"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1457"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1463"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1469"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1475"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1481"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1487"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1493"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1499"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1505"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1511"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1517"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1523"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1529"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1535"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1541"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1547"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1553"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1559"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1565"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1571"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1577"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1583"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1589"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1595"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1601"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1607"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1613"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1619"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1625"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1631"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1637"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1643"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1649"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1655"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1154"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1160"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1166"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1172"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1178"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1184"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1190"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1196"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1202"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1208"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1214"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1220"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1226"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1232"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1238"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1244"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1250"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1256"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1262"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1268"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1274"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1280"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1286"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1292"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1298"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1304"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1310"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1316"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1322"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1328"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1334"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1340"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1346"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1352"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1358"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1364"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1370"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1376"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1382"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1388"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1394"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1400"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1406"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1412"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1418"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1424"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1430"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1436"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1442"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1448"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1454"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1460"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1466"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1472"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1478"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1484"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1490"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1496"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1502"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1508"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1514"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1520"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1526"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1532"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1538"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1544"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1550"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1556"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1562"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1568"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1574"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1580"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1586"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1592"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1598"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1604"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1610"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1616"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1622"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1628"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1634"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1640"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1646"/>
         <source>poi</source>
         <translation>punt d&apos;interès</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1164"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1170"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1176"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1182"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1155"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1161"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1167"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1173"/>
         <source>bank</source>
         <translation>banc</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1200"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1191"/>
         <source>church</source>
         <translation>esglesia</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1218"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1209"/>
         <source>mine</source>
         <translation>mina</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1218"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1230"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1236"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1374"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1416"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1428"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1464"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1470"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1608"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1209"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1221"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1227"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1365"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1407"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1419"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1455"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1461"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1599"/>
         <source>landmark</source>
         <translation>fita</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1230"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1236"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1221"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1227"/>
         <source>tower</source>
         <translation>torre</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1187"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1241"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1247"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1253"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1259"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1265"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1271"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1277"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1283"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1289"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1307"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1313"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1319"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1325"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1331"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1337"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1343"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1409"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1505"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1178"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1232"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1238"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1244"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1250"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1256"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1262"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1268"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1274"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1280"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1298"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1304"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1310"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1316"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1322"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1328"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1334"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1400"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1496"/>
         <source>transport</source>
         <translation>transport</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1584"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1575"/>
         <source>golf course</source>
         <translation>camp de golf</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1916"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1907"/>
         <source>dreadlocks</source>
         <translation>rastes</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1922"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1913"/>
         <source>female1</source>
         <translation>dona1</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1928"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1919"/>
         <source>female2</source>
         <translation>dona2</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1934"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1925"/>
         <source>female3</source>
         <translation>dona3</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1940"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1931"/>
         <source>goatee</source>
         <translation>perilla</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1946"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1937"/>
         <source>kung-fu</source>
         <translation>kung-fu</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1952"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1943"/>
         <source>pig</source>
         <translation>porc</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1958"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1949"/>
         <source>pirate</source>
         <translation>pirata</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1964"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1955"/>
         <source>ranger</source>
         <translation>guardabosc</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1970"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1961"/>
         <source>spike</source>
         <translation>eriço</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1976"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1967"/>
         <source>sumo</source>
         <translation>sumo</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1982"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1973"/>
         <source>blonde</source>
         <translation>rosa</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1988"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1979"/>
         <source>clown</source>
         <translation>pallasso</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1994"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1985"/>
         <source>glasses</source>
         <translation>ulleres</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="2000"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1991"/>
         <source>panda</source>
         <translation>panda</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="2129"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="2120"/>
         <source>More...</source>
         <translation>Mes...</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="636"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="642"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="648"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="654"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="660"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="666"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="672"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="678"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="684"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="690"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="696"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="702"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="708"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="714"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="720"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="726"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="732"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="738"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="744"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="750"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="756"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="762"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1253"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1295"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1301"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1307"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1313"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1349"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1409"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1463"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="627"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="633"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="639"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="645"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="651"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="657"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="663"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="669"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="675"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="681"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="687"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="693"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="699"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="705"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="711"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="717"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="723"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="729"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="735"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="741"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="747"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="753"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1244"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1286"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1292"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1298"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1304"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1340"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1400"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1454"/>
         <source>marine</source>
         <translation>marina</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="84"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="90"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="96"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="102"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="108"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="114"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="120"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="126"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="132"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="138"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="144"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="150"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="174"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="186"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="228"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="240"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="516"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="528"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="534"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="546"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="552"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="558"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="564"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="570"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="576"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="588"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="600"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="618"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="630"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="637"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="649"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="655"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="661"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="667"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="673"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="679"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="697"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="703"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="709"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="715"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="721"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="727"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="776"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="782"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="788"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="794"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="800"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="807"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="813"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="819"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="825"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="831"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="837"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="843"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="849"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="855"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="861"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="867"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="873"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="879"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="885"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="922"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="928"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="934"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="940"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="946"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="952"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="958"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="964"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="970"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="976"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="982"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="988"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="994"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1000"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1085"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1164"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1188"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1194"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1200"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1206"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1212"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1218"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1224"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1230"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1236"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1242"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1248"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1254"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1260"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1284"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1290"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1296"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1320"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1338"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1344"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1350"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1356"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1362"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1368"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1374"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1380"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1386"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1392"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1398"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1404"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1410"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1416"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1422"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1428"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1434"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1440"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1446"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1452"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1458"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1464"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1470"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1476"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1482"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1488"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1494"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1500"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1506"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1512"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1518"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1524"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1530"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1536"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1548"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1554"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1560"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1566"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1578"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1584"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1590"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1596"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1602"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1608"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1614"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1620"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1626"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1632"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1638"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1644"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1650"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1656"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1663"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1669"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="75"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="81"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="87"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="93"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="99"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="105"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="111"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="117"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="123"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="129"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="135"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="141"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="165"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="177"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="219"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="231"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="507"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="519"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="525"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="537"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="543"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="549"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="555"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="561"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="567"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="579"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="591"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="609"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="621"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="628"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="640"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="646"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="652"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="658"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="664"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="670"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="688"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="694"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="700"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="706"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="712"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="718"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="767"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="773"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="779"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="785"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="791"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="798"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="804"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="810"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="816"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="822"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="828"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="834"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="840"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="846"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="852"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="858"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="864"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="870"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="876"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="913"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="919"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="925"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="931"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="937"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="943"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="949"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="955"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="961"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="967"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="973"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="979"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="985"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="991"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1076"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1155"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1179"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1185"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1191"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1197"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1203"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1209"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1215"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1221"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1227"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1233"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1239"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1245"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1251"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1275"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1281"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1287"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1311"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1329"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1335"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1341"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1347"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1353"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1359"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1365"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1371"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1377"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1383"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1389"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1395"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1401"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1407"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1413"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1419"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1425"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1431"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1437"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1443"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1449"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1455"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1461"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1467"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1473"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1479"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1485"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1491"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1497"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1503"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1509"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1515"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1521"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1527"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1539"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1545"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1551"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1557"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1569"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1575"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1581"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1587"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1593"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1599"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1605"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1611"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1617"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1623"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1629"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1635"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1641"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1647"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1654"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1660"/>
         <source>etrex</source>
         <translation>ètrex</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="558"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="549"/>
         <source>atv</source>
         <translation>vehicle tot terreny</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="558"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="564"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="570"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="576"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="549"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="555"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="561"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="567"/>
         <source>vehicle</source>
         <translation>vehicle</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="564"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="555"/>
         <source>car</source>
         <translation>cotxe</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="570"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="561"/>
         <source>truck</source>
         <translation>camió</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="576"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="567"/>
         <source>wrecker</source>
         <translation>demolidor</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="582"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="573"/>
         <source>water hydrant</source>
         <translation>boca d&apos;incendi</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="588"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="579"/>
         <source>mile marker</source>
         <translation> senyal quilomètric</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="594"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="585"/>
         <source>tracback point</source>
         <translation>punt de seguiment</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="605"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1867"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1873"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1879"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1885"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1891"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1897"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1903"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1909"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1915"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1921"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1927"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1933"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1939"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1945"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1951"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1957"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1963"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1969"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1975"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1981"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1987"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1993"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1999"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="596"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1858"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1864"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1870"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1876"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1882"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1888"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1894"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1900"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1906"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1912"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1918"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1924"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1930"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1936"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1942"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1948"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1954"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1960"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1966"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1972"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1978"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1984"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1990"/>
         <source>contact</source>
         <translation>contacte</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="649"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="640"/>
         <source>bell</source>
         <translation>campana</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="655"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="646"/>
         <source>horn</source>
         <translation>clàxon</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="661"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="652"/>
         <source>light</source>
         <translation>llum</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="667"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="658"/>
         <source>skull and crossbones</source>
         <translation>bandera pirata</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="673"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="664"/>
         <source>buoy</source>
         <translation>boia</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="679"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="670"/>
         <source>radio</source>
         <translation>radio</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="733"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="724"/>
         <source>reef</source>
         <translation>escull</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="739"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="730"/>
         <source>weed bed</source>
         <translation>llit d&apos;herbes</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="745"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="736"/>
         <source>dropoff</source>
         <translation>lloc de recollida</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="751"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="742"/>
         <source>dock</source>
         <translation>moll</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="757"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="748"/>
         <source>bait and tackle</source>
         <translation>canya i esquer</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="763"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="754"/>
         <source>stump</source>
         <translation>tronc</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="769"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="775"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="781"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="787"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="793"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="799"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1229"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1235"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="760"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="766"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="772"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="778"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="784"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="790"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1220"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1226"/>
         <source>aerial</source>
         <translation>aeri</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="788"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="779"/>
         <source>glider area</source>
         <translation>àrea de planadors</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="794"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="785"/>
         <source>ultralight area</source>
         <translation>àrea d&apos;ultralleugers</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="800"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="791"/>
         <source>parachute area</source>
         <translation>àrea de paracaigudisme</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="806"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="812"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="818"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="824"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="830"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="836"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="842"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="848"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="854"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="860"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="866"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="872"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="878"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="884"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="890"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="896"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="902"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="908"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="914"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1571"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="797"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="803"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="809"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="815"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="821"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="827"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="833"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="839"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="845"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="851"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="857"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="863"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="869"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="875"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="881"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="887"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="893"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="899"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="905"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1562"/>
         <source>hunting</source>
         <translation>caça</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="807"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="798"/>
         <source>big game</source>
         <translation>caça major</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="813"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="804"/>
         <source>blind</source>
         <translation>cec</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="819"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="810"/>
         <source>blood trail</source>
         <translation>rastre de sang</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="825"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="816"/>
         <source>cover</source>
         <translation>cobrir</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="831"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="822"/>
         <source>covey</source>
         <translation>bandada</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="837"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="828"/>
         <source>food source</source>
         <translation>dipòsit d&apos;aliments</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="843"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="834"/>
         <source>furbearer</source>
         <translation>animal de pell</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="849"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="840"/>
         <source>small game</source>
         <translation>caça menor</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="855"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="846"/>
         <source>animal tracks</source>
         <translation>rastres d&apos;animals</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="861"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="852"/>
         <source>treed quarry</source>
         <translation>pedrera amb arbres</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="867"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="858"/>
         <source>tree stand</source>
         <translation> post de caça</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="873"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="864"/>
         <source>upland game</source>
         <translation>caça menor al bosc</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="879"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="870"/>
         <source>waterfowl</source>
         <translation>ocells aquàtics</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="885"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="876"/>
         <source>water source</source>
         <translation>font d&apos;aigua</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="891"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="882"/>
         <source>dog running</source>
         <translation>gossos deslligats</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="897"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="888"/>
         <source>dog pointing</source>
         <translation>gos de mostra</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="903"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="894"/>
         <source>dog treed</source>
         <translation>gos acorralant</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="909"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="900"/>
         <source>dog sitting</source>
         <translation>gossera</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="915"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="906"/>
         <source>dog unknown</source>
         <translation>gos desconegut</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1188"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1179"/>
         <source>bridge</source>
         <translation>pont</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1206"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1197"/>
         <source>cemetery</source>
         <translation>cementiri</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1212"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1203"/>
         <source>military</source>
         <translation>militar</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1224"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1215"/>
         <source>oil field</source>
         <translation> camp petrolífer</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1242"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1233"/>
         <source>toll booth</source>
         <translation>peatge</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1248"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1239"/>
         <source>tunnel</source>
         <translation>tunel</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1254"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1245"/>
         <source>gas station</source>
         <translation>benzinera</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1260"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1266"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1272"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1278"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1251"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1257"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1263"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1269"/>
         <source>parking</source>
         <translation>parquing</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1284"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1275"/>
         <source>car rental</source>
         <translation>lloguer de cotxes</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1290"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1281"/>
         <source>truck stop</source>
         <translation> àrea de servei</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1296"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1287"/>
         <source>boat ramp</source>
         <translation>rampa de varada</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1302"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1293"/>
         <source>marina</source>
         <translation>port</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1308"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1299"/>
         <source>ferry</source>
         <translation>ferry</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1314"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1305"/>
         <source>seaplane</source>
         <translation> hidroavió</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1320"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1311"/>
         <source>transportation</source>
         <translation>transport</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1326"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1317"/>
         <source>funicular</source>
         <translation>funicular</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1332"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1323"/>
         <source>railway</source>
         <translation>via de tren</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1338"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1329"/>
         <source>airport</source>
         <translation>aeroport</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1344"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1335"/>
         <source>heliport</source>
         <translation>heliport</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1349"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1367"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1391"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1421"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1505"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1340"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1358"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1382"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1412"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1496"/>
         <source>outdoors</source>
         <translation>a l&apos;aire lliure</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1349"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1355"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1361"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1367"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1340"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1346"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1352"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1358"/>
         <source>accommodation</source>
         <translation>allotjament</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1350"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1341"/>
         <source>campground</source>
         <translation>càmping</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1356"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1347"/>
         <source>lodge</source>
         <translation>refugi</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1362"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1353"/>
         <source>lodging</source>
         <translation>allotjament</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1368"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1359"/>
         <source>rv park</source>
         <translation> càmping de caravanes</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1374"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1365"/>
         <source>dam</source>
         <translation>presa</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1380"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1371"/>
         <source>levee</source>
         <translation>dic</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1386"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1377"/>
         <source>bar</source>
         <translation>bar</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1392"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1383"/>
         <source>drinking water</source>
         <translation>aigua potable</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1398"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1389"/>
         <source>fast food</source>
         <translation> menjar ràpid</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1404"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1395"/>
         <source>pizza</source>
         <translation>pizza</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1410"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1401"/>
         <source>restaurant</source>
         <translation>restaurant</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1416"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1407"/>
         <source>amusement park</source>
         <translation>parc d&apos;atraccions</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1422"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1413"/>
         <source>beach</source>
         <translation>platja</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1428"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1419"/>
         <source>ghost town</source>
         <translation>poble fantasma</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1434"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1425"/>
         <source>information</source>
         <translation>informació</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1440"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1431"/>
         <source>live theatre</source>
         <translation>teatre en viu</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1446"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1437"/>
         <source>museum</source>
         <translation>museu</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1452"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1443"/>
         <source>picnic area</source>
         <translation>àrea de picnic</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1458"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1464"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1449"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1455"/>
         <source>scenic area</source>
         <translation>paratge pintoresc</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1470"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1461"/>
         <source>zoo</source>
         <translation>zoo</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1476"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1467"/>
         <source>city hall</source>
         <translation>ajuntament</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1482"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1473"/>
         <source>library</source>
         <translation>biblioteca</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1488"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1479"/>
         <source>movie theater</source>
         <translation>cinema</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1494"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1485"/>
         <source>police station</source>
         <translation>comissaria</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1494"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1530"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1536"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1542"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1485"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1521"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1527"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1533"/>
         <source>help</source>
         <translation>ajuda</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1500"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1491"/>
         <source>post office</source>
         <translation>correus</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1506"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1497"/>
         <source>restroom</source>
         <translation>banys</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1512"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1503"/>
         <source>shower</source>
         <translation>dutxa</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1518"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1509"/>
         <source>scales</source>
         <translation>escales</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1518"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1509"/>
         <source>court</source>
         <translation>tribunal</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1524"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1515"/>
         <source>telephone</source>
         <translation>telèfon</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1530"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1521"/>
         <source>medical facility</source>
         <translation>centre mèdic</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1530"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1542"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1521"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1533"/>
         <source>hospital</source>
         <translation>hospital</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1536"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1527"/>
         <source>pharmacy</source>
         <translation>farmàcia</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1542"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1533"/>
         <source>hospital euro</source>
         <translation>hospital euro</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1548"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1539"/>
         <source>school</source>
         <translation>escola</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1553"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1559"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1565"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1571"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1577"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1583"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1589"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1595"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1601"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1607"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1613"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1544"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1550"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1556"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1562"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1568"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1574"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1580"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1586"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1592"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1598"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1604"/>
         <source>sport</source>
         <translation>esport</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1554"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1545"/>
         <source>bowling</source>
         <translation>bolera</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1560"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1551"/>
         <source>fishing area</source>
         <translation>àrea de pesca</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1566"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1557"/>
         <source>fishing hot sport facility</source>
         <translation> instal·lació de pesca molt sol·licitada</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1572"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1563"/>
         <source>hunting area</source>
         <translation>àrea de caça</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1578"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1569"/>
         <source>fitness center</source>
         <translation>gimnàs</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1578"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1569"/>
         <source>gym</source>
         <translation>gimnàs</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1590"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1581"/>
         <source>ice skating</source>
         <translation>pista de gel</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1596"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1587"/>
         <source>skiing area</source>
         <translation>àrea d&apos;esquí</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1602"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1593"/>
         <source>ski resort</source>
         <translation>estació d&apos;esquí</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1608"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1614"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1599"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1605"/>
         <source>stadium</source>
         <translation>estadi</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1620"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1611"/>
         <source>car repair</source>
         <translation>taller de reparació</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1626"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1617"/>
         <source>convenience store</source>
         <translation>botiga de queviures</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1632"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1623"/>
         <source>department store</source>
         <translation>grans magatzems</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1638"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1629"/>
         <source>shopping center</source>
         <translation>Centre comercial</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1638"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1629"/>
         <source>supermarket</source>
         <translation>supermercat</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1644"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1635"/>
         <source>winery</source>
         <translation>celler</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1644"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1635"/>
         <source>bottle shop</source>
         <translation>botiga de licors</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1650"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1641"/>
         <source>forest</source>
         <translation>bosc</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1650"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1656"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1641"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1647"/>
         <source>land</source>
         <translation>terra</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1656"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1647"/>
         <source>park</source>
         <translation>parc</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1662"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1663"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1668"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1674"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1680"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1686"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1692"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1698"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1704"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1710"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1716"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1722"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1728"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1734"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1740"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1746"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1752"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1758"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1764"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1770"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1776"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1782"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1788"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1794"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1800"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1806"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1812"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1818"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1824"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1830"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1836"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1842"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1848"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1854"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1860"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1653"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1654"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1659"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1665"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1671"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1677"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1683"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1689"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1695"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1701"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1707"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1713"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1719"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1725"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1731"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1737"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1743"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1749"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1755"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1761"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1767"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1773"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1779"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1785"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1791"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1797"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1803"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1809"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1815"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1821"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1827"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1833"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1839"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1845"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1851"/>
         <source>geocache</source>
         <translation>geocerca</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1669"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1660"/>
         <source>geocache found</source>
         <translation>trobat geocache</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1681"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1795"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1672"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1786"/>
         <source>traditional cache</source>
         <translation>amagatall típic</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1687"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1693"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1801"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1678"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1684"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1792"/>
         <source>multi cache</source>
         <translation>amagatall múltiple</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1699"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1807"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1690"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1798"/>
         <source>unknown cache</source>
         <translation>amagatall desconegut</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1705"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1696"/>
         <source>letterbox hybrid</source>
         <translation>bústia híbrida</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1717"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1813"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1708"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1804"/>
         <source>wherigo cache</source>
         <translation>amagatall on vaig</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1741"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1819"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1732"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1810"/>
         <source>event cache</source>
         <translation>amagatall d&apos;esdeveniments</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1747"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1825"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1738"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1816"/>
         <source>mega-event cache</source>
         <translation>amagatall de grans esdeveniments</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1753"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1831"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1744"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1822"/>
         <source>giga-event cache</source>
         <translation>amagatall de molt grans esdeveniments</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1759"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1837"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1750"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1828"/>
         <source>cache in trash out event</source>
         <translation>memòria cau de la paperera fora d&apos;activitat</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1723"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1843"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1714"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1834"/>
         <source>earthcache</source>
         <translation>amagatall terrestre</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1711"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1849"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1702"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1840"/>
         <source>letterbox cache</source>
         <translation>amagatall bústia</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1729"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1855"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1720"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1846"/>
         <source>virtual cache</source>
         <translation>amagatall virtual</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1735"/>
-        <location filename="../helpers/CWptIconManager.cpp" line="1861"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1726"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1852"/>
         <source>webcam cache</source>
         <translation>amagatall webcam</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="1675"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="1666"/>
         <source>puzzle cache</source>
         <translation>amagatall puzzle</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="2018"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="2009"/>
         <source>external</source>
         <translation>extern</translation>
     </message>
     <message>
-        <location filename="../helpers/CWptIconManager.cpp" line="2137"/>
+        <location filename="../helpers/CWptIconManager.cpp" line="2128"/>
         <source>Clear List</source>
         <translation>Neteja la Llista</translation>
     </message>
@@ -14975,24 +15298,128 @@ Light comes from the northwest.</source>
         <translation type="vanished">-</translation>
     </message>
     <message>
-        <location filename="../gis/prj/IDetailsPrj.ui" line="43"/>
+        <location filename="../gis/prj/IDetailsPrj.ui" line="49"/>
         <source>Show only items with this text in name, description, comment or properties</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/prj/IDetailsPrj.ui" line="46"/>
+        <location filename="../gis/prj/IDetailsPrj.ui" line="52"/>
         <source>start typing...</source>
         <translation type="unfinished">comença a escriure ...</translation>
     </message>
     <message>
-        <location filename="../gis/prj/IDetailsPrj.ui" line="75"/>
+        <location filename="../gis/prj/IDetailsPrj.ui" line="78"/>
         <source>Show all items with their details</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/prj/IDetailsPrj.ui" line="78"/>
+        <location filename="../gis/prj/IDetailsPrj.ui" line="81"/>
         <source>Details</source>
         <translation type="unfinished">Detalls</translation>
+    </message>
+    <message>
+        <location filename="../gis/prj/IDetailsPrj.ui" line="94"/>
+        <source>Setup of the page. A * marks a changed selection.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gis/prj/IDetailsPrj.ui" line="107"/>
+        <source>Choose what the page shows</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gis/prj/IDetailsPrj.ui" line="110"/>
+        <source>Contents</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gis/prj/IDetailsPrj.ui" line="240"/>
+        <source>Summary</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gis/prj/IDetailsPrj.ui" line="246"/>
+        <source>Sums of all tracks</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gis/prj/IDetailsPrj.ui" line="249"/>
+        <source>Totals</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gis/prj/IDetailsPrj.ui" line="256"/>
+        <source>Sums of all tracks for each activity</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gis/prj/IDetailsPrj.ui" line="259"/>
+        <location filename="../gis/prj/IDetailsPrj.ui" line="294"/>
+        <source>Activities</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gis/prj/IDetailsPrj.ui" line="282"/>
+        <source>Tracks</source>
+        <translation type="unfinished">Tracks</translation>
+    </message>
+    <message>
+        <location filename="../gis/prj/IDetailsPrj.ui" line="291"/>
+        <source>Sums for each activity</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gis/prj/IDetailsPrj.ui" line="301"/>
+        <location filename="../gis/prj/IDetailsPrj.ui" line="383"/>
+        <location filename="../gis/prj/IDetailsPrj.ui" line="438"/>
+        <location filename="../gis/prj/IDetailsPrj.ui" line="483"/>
+        <source>Properties like time, rating and keywords</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gis/prj/IDetailsPrj.ui" line="304"/>
+        <location filename="../gis/prj/IDetailsPrj.ui" line="386"/>
+        <location filename="../gis/prj/IDetailsPrj.ui" line="441"/>
+        <location filename="../gis/prj/IDetailsPrj.ui" line="486"/>
+        <source>Facts</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gis/prj/IDetailsPrj.ui" line="311"/>
+        <location filename="../gis/prj/IDetailsPrj.ui" line="393"/>
+        <location filename="../gis/prj/IDetailsPrj.ui" line="448"/>
+        <location filename="../gis/prj/IDetailsPrj.ui" line="493"/>
+        <source>Description, comment and links</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gis/prj/IDetailsPrj.ui" line="314"/>
+        <location filename="../gis/prj/IDetailsPrj.ui" line="396"/>
+        <location filename="../gis/prj/IDetailsPrj.ui" line="451"/>
+        <location filename="../gis/prj/IDetailsPrj.ui" line="496"/>
+        <source>More information</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gis/prj/IDetailsPrj.ui" line="321"/>
+        <source>Points along the track</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gis/prj/IDetailsPrj.ui" line="324"/>
+        <location filename="../gis/prj/IDetailsPrj.ui" line="374"/>
+        <source>Waypoints</source>
+        <translation type="unfinished">Fites</translation>
+    </message>
+    <message>
+        <location filename="../gis/prj/IDetailsPrj.ui" line="331"/>
+        <source>Waypoints along the track with distances</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gis/prj/IDetailsPrj.ui" line="334"/>
+        <source>Roadbook</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../gis/prj/IDetailsPrj.ui" line="341"/>
@@ -15005,39 +15432,116 @@ Light comes from the northwest.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/prj/IDetailsPrj.ui" line="92"/>
+        <location filename="../gis/prj/IDetailsPrj.ui" line="403"/>
+        <source>Description, hint and attributes of geocaches</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gis/prj/IDetailsPrj.ui" line="406"/>
+        <source>Geocache details</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gis/prj/IDetailsPrj.ui" line="429"/>
+        <source>Routes</source>
+        <translation type="unfinished">Itineraris</translation>
+    </message>
+    <message>
+        <location filename="../gis/prj/IDetailsPrj.ui" line="474"/>
+        <source>Areas</source>
+        <translation type="unfinished">Àrees</translation>
+    </message>
+    <message>
+        <location filename="../gis/prj/IDetailsPrj.ui" line="519"/>
+        <source>Setup</source>
+        <translation type="unfinished">Configurar</translation>
+    </message>
+    <message>
+        <location filename="../gis/prj/IDetailsPrj.ui" line="525"/>
+        <source>Save the selection in the selected setup</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gis/prj/IDetailsPrj.ui" line="528"/>
+        <source>Save</source>
+        <translation type="unfinished">Desa</translation>
+    </message>
+    <message>
+        <location filename="../gis/prj/IDetailsPrj.ui" line="535"/>
+        <source>Save the selection under a name</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gis/prj/IDetailsPrj.ui" line="538"/>
+        <source>Save as...</source>
+        <translation type="unfinished">Anomena i desa...</translation>
+    </message>
+    <message>
+        <location filename="../gis/prj/IDetailsPrj.ui" line="545"/>
+        <source>Rename the selected setup</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gis/prj/IDetailsPrj.ui" line="548"/>
+        <source>Rename...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gis/prj/IDetailsPrj.ui" line="555"/>
+        <source>Delete the selected setup</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gis/prj/IDetailsPrj.ui" line="558"/>
+        <source>Delete</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gis/prj/IDetailsPrj.ui" line="565"/>
+        <source>Reset the selected setup to its default</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../gis/prj/IDetailsPrj.ui" line="568"/>
+        <source>Reset</source>
+        <translation type="unfinished">Reinicia</translation>
+    </message>
+    <message>
+        <location filename="../gis/prj/IDetailsPrj.ui" line="608"/>
+        <source>Clear Filter</source>
+        <translation type="unfinished">Neteja el Filtre</translation>
+    </message>
+    <message>
         <source>Keep order of project</source>
-        <translation>Mantenir l&apos;ordre del projecte</translation>
+        <translation type="vanished">Mantenir l&apos;ordre del projecte</translation>
     </message>
     <message>
-        <location filename="../gis/prj/IDetailsPrj.ui" line="97"/>
         <source>Sort along track (multiple)</source>
-        <translation>Ordena al llarg del track (diversos)</translation>
+        <translation type="vanished">Ordena al llarg del track (diversos)</translation>
     </message>
     <message>
-        <location filename="../gis/prj/IDetailsPrj.ui" line="102"/>
         <source>Sort along track (single)</source>
-        <translation>Ordena al llarg del track (un de sol)</translation>
+        <translation type="vanished">Ordena al llarg del track (un de sol)</translation>
     </message>
     <message>
-        <location filename="../gis/prj/IDetailsPrj.ui" line="107"/>
         <source>Track with details</source>
-        <translation>Track amb detalls</translation>
+        <translation type="vanished">Track amb detalls</translation>
     </message>
     <message>
-        <location filename="../gis/prj/IDetailsPrj.ui" line="115"/>
+        <location filename="../gis/prj/IDetailsPrj.ui" line="133"/>
         <source>Make all items of the project read-only or editable</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/prj/IDetailsPrj.ui" line="118"/>
-        <location filename="../gis/prj/IDetailsPrj.ui" line="142"/>
-        <location filename="../gis/prj/IDetailsPrj.ui" line="162"/>
+        <location filename="../gis/prj/IDetailsPrj.ui" line="136"/>
+        <location filename="../gis/prj/IDetailsPrj.ui" line="160"/>
+        <location filename="../gis/prj/IDetailsPrj.ui" line="180"/>
+        <location filename="../gis/prj/IDetailsPrj.ui" line="200"/>
         <source>...</source>
         <translation>...</translation>
     </message>
     <message>
-        <location filename="../gis/prj/IDetailsPrj.ui" line="139"/>
+        <location filename="../gis/prj/IDetailsPrj.ui" line="157"/>
         <source>Print diary</source>
         <translation>Imprimir diari</translation>
     </message>
@@ -15047,7 +15551,7 @@ Light comes from the northwest.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/prj/IDetailsPrj.ui" line="159"/>
+        <location filename="../gis/prj/IDetailsPrj.ui" line="197"/>
         <source>Rebuild diary.</source>
         <translation>Reconstrueix el diari.</translation>
     </message>
@@ -15105,118 +15609,81 @@ Light comes from the northwest.</source>
         <translation type="vanished">Commuta el mode de només lectura. S&apos;ha de desbloquejar l&apos;element per a editar-lo.</translation>
     </message>
     <message>
-        <location filename="../gis/trk/IDetailsTrk.ui" line="297"/>
-        <location filename="../gis/trk/IDetailsTrk.ui" line="367"/>
-        <location filename="../gis/trk/IDetailsTrk.ui" line="655"/>
-        <location filename="../gis/trk/IDetailsTrk.ui" line="684"/>
-        <location filename="../gis/trk/IDetailsTrk.ui" line="749"/>
-        <location filename="../gis/trk/IDetailsTrk.ui" line="775"/>
-        <location filename="../gis/trk/IDetailsTrk.ui" line="804"/>
-        <location filename="../gis/trk/IDetailsTrk.ui" line="874"/>
-        <location filename="../gis/trk/IDetailsTrk.ui" line="903"/>
-        <location filename="../gis/trk/IDetailsTrk.ui" line="1248"/>
-        <location filename="../gis/trk/IDetailsTrk.ui" line="1277"/>
-        <location filename="../gis/trk/IDetailsTrk.ui" line="1309"/>
-        <location filename="../gis/trk/IDetailsTrk.ui" line="1345"/>
-        <location filename="../gis/trk/IDetailsTrk.ui" line="1374"/>
-        <location filename="../gis/trk/IDetailsTrk.ui" line="1406"/>
-        <location filename="../gis/trk/IDetailsTrk.ui" line="1442"/>
-        <location filename="../gis/trk/IDetailsTrk.ui" line="1471"/>
-        <location filename="../gis/trk/IDetailsTrk.ui" line="1503"/>
+        <location filename="../gis/trk/IDetailsTrk.ui" line="151"/>
         <source>...</source>
         <translation>...</translation>
     </message>
     <message>
-        <location filename="../gis/trk/IDetailsTrk.ui" line="323"/>
-        <location filename="../gis/trk/IDetailsTrk.ui" line="521"/>
+        <location filename="../gis/trk/IDetailsTrk.ui" line="505"/>
         <source>-</source>
         <translation>-</translation>
     </message>
     <message>
-        <location filename="../gis/trk/IDetailsTrk.ui" line="588"/>
+        <location filename="../gis/trk/IDetailsTrk.ui" line="181"/>
         <source>Style</source>
         <translation>Estil</translation>
     </message>
     <message>
-        <location filename="../gis/trk/IDetailsTrk.ui" line="630"/>
         <source>Source</source>
-        <translation>Origen</translation>
+        <translation type="vanished">Origen</translation>
     </message>
     <message>
-        <location filename="../gis/trk/IDetailsTrk.ui" line="746"/>
-        <location filename="../gis/trk/IDetailsTrk.ui" line="1245"/>
-        <location filename="../gis/trk/IDetailsTrk.ui" line="1342"/>
-        <location filename="../gis/trk/IDetailsTrk.ui" line="1439"/>
         <source>Use user defined limits that only apply to this particular track.</source>
-        <translation>L&apos;ús dels límits definits per l&apos;usuari sols s&apos;apliquen en aquest track.</translation>
+        <translation type="vanished">L&apos;ús dels límits definits per l&apos;usuari sols s&apos;apliquen en aquest track.</translation>
     </message>
     <message>
-        <location filename="../gis/trk/IDetailsTrk.ui" line="801"/>
-        <location filename="../gis/trk/IDetailsTrk.ui" line="1306"/>
-        <location filename="../gis/trk/IDetailsTrk.ui" line="1403"/>
-        <location filename="../gis/trk/IDetailsTrk.ui" line="1500"/>
         <source>Use global user defined limits.</source>
-        <translation>Utilitza els límits globals definits per l&apos;usuari.</translation>
+        <translation type="vanished">Utilitza els límits globals definits per l&apos;usuari.</translation>
     </message>
     <message>
-        <location filename="../gis/trk/IDetailsTrk.ui" line="835"/>
         <source>Maximum</source>
-        <translation>Màxim</translation>
+        <translation type="vanished">Màxim</translation>
     </message>
     <message>
-        <location filename="../gis/trk/IDetailsTrk.ui" line="956"/>
         <source>Minimum</source>
-        <translation>Mínim</translation>
+        <translation type="vanished">Mínim</translation>
     </message>
     <message>
         <source>The track was imported to QMapShack and was changed. It does not show the original data anymore. Please see history for changes. </source>
         <translation type="vanished">Aquest track s&apos;ha importat a QMapShack I ha estat modificat. Ja no es poden mostrar les dades originals. Si us plau, mireu el historial per a veure les modificacions. </translation>
     </message>
     <message>
-        <location filename="../gis/trk/IDetailsTrk.ui" line="281"/>
+        <location filename="../gis/trk/IDetailsTrk.ui" line="135"/>
         <source>This Track is a NoGo-Line</source>
         <translation>Aquesta Track és una NoGo-Line</translation>
     </message>
     <message>
-        <location filename="../gis/trk/IDetailsTrk.ui" line="294"/>
+        <location filename="../gis/trk/IDetailsTrk.ui" line="148"/>
         <source>Make the item read-only or editable</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/IDetailsTrk.ui" line="652"/>
         <source>Set visibility of the arrows for this particular track.</source>
-        <translation>Mostra les fletxes en aquest track en concret.</translation>
+        <translation type="vanished">Mostra les fletxes en aquest track en concret.</translation>
     </message>
     <message>
-        <location filename="../gis/trk/IDetailsTrk.ui" line="681"/>
         <source>Set visibility of the arrows globally for all tracks that use the global settings.</source>
-        <translation>Mostra les fletxes a tots els tracks que utilitzin els paràmetres globals. </translation>
+        <translation type="vanished">Mostra les fletxes a tots els tracks que utilitzin els paràmetres globals. </translation>
     </message>
     <message>
-        <location filename="../gis/trk/IDetailsTrk.ui" line="772"/>
-        <location filename="../gis/trk/IDetailsTrk.ui" line="1274"/>
-        <location filename="../gis/trk/IDetailsTrk.ui" line="1371"/>
-        <location filename="../gis/trk/IDetailsTrk.ui" line="1468"/>
         <source>Automatic limits</source>
-        <translation>Límits automàtics</translation>
+        <translation type="vanished">Límits automàtics</translation>
     </message>
     <message>
-        <location filename="../gis/trk/IDetailsTrk.ui" line="871"/>
         <source>Change the line width for this particular track.</source>
-        <translation>Canvia l&apos;amplada de línia en aquest track en concret. </translation>
+        <translation type="vanished">Canvia l&apos;amplada de línia en aquest track en concret. </translation>
     </message>
     <message>
-        <location filename="../gis/trk/IDetailsTrk.ui" line="900"/>
         <source>Change the line width globally for all tracks that use the global settings.</source>
-        <translation>Canvia l&apos;amplada de línia a tots els tracks que utilitzin els paràmetres globals.  </translation>
+        <translation type="vanished">Canvia l&apos;amplada de línia a tots els tracks que utilitzin els paràmetres globals.  </translation>
     </message>
     <message>
-        <location filename="../gis/trk/IDetailsTrk.ui" line="1532"/>
+        <location filename="../gis/trk/IDetailsTrk.ui" line="210"/>
         <source>Activity</source>
         <translation>Activitat</translation>
     </message>
     <message>
-        <location filename="../gis/trk/IDetailsTrk.ui" line="1722"/>
+        <location filename="../gis/trk/IDetailsTrk.ui" line="294"/>
         <source>Filter</source>
         <translation>Filtre</translation>
     </message>
@@ -15233,7 +15700,7 @@ Light comes from the northwest.</source>
     <message>
         <location filename="../gis/trk/IDetailsTrk.ui" line="236"/>
         <source>Energy</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">Energia</translation>
     </message>
     <message>
         <location filename="../gis/trk/IDetailsTrk.ui" line="262"/>
@@ -15251,12 +15718,12 @@ Light comes from the northwest.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/IDetailsTrk.ui" line="320"/>
+        <location filename="../gis/trk/IDetailsTrk.ui" line="326"/>
         <source>Scenario: the layout, graphs, limits and table columns shown below. A * marks unsaved changes.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/IDetailsTrk.ui" line="336"/>
+        <location filename="../gis/trk/IDetailsTrk.ui" line="342"/>
         <source>Arrange the parts and graphs shown below, and save them with limits and table columns</source>
         <translation type="unfinished"></translation>
     </message>
@@ -15266,7 +15733,7 @@ Light comes from the northwest.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/IDetailsTrk.ui" line="339"/>
+        <location filename="../gis/trk/IDetailsTrk.ui" line="345"/>
         <source>Scenario</source>
         <translation type="unfinished"></translation>
     </message>
@@ -15356,7 +15823,7 @@ Light comes from the northwest.</source>
 <context>
     <name>IDevice</name>
     <message>
-        <location filename="../device/IDevice.cpp" line="293"/>
+        <location filename="../device/IDevice.cpp" line="291"/>
         <source>There is another project with the same name. If you press &apos;ok&apos; it will be removed and replaced.</source>
         <translation>Ja existeix un projecte amb el mateix nom. Si premeu el botó &apos;D&apos;acord&apos; el suprimireu i el substituireu pel nou.</translation>
     </message>
@@ -15737,24 +16204,21 @@ Light comes from the northwest.</source>
 <context>
     <name>IFilterChangeStartPoint</name>
     <message>
-        <location filename="../gis/trk/filter/IFilterChangeStartPoint.ui" line="20"/>
+        <location filename="../gis/trk/filter/IFilterChangeStartPoint.ui" line="14"/>
         <source>Form</source>
         <translation>Formulari</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterChangeStartPoint.ui" line="49"/>
         <source>Start Track at Point:</source>
-        <translation>Iniciar el Track al punt Point:</translation>
+        <translation type="vanished">Iniciar el Track al punt Point:</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterChangeStartPoint.ui" line="72"/>
         <source>...</source>
-        <translation>...</translation>
+        <translation type="vanished">...</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterChangeStartPoint.ui" line="108"/>
         <source>&lt;b&gt;Change Start Point&lt;/b&gt;</source>
-        <translation>&lt;b&gt;Canviar el punt d&apos;inici&lt;/b&gt;</translation>
+        <translation type="vanished">&lt;b&gt;Canviar el punt d&apos;inici&lt;/b&gt;</translation>
     </message>
     <message>
         <location filename="../gis/trk/filter/IFilterChangeStartPoint.ui" line="35"/>
@@ -15785,19 +16249,17 @@ Light comes from the northwest.</source>
         <translation>Formulari</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterDelete.ui" line="45"/>
         <source>&lt;b&gt;Remove Track Points&lt;/b&gt;</source>
-        <translation>&lt;b&gt;Suprimeix Punts del Track&lt;/b&gt;</translation>
+        <translation type="vanished">&lt;b&gt;Suprimeix Punts del Track&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterDelete.ui" line="57"/>
+        <location filename="../gis/trk/filter/IFilterDelete.ui" line="35"/>
         <source>Remove all hidden track points permanently.</source>
         <translation>Suprimeix definitivament els punts amagats del track. </translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterDelete.ui" line="67"/>
         <source>...</source>
-        <translation>...</translation>
+        <translation type="vanished">...</translation>
     </message>
     <message>
         <location filename="../gis/trk/filter/IFilterDelete.ui" line="60"/>
@@ -15818,24 +16280,20 @@ Light comes from the northwest.</source>
         <translation>Formulari</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterDeleteExtension.ui" line="45"/>
         <source>&lt;b&gt;Remove Extension from all Track Points&lt;/b&gt;</source>
-        <translation>&lt;b&gt;Suprimir l&apos;extensió de tots els Punts del Track&lt;/b&gt;</translation>
+        <translation type="vanished">&lt;b&gt;Suprimir l&apos;extensió de tots els Punts del Track&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterDeleteExtension.ui" line="60"/>
         <source>Remove </source>
-        <translation>Suprimeix</translation>
+        <translation type="vanished">Suprimeix</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterDeleteExtension.ui" line="80"/>
         <source>from all Track Points</source>
-        <translation>des de tots els Punts del Track</translation>
+        <translation type="vanished">des de tots els Punts del Track</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterDeleteExtension.ui" line="100"/>
         <source>...</source>
-        <translation>...</translation>
+        <translation type="vanished">...</translation>
     </message>
     <message>
         <location filename="../gis/trk/filter/IFilterDeleteExtension.ui" line="35"/>
@@ -15866,29 +16324,26 @@ Light comes from the northwest.</source>
         <translation>Formulari</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterDouglasPeuker.ui" line="45"/>
         <source>&lt;b&gt;Hide Points (Douglas Peuker)&lt;/b&gt;</source>
-        <translation>&lt;b&gt;Amagar Punts (Douglas Peuker)&lt;/b&gt;</translation>
+        <translation type="vanished">&lt;b&gt;Amagar Punts (Douglas Peuker)&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterDouglasPeuker.ui" line="57"/>
         <source>Hide track points if the distance to a line between neighboring points is less than</source>
-        <translation>Amagar els punts del track que estiguin a una distància d&apos;un altre inferior a</translation>
+        <translation type="vanished">Amagar els punts del track que estiguin a una distància d&apos;un altre inferior a</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterDouglasPeuker.ui" line="73"/>
+        <location filename="../gis/trk/filter/IFilterDouglasPeuker.ui" line="60"/>
         <source>m</source>
         <translation>m</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterDouglasPeuker.ui" line="96"/>
+        <location filename="../gis/trk/filter/IFilterDouglasPeuker.ui" line="87"/>
         <source>Apply filter now.</source>
         <translation>Aplica ara el filtre.</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterDouglasPeuker.ui" line="99"/>
         <source>...</source>
-        <translation>...</translation>
+        <translation type="vanished">...</translation>
     </message>
     <message>
         <location filename="../gis/trk/filter/IFilterDouglasPeuker.ui" line="35"/>
@@ -15914,29 +16369,27 @@ Light comes from the northwest.</source>
         <translation>Formulari</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterInterpolateElevation.ui" line="45"/>
         <source>&lt;b&gt;Interpolate Elevation Data&lt;/b&gt;</source>
-        <translation>&lt;b&gt;Interpolar Dades d&apos;Altitud&lt;/b&gt;</translation>
+        <translation type="vanished">&lt;b&gt;Interpolar Dades d&apos;Altitud&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterInterpolateElevation.ui" line="63"/>
+        <location filename="../gis/trk/filter/IFilterInterpolateElevation.ui" line="35"/>
         <source>Replace elevation of track points with interpolated data.</source>
         <translation>Substitueix l&apos;altitud dels punts del track amb dades interpolades</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterInterpolateElevation.ui" line="73"/>
+        <location filename="../gis/trk/filter/IFilterInterpolateElevation.ui" line="50"/>
         <source>Quality</source>
         <translation>Qualitat</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterInterpolateElevation.ui" line="102"/>
+        <location filename="../gis/trk/filter/IFilterInterpolateElevation.ui" line="67"/>
         <source>Preview</source>
         <translation>Previsualització</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterInterpolateElevation.ui" line="109"/>
         <source>...</source>
-        <translation>...</translation>
+        <translation type="vanished">...</translation>
     </message>
     <message>
         <location filename="../gis/trk/filter/IFilterInterpolateElevation.ui" line="87"/>
@@ -15957,19 +16410,17 @@ Light comes from the northwest.</source>
         <translation>Formulari</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterInvalid.ui" line="41"/>
         <source>Hide Invalid Points</source>
-        <translation>Amagar Punts Invàlids</translation>
+        <translation type="vanished">Amagar Punts Invàlids</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterInvalid.ui" line="56"/>
+        <location filename="../gis/trk/filter/IFilterInvalid.ui" line="35"/>
         <source>Hide points with invalid data.</source>
         <translation>Amagar punts amb dades invàlides.</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterInvalid.ui" line="63"/>
         <source>...</source>
-        <translation>...</translation>
+        <translation type="vanished">...</translation>
     </message>
     <message>
         <location filename="../gis/trk/filter/IFilterInvalid.ui" line="60"/>
@@ -15990,27 +16441,25 @@ Light comes from the northwest.</source>
         <translation>Formulari</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterLoopsCut.ui" line="35"/>
         <source>Cut track when loop length is greater than</source>
-        <translation>Tallar el track si la longitud del bucle es superior a</translation>
+        <translation type="vanished">Tallar el track si la longitud del bucle es superior a</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterLoopsCut.ui" line="73"/>
+        <location filename="../gis/trk/filter/IFilterLoopsCut.ui" line="60"/>
         <source>m</source>
         <translation>m</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterLoopsCut.ui" line="102"/>
+        <location filename="../gis/trk/filter/IFilterLoopsCut.ui" line="110"/>
         <source>Apply filter now.</source>
         <translation>Aplica ara el filtre.</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterLoopsCut.ui" line="105"/>
         <source>...</source>
-        <translation>...</translation>
+        <translation type="vanished">...</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterLoopsCut.ui" line="135"/>
+        <location filename="../gis/trk/filter/IFilterLoopsCut.ui" line="35"/>
         <source>Cut loops into separate tracks</source>
         <translation>Tallar el bucle en diversos tracks</translation>
     </message>
@@ -16033,24 +16482,21 @@ Light comes from the northwest.</source>
         <translation>Formulari</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterMedian.ui" line="45"/>
         <source>&lt;b&gt;Smooth Profile (Median Method)&lt;/b&gt;</source>
-        <translation>&lt;b&gt;Perfil Suau (Median Mètode)&lt;/b&gt;</translation>
+        <translation type="vanished">&lt;b&gt;Perfil Suau (Median Mètode)&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterMedian.ui" line="57"/>
         <source>Smooth deviation of the track points elevation with a Median filter of size </source>
-        <translation>Desplaçament suau dels punts d&apos;elevació del track utilitzant un filtre de Mitjana de mida</translation>
+        <translation type="vanished">Desplaçament suau dels punts d&apos;elevació del track utilitzant un filtre de Mitjana de mida</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterMedian.ui" line="73"/>
+        <location filename="../gis/trk/filter/IFilterMedian.ui" line="60"/>
         <source>points</source>
         <translation>punts</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterMedian.ui" line="102"/>
         <source>...</source>
-        <translation>...</translation>
+        <translation type="vanished">...</translation>
     </message>
     <message>
         <location filename="../gis/trk/filter/IFilterMedian.ui" line="35"/>
@@ -16081,29 +16527,26 @@ Light comes from the northwest.</source>
         <translation>Formulari</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterNewDate.ui" line="35"/>
         <source>&lt;b&gt;Change Time&lt;/b&gt;</source>
-        <translation>&lt;b&gt;Canviar l&apos;Hora&lt;/b&gt;</translation>
+        <translation type="vanished">&lt;b&gt;Canviar l&apos;Hora&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterNewDate.ui" line="44"/>
         <source>Change start of track to </source>
-        <translation>Caviar l&apos;inici del track a</translation>
+        <translation type="vanished">Caviar l&apos;inici del track a</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterNewDate.ui" line="51"/>
+        <location filename="../gis/trk/filter/IFilterNewDate.ui" line="62"/>
         <source>dd.MM.yy HH:mm:ss</source>
         <translation>dd.MM.aa HH:mm:ss</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterNewDate.ui" line="61"/>
+        <location filename="../gis/trk/filter/IFilterNewDate.ui" line="72"/>
         <source>-</source>
         <translation>-</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterNewDate.ui" line="81"/>
         <source>...</source>
-        <translation>...</translation>
+        <translation type="vanished">...</translation>
     </message>
     <message>
         <location filename="../gis/trk/filter/IFilterNewDate.ui" line="35"/>
@@ -16134,29 +16577,25 @@ Light comes from the northwest.</source>
         <translation>Formulari</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterObscureDate.ui" line="45"/>
         <source>&lt;b&gt;Obscure Timestamps&lt;/b&gt;</source>
-        <translation>&lt;b&gt;Marques horàries inhabituals&lt;/b&gt;</translation>
+        <translation type="vanished">&lt;b&gt;Marques horàries inhabituals&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterObscureDate.ui" line="54"/>
         <source>Increase timestamp by</source>
-        <translation>Incrementa la marca horària en</translation>
+        <translation type="vanished">Incrementa la marca horària en</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterObscureDate.ui" line="61"/>
+        <location filename="../gis/trk/filter/IFilterObscureDate.ui" line="60"/>
         <source> sec.</source>
         <translation>seg.</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterObscureDate.ui" line="68"/>
         <source>with each track point. 0 sec. will remove timestamps.</source>
-        <translation>amb cada punt del track. 0 sec. es suprimiran les marques horàries.</translation>
+        <translation type="vanished">amb cada punt del track. 0 sec. es suprimiran les marques horàries.</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterObscureDate.ui" line="91"/>
         <source>...</source>
-        <translation>...</translation>
+        <translation type="vanished">...</translation>
     </message>
     <message>
         <location filename="../gis/trk/filter/IFilterObscureDate.ui" line="35"/>
@@ -16187,24 +16626,20 @@ Light comes from the northwest.</source>
         <translation>Formulari</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterOffsetElevation.ui" line="45"/>
         <source>&lt;b&gt;Offset Elevation&lt;/b&gt;</source>
-        <translation>&lt;b&gt;Desplaçament de la Elevació&lt;/b&gt;</translation>
+        <translation type="vanished">&lt;b&gt;Desplaçament de la Elevació&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterOffsetElevation.ui" line="63"/>
         <source>Add offset of</source>
-        <translation>Afegir un desplaçament de</translation>
+        <translation type="vanished">Afegir un desplaçament de</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterOffsetElevation.ui" line="89"/>
         <source>to track points elevation.</source>
-        <translation>a les elevacions dels punts del track.</translation>
+        <translation type="vanished">a les elevacions dels punts del track.</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterOffsetElevation.ui" line="109"/>
         <source>...</source>
-        <translation>...</translation>
+        <translation type="vanished">...</translation>
     </message>
     <message>
         <location filename="../gis/trk/filter/IFilterOffsetElevation.ui" line="35"/>
@@ -16235,19 +16670,16 @@ Light comes from the northwest.</source>
         <translation>Formulari</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterReplaceElevation.ui" line="45"/>
         <source>&lt;b&gt;Replace Elevation Data&lt;/b&gt;</source>
-        <translation>&lt;b&gt;Substitueix les Dades d&apos;Altitud&lt;/b&gt;</translation>
+        <translation type="vanished">&lt;b&gt;Substitueix les Dades d&apos;Altitud&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterReplaceElevation.ui" line="57"/>
         <source>Replace elevation of track points with the values from loaded DEM files in view</source>
-        <translation>A la vista substitueix les alçades dels punts del track amb els valors carregats dels fitxers DEM   </translation>
+        <translation type="vanished">A la vista substitueix les alçades dels punts del track amb els valors carregats dels fitxers DEM   </translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterReplaceElevation.ui" line="83"/>
         <source>...</source>
-        <translation>...</translation>
+        <translation type="vanished">...</translation>
     </message>
     <message>
         <location filename="../gis/trk/filter/IFilterReplaceElevation.ui" line="35"/>
@@ -16278,19 +16710,17 @@ Light comes from the northwest.</source>
         <translation>Formulari</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterReset.ui" line="35"/>
         <source>&lt;b&gt;Reset Hidden Track Points&lt;/b&gt;</source>
-        <translation>&lt;b&gt;Reinicia els Punts Amagats del Track&lt;/b&gt;</translation>
+        <translation type="vanished">&lt;b&gt;Reinicia els Punts Amagats del Track&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterReset.ui" line="47"/>
+        <location filename="../gis/trk/filter/IFilterReset.ui" line="35"/>
         <source>Make all trackpoints visible again.</source>
         <translation>Tornar a mostrar tots els punts del track</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterReset.ui" line="54"/>
         <source>...</source>
-        <translation>...</translation>
+        <translation type="vanished">...</translation>
     </message>
     <message>
         <location filename="../gis/trk/filter/IFilterReset.ui" line="60"/>
@@ -16306,44 +16736,41 @@ Light comes from the northwest.</source>
 <context>
     <name>IFilterSpeed</name>
     <message>
-        <location filename="../gis/trk/filter/IFilterSpeed.ui" line="29"/>
+        <location filename="../gis/trk/filter/IFilterSpeed.ui" line="14"/>
         <source>Form</source>
         <translation>Formulari</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterSpeed.ui" line="64"/>
         <source>&lt;b&gt;Change Speed&lt;/b&gt;</source>
-        <translation>&lt;b&gt;Canviar Velocitat&lt;/b&gt;</translation>
+        <translation type="vanished">&lt;b&gt;Canviar Velocitat&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterSpeed.ui" line="84"/>
         <source>labelWarning</source>
-        <translation>etiquetaAvís</translation>
+        <translation type="vanished">etiquetaAvís</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterSpeed.ui" line="191"/>
+        <location filename="../gis/trk/filter/IFilterSpeed.ui" line="71"/>
         <source>Hiking</source>
         <translation>Caminada</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterSpeed.ui" line="181"/>
+        <location filename="../gis/trk/filter/IFilterSpeed.ui" line="61"/>
         <source>Constant</source>
         <translation>Constant</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterSpeed.ui" line="186"/>
+        <location filename="../gis/trk/filter/IFilterSpeed.ui" line="66"/>
         <source>Cycling</source>
         <translation>Ciclisme</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterSpeed.ui" line="114"/>
+        <location filename="../gis/trk/filter/IFilterSpeed.ui" line="127"/>
         <source>Apply filter now.</source>
         <translation>Aplica ara el filtre.</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterSpeed.ui" line="117"/>
         <source>...</source>
-        <translation>...</translation>
+        <translation type="vanished">...</translation>
     </message>
     <message>
         <location filename="../gis/trk/filter/IFilterSpeed.ui" line="35"/>
@@ -16468,19 +16895,17 @@ Light comes from the northwest.</source>
         <translation>Formulari</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterSplitSegment.ui" line="45"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Split Segments into Tracks&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Divideix els segments en Tracks&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation type="vanished">&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;Divideix els segments en Tracks&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterSplitSegment.ui" line="60"/>
+        <location filename="../gis/trk/filter/IFilterSplitSegment.ui" line="35"/>
         <source>Creates a new track for every segment within this track.</source>
         <translation>Crea un nou track per a cada un dels segments existents al track.</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterSplitSegment.ui" line="70"/>
         <source>...</source>
-        <translation>...</translation>
+        <translation type="vanished">...</translation>
     </message>
     <message>
         <location filename="../gis/trk/filter/IFilterSplitSegment.ui" line="60"/>
@@ -16501,22 +16926,21 @@ Light comes from the northwest.</source>
         <translation>Formulari</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterSplitTrack.ui" line="35"/>
+        <location filename="../gis/trk/filter/IFilterSplitTrack.ui" line="50"/>
         <source>Number of tracks</source>
         <translation>Número de tracks</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterSplitTrack.ui" line="99"/>
+        <location filename="../gis/trk/filter/IFilterSplitTrack.ui" line="110"/>
         <source>Apply filter now.</source>
         <translation>Aplica ara el filtre.</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterSplitTrack.ui" line="102"/>
         <source>...</source>
-        <translation>...</translation>
+        <translation type="vanished">...</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterSplitTrack.ui" line="132"/>
+        <location filename="../gis/trk/filter/IFilterSplitTrack.ui" line="35"/>
         <source>Split track into multiple shorter tracks</source>
         <translation>Divideix el track en diversos tracks més petits</translation>
     </message>
@@ -16534,19 +16958,16 @@ Light comes from the northwest.</source>
         <translation>Formulari</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterSubPt2Pt.ui" line="35"/>
         <source>&lt;b&gt;Convert track subpoints to points&lt;/b&gt;</source>
-        <translation>&lt;b&gt;Convertir a punts els subpunts del track&lt;/b&gt;</translation>
+        <translation type="vanished">&lt;b&gt;Convertir a punts els subpunts del track&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterSubPt2Pt.ui" line="50"/>
         <source>Convert subpoints obtained from routing to ordinary track points </source>
-        <translation>Convertir els subpunts obtinguts d&apos;un itinerari a punts de track normals</translation>
+        <translation type="vanished">Convertir els subpunts obtinguts d&apos;un itinerari a punts de track normals</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterSubPt2Pt.ui" line="60"/>
         <source>...</source>
-        <translation>...</translation>
+        <translation type="vanished">...</translation>
     </message>
     <message>
         <location filename="../gis/trk/filter/IFilterSubPt2Pt.ui" line="35"/>
@@ -16572,19 +16993,17 @@ Light comes from the northwest.</source>
         <translation>Formulari</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterTerrainSlope.ui" line="45"/>
         <source>&lt;b&gt;Calculate Terrain Slope&lt;/b&gt;</source>
-        <translation>&lt;b&gt;Calcular el Pendent del Terreny&lt;/b&gt;</translation>
+        <translation type="vanished">&lt;b&gt;Calcular el Pendent del Terreny&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterTerrainSlope.ui" line="57"/>
+        <location filename="../gis/trk/filter/IFilterTerrainSlope.ui" line="35"/>
         <source>Calculate slope of the terrain based on loaded DEM files.</source>
         <translation>Calcular el pendent d&apos;un terreny basant-se en fitxers DEM carregats.</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterTerrainSlope.ui" line="67"/>
         <source>...</source>
-        <translation>...</translation>
+        <translation type="vanished">...</translation>
     </message>
     <message>
         <location filename="../gis/trk/filter/IFilterTerrainSlope.ui" line="60"/>
@@ -16605,34 +17024,32 @@ Light comes from the northwest.</source>
         <translation>Formulari</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterZeroSpeedDriftCleaner.ui" line="35"/>
+        <location filename="../gis/trk/filter/IFilterZeroSpeedDriftCleaner.ui" line="50"/>
         <source>Distance</source>
         <translation>Distància</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterZeroSpeedDriftCleaner.ui" line="70"/>
+        <location filename="../gis/trk/filter/IFilterZeroSpeedDriftCleaner.ui" line="60"/>
         <source>m</source>
         <translation>m</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterZeroSpeedDriftCleaner.ui" line="86"/>
+        <location filename="../gis/trk/filter/IFilterZeroSpeedDriftCleaner.ui" line="76"/>
         <source>Ratio</source>
         <translation>Ràtio</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterZeroSpeedDriftCleaner.ui" line="119"/>
+        <location filename="../gis/trk/filter/IFilterZeroSpeedDriftCleaner.ui" line="133"/>
         <source>Apply filter now.</source>
         <translation>Aplica ara el filtre.</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterZeroSpeedDriftCleaner.ui" line="122"/>
         <source>...</source>
-        <translation>...</translation>
+        <translation type="vanished">...</translation>
     </message>
     <message>
-        <location filename="../gis/trk/filter/IFilterZeroSpeedDriftCleaner.ui" line="152"/>
         <source>Hide zero speed drift knots</source>
-        <translation>Amagar els punts repetits sense moviment</translation>
+        <translation type="vanished">Amagar els punts repetits sense moviment</translation>
     </message>
     <message>
         <location filename="../gis/trk/filter/IFilterZeroSpeedDriftCleaner.ui" line="35"/>
@@ -16772,97 +17189,97 @@ Light comes from the northwest.</source>
 <context>
     <name>IGisItem</name>
     <message>
-        <location filename="../gis/IGisItem.cpp" line="49"/>
+        <location filename="../gis/IGisItem.cpp" line="50"/>
         <source>[no name]</source>
         <translation>[sense nom]</translation>
     </message>
     <message>
-        <location filename="../gis/IGisItem.cpp" line="129"/>
+        <location filename="../gis/IGisItem.cpp" line="130"/>
         <source>Black</source>
         <translation>Negre</translation>
     </message>
     <message>
-        <location filename="../gis/IGisItem.cpp" line="130"/>
+        <location filename="../gis/IGisItem.cpp" line="131"/>
         <source>Dark Red</source>
         <translation>Vermell fosc</translation>
     </message>
     <message>
-        <location filename="../gis/IGisItem.cpp" line="131"/>
+        <location filename="../gis/IGisItem.cpp" line="132"/>
         <source>Dark Green</source>
         <translation>Verd fosc</translation>
     </message>
     <message>
-        <location filename="../gis/IGisItem.cpp" line="132"/>
+        <location filename="../gis/IGisItem.cpp" line="133"/>
         <source>Dark Yellow</source>
         <translation>Groc fosc</translation>
     </message>
     <message>
-        <location filename="../gis/IGisItem.cpp" line="133"/>
+        <location filename="../gis/IGisItem.cpp" line="134"/>
         <source>Dark Blue</source>
         <translation>Blau fosc</translation>
     </message>
     <message>
-        <location filename="../gis/IGisItem.cpp" line="134"/>
+        <location filename="../gis/IGisItem.cpp" line="135"/>
         <source>Dark Magenta</source>
         <translation>Magenta fosc</translation>
     </message>
     <message>
-        <location filename="../gis/IGisItem.cpp" line="135"/>
+        <location filename="../gis/IGisItem.cpp" line="136"/>
         <source>Dark Cyan</source>
         <translation>Cian fosc</translation>
     </message>
     <message>
-        <location filename="../gis/IGisItem.cpp" line="136"/>
+        <location filename="../gis/IGisItem.cpp" line="137"/>
         <source>Light Gray</source>
         <translation>Gris clar</translation>
     </message>
     <message>
-        <location filename="../gis/IGisItem.cpp" line="137"/>
+        <location filename="../gis/IGisItem.cpp" line="138"/>
         <source>Dark Gray</source>
         <translation>Gris fosc</translation>
     </message>
     <message>
-        <location filename="../gis/IGisItem.cpp" line="138"/>
+        <location filename="../gis/IGisItem.cpp" line="139"/>
         <source>Red</source>
         <translation>Vermell</translation>
     </message>
     <message>
-        <location filename="../gis/IGisItem.cpp" line="139"/>
+        <location filename="../gis/IGisItem.cpp" line="140"/>
         <source>Green</source>
         <translation>Verd</translation>
     </message>
     <message>
-        <location filename="../gis/IGisItem.cpp" line="140"/>
+        <location filename="../gis/IGisItem.cpp" line="141"/>
         <source>Yellow</source>
         <translation>Groc</translation>
     </message>
     <message>
-        <location filename="../gis/IGisItem.cpp" line="141"/>
+        <location filename="../gis/IGisItem.cpp" line="142"/>
         <source>Blue</source>
         <translation>Blau</translation>
     </message>
     <message>
-        <location filename="../gis/IGisItem.cpp" line="142"/>
+        <location filename="../gis/IGisItem.cpp" line="143"/>
         <source>Magenta</source>
         <translation>Magenta</translation>
     </message>
     <message>
-        <location filename="../gis/IGisItem.cpp" line="143"/>
+        <location filename="../gis/IGisItem.cpp" line="144"/>
         <source>Cyan</source>
         <translation>Cian</translation>
     </message>
     <message>
-        <location filename="../gis/IGisItem.cpp" line="144"/>
+        <location filename="../gis/IGisItem.cpp" line="145"/>
         <source>White</source>
         <translation>Blanc</translation>
     </message>
     <message>
-        <location filename="../gis/IGisItem.cpp" line="145"/>
+        <location filename="../gis/IGisItem.cpp" line="146"/>
         <source>Transparent</source>
         <translation>Transparent</translation>
     </message>
     <message>
-        <location filename="../gis/IGisItem.cpp" line="367"/>
+        <location filename="../gis/IGisItem.cpp" line="368"/>
         <source>Initial version.</source>
         <translation>Versió inicial.</translation>
     </message>
@@ -16879,49 +17296,50 @@ Light comes from the northwest.</source>
         <translation type="vanished">Mode de només lectura...</translation>
     </message>
     <message>
-        <location filename="../gis/IGisItem.cpp" line="672"/>
-        <location filename="../gis/IGisItem.cpp" line="705"/>
+        <location filename="../gis/IGisItem.cpp" line="673"/>
+        <location filename="../gis/IGisItem.cpp" line="706"/>
         <source>&lt;h4&gt;Description:&lt;/h4&gt;</source>
         <translation>&lt;h4&gt;Descripció:&lt;/h4&gt;</translation>
     </message>
     <message>
-        <location filename="../gis/IGisItem.cpp" line="707"/>
+        <location filename="../gis/IGisItem.cpp" line="708"/>
         <source>&lt;p&gt;--- no description ---&lt;/p&gt;</source>
         <translation>&lt;p&gt;--- sense descripció ---&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../gis/IGisItem.cpp" line="922"/>
+        <location filename="../gis/IGisItem.cpp" line="923"/>
         <source>Rating: </source>
         <translation>Valoració:</translation>
     </message>
     <message>
-        <location filename="../gis/IGisItem.cpp" line="926"/>
+        <location filename="../gis/IGisItem.cpp" line="927"/>
+        <location filename="../gis/IGisItem.cpp" line="992"/>
         <source>Keywords: </source>
         <translation>Paraules clau:</translation>
     </message>
     <message>
-        <location filename="../gis/IGisItem.cpp" line="680"/>
+        <location filename="../gis/IGisItem.cpp" line="681"/>
         <source>&lt;h4&gt;Comment:&lt;/h4&gt;</source>
         <translation>&lt;h4&gt;Comentari:&lt;/h4&gt;</translation>
     </message>
     <message>
-        <location filename="../gis/IGisItem.cpp" line="688"/>
-        <location filename="../gis/IGisItem.cpp" line="715"/>
+        <location filename="../gis/IGisItem.cpp" line="689"/>
+        <location filename="../gis/IGisItem.cpp" line="716"/>
         <source>&lt;h4&gt;Links:&lt;/h4&gt;</source>
         <translation>&lt;h4&gt;Enllaços:&lt;/h4&gt;</translation>
     </message>
     <message>
-        <location filename="../gis/IGisItem.cpp" line="717"/>
+        <location filename="../gis/IGisItem.cpp" line="718"/>
         <source>&lt;p&gt;--- no links ---&lt;/p&gt;</source>
         <translation>&lt;p&gt;--- sense enllaços ---&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../gis/IGisItem.cpp" line="860"/>
+        <location filename="../gis/IGisItem.cpp" line="861"/>
         <source>Edit name...</source>
         <translation>Edita el nom...</translation>
     </message>
     <message>
-        <location filename="../gis/IGisItem.cpp" line="861"/>
+        <location filename="../gis/IGisItem.cpp" line="862"/>
         <source>Enter new %1 name.</source>
         <translation>Introduir el Nou nom per a %1.</translation>
     </message>
@@ -16947,60 +17365,60 @@ Light comes from the northwest.</source>
 <context>
     <name>IGisProject</name>
     <message>
-        <location filename="../gis/prj/IGisProject.cpp" line="194"/>
+        <location filename="../gis/prj/IGisProject.cpp" line="192"/>
         <source>Save project?</source>
         <translation>Desar el projecte?</translation>
     </message>
     <message>
-        <location filename="../gis/prj/IGisProject.cpp" line="195"/>
+        <location filename="../gis/prj/IGisProject.cpp" line="193"/>
         <source>&lt;h3&gt;%1&lt;/h3&gt;The project was changed. Save before closing it?</source>
         <translation>&lt;h3&gt;%1&lt;/h3&gt;El projecte ha canviat. El voleu desar abans de tancar-lo?</translation>
     </message>
     <message>
-        <location filename="../gis/prj/IGisProject.cpp" line="384"/>
-        <location filename="../gis/prj/IGisProject.cpp" line="432"/>
+        <location filename="../gis/prj/IGisProject.cpp" line="400"/>
+        <location filename="../gis/prj/IGisProject.cpp" line="448"/>
         <source>Save &quot;%1&quot; to...</source>
         <translation>Desa «%1» a...</translation>
     </message>
     <message>
-        <location filename="../gis/prj/IGisProject.cpp" line="496"/>
+        <location filename="../gis/prj/IGisProject.cpp" line="512"/>
         <source>&lt;br/&gt;
 Filename: %1</source>
         <translation>&lt;br/&gt;
 Nom del fitxer: %1</translation>
     </message>
     <message>
-        <location filename="../gis/prj/IGisProject.cpp" line="500"/>
+        <location filename="../gis/prj/IGisProject.cpp" line="516"/>
         <source>Keywords: </source>
         <translation>Paraules clau:</translation>
     </message>
     <message>
-        <location filename="../gis/prj/IGisProject.cpp" line="504"/>
+        <location filename="../gis/prj/IGisProject.cpp" line="520"/>
         <source>Waypoints: %1</source>
         <translation>Fites: %1</translation>
     </message>
     <message>
-        <location filename="../gis/prj/IGisProject.cpp" line="507"/>
+        <location filename="../gis/prj/IGisProject.cpp" line="523"/>
         <source>Tracks: %1</source>
         <translation>Tracks: %1</translation>
     </message>
     <message>
-        <location filename="../gis/prj/IGisProject.cpp" line="510"/>
+        <location filename="../gis/prj/IGisProject.cpp" line="526"/>
         <source>Routes: %1</source>
         <translation>Itineraris: %1</translation>
     </message>
     <message>
-        <location filename="../gis/prj/IGisProject.cpp" line="513"/>
+        <location filename="../gis/prj/IGisProject.cpp" line="529"/>
         <source>Areas: %1</source>
         <translation>Àrees: %1</translation>
     </message>
     <message>
-        <location filename="../gis/prj/IGisProject.cpp" line="617"/>
+        <location filename="../gis/prj/IGisProject.cpp" line="633"/>
         <source>Are you sure you want to delete &apos;%1&apos; from project &apos;%2&apos;?</source>
         <translation>Esteu segur que voleu suprimir &apos;%1&apos; del projecte &apos;%2&apos;?</translation>
     </message>
     <message>
-        <location filename="../gis/prj/IGisProject.cpp" line="618"/>
+        <location filename="../gis/prj/IGisProject.cpp" line="634"/>
         <source>Delete...</source>
         <translation>Suprimir...</translation>
     </message>
@@ -17225,7 +17643,7 @@ Nom del fitxer: %1</translation>
 <context>
     <name>ILineOp</name>
     <message>
-        <location filename="../mouse/line/ILineOp.cpp" line="301"/>
+        <location filename="../mouse/line/ILineOp.cpp" line="302"/>
         <source>Routing</source>
         <translation>Enrutament</translation>
     </message>
@@ -17364,7 +17782,7 @@ Nom del fitxer: %1</translation>
         <translation>Ctrl+I</translation>
     </message>
     <message>
-        <location filename="../IMainWindow.ui" line="1079"/>
+        <location filename="../IMainWindow.ui" line="1091"/>
         <source>F1</source>
         <translation>F1</translation>
     </message>
@@ -17419,7 +17837,7 @@ Nom del fitxer: %1</translation>
         <translation>Quant a</translation>
     </message>
     <message>
-        <location filename="../IMainWindow.ui" line="1076"/>
+        <location filename="../IMainWindow.ui" line="1088"/>
         <source>Help</source>
         <translation>Ajuda</translation>
     </message>
@@ -17545,163 +17963,173 @@ Nom del fitxer: %1</translation>
         <translation>Restaura d&apos;un fitxer la vista activa amb el mapa actual i la llista de DEM, incloent les propietats</translation>
     </message>
     <message>
+        <location filename="../IMainWindow.ui" line="727"/>
+        <source>Reset Panel Positions</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <location filename="../IMainWindow.ui" line="730"/>
+        <source>Move the track&apos;s panels on the map back to their default positions.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../IMainWindow.ui" line="742"/>
         <source>Track Profile as Window</source>
         <translation>Perfil del Track en una Finestra</translation>
     </message>
     <message>
-        <location filename="../IMainWindow.ui" line="733"/>
+        <location filename="../IMainWindow.ui" line="745"/>
         <source>Show the track profile in it&apos;s own window instead within the map view.</source>
         <translation>Mostra el Perfil del Track en una finestra independent de la vista mapa.</translation>
     </message>
     <message>
-        <location filename="../IMainWindow.ui" line="790"/>
+        <location filename="../IMainWindow.ui" line="802"/>
         <source>Create Surface Database</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../IMainWindow.ui" line="793"/>
+        <location filename="../IMainWindow.ui" line="805"/>
         <source>Build a database of road and path surfaces from an OpenStreetMap extract, to show the surfaces and way types of tracks.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../IMainWindow.ui" line="805"/>
+        <location filename="../IMainWindow.ui" line="817"/>
         <source>Save(Print) Map</source>
         <translation>Desa (Imprimeix) Mapa</translation>
     </message>
     <message>
-        <location filename="../IMainWindow.ui" line="880"/>
+        <location filename="../IMainWindow.ui" line="892"/>
         <source>Setup Keyboard Shortcuts</source>
         <translation>Configurar les Dreceres del Teclat</translation>
     </message>
     <message>
-        <location filename="../IMainWindow.ui" line="883"/>
+        <location filename="../IMainWindow.ui" line="895"/>
         <source>Assign keyboard shortcuts to actions</source>
         <translation>Assignar dreceres de teclat a accions</translation>
     </message>
     <message>
-        <location filename="../IMainWindow.ui" line="910"/>
+        <location filename="../IMainWindow.ui" line="922"/>
         <source>Fullscreen</source>
         <translation>Pantalla completa</translation>
     </message>
     <message>
-        <location filename="../IMainWindow.ui" line="925"/>
+        <location filename="../IMainWindow.ui" line="937"/>
         <source>Min./Max. Labels</source>
         <translation>Etiquetes Min./Max.</translation>
     </message>
     <message>
-        <location filename="../IMainWindow.ui" line="958"/>
+        <location filename="../IMainWindow.ui" line="970"/>
         <source>Track Info</source>
         <translation>Informació del Track</translation>
     </message>
     <message>
-        <location filename="../IMainWindow.ui" line="961"/>
+        <location filename="../IMainWindow.ui" line="973"/>
         <source>Select what information is shown for a highlighted track.</source>
         <translation>Selecciona quina informació es mostra del track ressaltat.</translation>
     </message>
     <message>
-        <location filename="../IMainWindow.ui" line="973"/>
+        <location filename="../IMainWindow.ui" line="985"/>
         <source>Track Point Info Table</source>
         <translation>Taula d&apos;Informació dels Punts del Track</translation>
     </message>
     <message>
-        <location filename="../IMainWindow.ui" line="976"/>
+        <location filename="../IMainWindow.ui" line="988"/>
         <source>Show a legend for all track point info bullets along the track.</source>
         <translation>Mostra una llegenda a les vinyetes d&apos;informació de tots els punts del track al llarg de tot el track.</translation>
     </message>
     <message>
-        <location filename="../IMainWindow.ui" line="988"/>
+        <location filename="../IMainWindow.ui" line="1000"/>
         <source>Track Summary</source>
         <translation>Resum del Track</translation>
     </message>
     <message>
-        <location filename="../IMainWindow.ui" line="991"/>
+        <location filename="../IMainWindow.ui" line="1003"/>
         <source>Show the track summary.</source>
         <translation>Mostra el resum del track</translation>
     </message>
     <message>
-        <location filename="../IMainWindow.ui" line="1003"/>
+        <location filename="../IMainWindow.ui" line="1015"/>
         <source>Min./Max Summary</source>
         <translation>Resum Min./Max</translation>
     </message>
     <message>
-        <location filename="../IMainWindow.ui" line="1006"/>
+        <location filename="../IMainWindow.ui" line="1018"/>
         <source>Show the minimum and the maximum values of the track properties in a table.</source>
         <translation>Mostra en una taula els valors mínim i màxim de les propietats del track.</translation>
     </message>
     <message>
-        <location filename="../IMainWindow.ui" line="1018"/>
+        <location filename="../IMainWindow.ui" line="1030"/>
         <source>Track Profile</source>
         <translation>Perfil del Track</translation>
     </message>
     <message>
-        <location filename="../IMainWindow.ui" line="1021"/>
+        <location filename="../IMainWindow.ui" line="1033"/>
         <source>Show the track profile.</source>
         <translation>Mostra el Perfil del Track.</translation>
     </message>
     <message>
-        <location filename="../IMainWindow.ui" line="1030"/>
+        <location filename="../IMainWindow.ui" line="1042"/>
         <source>Take Screenshot</source>
         <translation>Fer una captura de pantalla</translation>
     </message>
     <message>
-        <location filename="../IMainWindow.ui" line="1033"/>
+        <location filename="../IMainWindow.ui" line="1045"/>
         <source>Take a screenshot from the current active map view.</source>
         <translation>Fer una captura de pantalla de la vista activa de mapa.</translation>
     </message>
     <message>
-        <location filename="../IMainWindow.ui" line="1036"/>
+        <location filename="../IMainWindow.ui" line="1048"/>
         <source>Ctrl+Alt+P</source>
         <translation>Ctrl+Alt+P</translation>
     </message>
     <message>
-        <location filename="../IMainWindow.ui" line="1048"/>
+        <location filename="../IMainWindow.ui" line="1060"/>
         <source>Track Point Info</source>
         <translation>Info del Punt del Track</translation>
     </message>
     <message>
-        <location filename="../IMainWindow.ui" line="1051"/>
+        <location filename="../IMainWindow.ui" line="1063"/>
         <source>Mark track points with additional information by auto-numbered bullets.</source>
         <translation>Amplia la informació dels punts del track amb vinyetes auto numerades. </translation>
     </message>
     <message>
-        <location filename="../IMainWindow.ui" line="1064"/>
+        <location filename="../IMainWindow.ui" line="1076"/>
         <source>Track Highlight</source>
         <translation>Ressalta el Track</translation>
     </message>
     <message>
-        <location filename="../IMainWindow.ui" line="1067"/>
+        <location filename="../IMainWindow.ui" line="1079"/>
         <source>Mark the highlighted track with a red border.</source>
         <translation>Marca amb una vora vermella el track ressaltat.</translation>
     </message>
     <message>
-        <location filename="../IMainWindow.ui" line="1091"/>
+        <location filename="../IMainWindow.ui" line="1103"/>
         <source>Link Map Views</source>
         <translation>Enllaç a la Vista Mapa</translation>
     </message>
     <message>
-        <location filename="../IMainWindow.ui" line="1094"/>
+        <location filename="../IMainWindow.ui" line="1106"/>
         <source>All map views move and zoom to the same point.</source>
         <translation>Totes les vistes de mapa es mouen i fan zoom al mateix punt.</translation>
     </message>
     <message>
-        <location filename="../IMainWindow.ui" line="1103"/>
+        <location filename="../IMainWindow.ui" line="1115"/>
         <source>Setup POI Paths</source>
         <translation>Configurar els Camins a Punts d&apos;Interès</translation>
     </message>
     <message>
-        <location filename="../IMainWindow.ui" line="1106"/>
+        <location filename="../IMainWindow.ui" line="1118"/>
         <source>Setup paths to POI collections</source>
         <translation>Configurar els Camins a les col·leccions de Punts d&apos;Interès</translation>
     </message>
     <message>
-        <location filename="../IMainWindow.ui" line="1115"/>
-        <location filename="../IMainWindow.ui" line="1118"/>
+        <location filename="../IMainWindow.ui" line="1127"/>
+        <location filename="../IMainWindow.ui" line="1130"/>
         <source>Setup Map Icon Sizes</source>
         <translation>Configura una Mida a les Icones dels Mapes</translation>
     </message>
     <message>
-        <location filename="../IMainWindow.ui" line="736"/>
+        <location filename="../IMainWindow.ui" line="748"/>
         <source>Ctrl+E</source>
         <translation>Ctrl+E</translation>
     </message>
@@ -17716,112 +18144,112 @@ Nom del fitxer: %1</translation>
         <translation>Configurar Fus horari</translation>
     </message>
     <message>
-        <location filename="../IMainWindow.ui" line="748"/>
+        <location filename="../IMainWindow.ui" line="760"/>
         <source>Close</source>
         <translation>Tanca</translation>
     </message>
     <message>
-        <location filename="../IMainWindow.ui" line="751"/>
+        <location filename="../IMainWindow.ui" line="763"/>
         <source>Ctrl+Q</source>
         <translation>Ctrl+Q</translation>
     </message>
     <message>
-        <location filename="../IMainWindow.ui" line="763"/>
+        <location filename="../IMainWindow.ui" line="775"/>
         <source>Clone Map View</source>
         <translation>Clona la Vista Mapa</translation>
     </message>
     <message>
-        <location filename="../IMainWindow.ui" line="766"/>
+        <location filename="../IMainWindow.ui" line="778"/>
         <source>Ctrl+Shift+T</source>
         <translation>Ctrl+Shift+T</translation>
     </message>
     <message>
-        <location filename="../IMainWindow.ui" line="778"/>
+        <location filename="../IMainWindow.ui" line="790"/>
         <source>Create Routino Database</source>
         <translation>Crea una Base de Dades Routino</translation>
     </message>
     <message>
-        <location filename="../IMainWindow.ui" line="808"/>
+        <location filename="../IMainWindow.ui" line="820"/>
         <source>Print a selected area of the map</source>
         <translation>Imprimir l&apos;brea seleccionada del mapa</translation>
     </message>
     <message>
-        <location filename="../IMainWindow.ui" line="811"/>
+        <location filename="../IMainWindow.ui" line="823"/>
         <source>Ctrl+P</source>
         <translation>Ctrl+P</translation>
     </message>
     <message>
-        <location filename="../IMainWindow.ui" line="823"/>
+        <location filename="../IMainWindow.ui" line="835"/>
         <source>Setup Coord. Format</source>
         <translation>Configurar el Format de Coord.</translation>
     </message>
     <message>
-        <location filename="../IMainWindow.ui" line="826"/>
+        <location filename="../IMainWindow.ui" line="838"/>
         <source>Change the format coordinates are displayed</source>
         <translation>Canviar el format en que es mostren les coordenades</translation>
     </message>
     <message>
-        <location filename="../IMainWindow.ui" line="838"/>
+        <location filename="../IMainWindow.ui" line="850"/>
         <source>Setup Map Background</source>
         <translation>Configurar el Fons del Mapa</translation>
     </message>
     <message>
-        <location filename="../IMainWindow.ui" line="850"/>
+        <location filename="../IMainWindow.ui" line="862"/>
         <source>Close Tab</source>
         <translation>Tanca la Pestanya</translation>
     </message>
     <message>
-        <location filename="../IMainWindow.ui" line="853"/>
+        <location filename="../IMainWindow.ui" line="865"/>
         <source>Ctrl+W</source>
         <translation>Ctrl+W</translation>
     </message>
     <message>
-        <location filename="../IMainWindow.ui" line="862"/>
+        <location filename="../IMainWindow.ui" line="874"/>
         <source>Quickstart Help</source>
         <translation> Ajuda d&apos;inici ràpid</translation>
     </message>
     <message>
-        <location filename="../IMainWindow.ui" line="871"/>
+        <location filename="../IMainWindow.ui" line="883"/>
         <source>Setup Toolbar</source>
         <translation>Configurar la Barra d&apos;Eines</translation>
     </message>
     <message>
-        <location filename="../IMainWindow.ui" line="895"/>
+        <location filename="../IMainWindow.ui" line="907"/>
         <source>Toggle Docks</source>
         <translation>Commuta Acoblador</translation>
     </message>
     <message>
-        <location filename="../IMainWindow.ui" line="898"/>
+        <location filename="../IMainWindow.ui" line="910"/>
         <source>Toggle visibility of dockable windows</source>
         <translation>Commutar la visivilitat de la finestra acoblable</translation>
     </message>
     <message>
-        <location filename="../IMainWindow.ui" line="901"/>
+        <location filename="../IMainWindow.ui" line="913"/>
         <source>Ctrl+D</source>
         <translation>Ctrl+D</translation>
     </message>
     <message>
-        <location filename="../IMainWindow.ui" line="913"/>
+        <location filename="../IMainWindow.ui" line="925"/>
         <source>F11</source>
         <translation>F11</translation>
     </message>
     <message>
-        <location filename="../IMainWindow.ui" line="928"/>
+        <location filename="../IMainWindow.ui" line="940"/>
         <source>Show the minimum and maximum values of the track properties along the track in the map view.</source>
         <translation>En la vista de mapa, al llarg de tot el track, mostrar els valors màxims i mínims de les propietats del track.</translation>
     </message>
     <message>
-        <location filename="../IMainWindow.ui" line="931"/>
+        <location filename="../IMainWindow.ui" line="943"/>
         <source>Ctrl+N</source>
         <translation>Ctrl+N</translation>
     </message>
     <message>
-        <location filename="../IMainWindow.ui" line="940"/>
+        <location filename="../IMainWindow.ui" line="952"/>
         <source>Start QMapTool</source>
         <translation>Inicia QMapTool</translation>
     </message>
     <message>
-        <location filename="../IMainWindow.ui" line="949"/>
+        <location filename="../IMainWindow.ui" line="961"/>
         <source>Change Map View Name</source>
         <translation>Caviar el Nom de la Vista del Mapa</translation>
     </message>
@@ -17829,6 +18257,29 @@ Nom del fitxer: %1</translation>
         <location filename="../IMainWindow.ui" line="255"/>
         <source>Database</source>
         <translation>Base de Dades</translation>
+    </message>
+</context>
+<context>
+    <name>IMapExportImgDialog</name>
+    <message>
+        <location filename="../map/IMapExportImgDialog.ui" line="14"/>
+        <source>Export to Garmin IMG</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../map/IMapExportImgDialog.ui" line="32"/>
+        <source>Target file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../map/IMapExportImgDialog.ui" line="45"/>
+        <source>Select the target file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../map/IMapExportImgDialog.ui" line="48"/>
+        <source>...</source>
+        <translation type="unfinished">...</translation>
     </message>
 </context>
 <context>
@@ -17929,6 +18380,16 @@ Nom del fitxer: %1</translation>
         <translation>Mostra el mapa abans dels altres</translation>
     </message>
     <message>
+        <location filename="../map/IMapList.ui" line="240"/>
+        <source>Export to Garmin IMG...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../map/IMapList.ui" line="243"/>
+        <source>Export this map to a Garmin IMG map for devices</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <source>Reload Maps</source>
         <translation type="vanished">Tornar a carregar Mapes</translation>
     </message>
@@ -17985,7 +18446,7 @@ Nom del fitxer: %1</translation>
         <source>This map requires SSL/TLS support.
 An SSL/TLS connection cannot be established
 due to missing or inconsistent runtime libraries.</source>
-	<translation>Aquest mapa requereix suport SSL/TLS.
+        <translation>Aquest mapa requereix suport SSL/TLS.
 No és possible establir una connexió SSL/TLS a causa de
 l&apos;absència o la inconsistència de les biblioteques d&apos;execució.</translation>
     </message>
@@ -18257,125 +18718,125 @@ Consell:
 <context>
     <name>IMouseEditLine</name>
     <message>
-        <location filename="../mouse/line/IMouseEditLine.cpp" line="238"/>
+        <location filename="../mouse/line/IMouseEditLine.cpp" line="243"/>
         <source>&lt;b&gt;New Line&lt;/b&gt;&lt;br/&gt;Move the mouse and use the left mouse button to drop points. When done use the right mouse button to stop.&lt;br/&gt;</source>
         <translation>&lt;b&gt;Nova Línia&lt;/b&gt;&lt;br/&gt;Mou el ratolí, utilitzar el botó de l&apos;esquerra per a crear punts. Un cop fet fes clic al botó dret del ratolí per a finalitzar.&lt;br/&gt;</translation>
     </message>
     <message>
-        <location filename="../mouse/line/IMouseEditLine.cpp" line="267"/>
+        <location filename="../mouse/line/IMouseEditLine.cpp" line="272"/>
         <source>&lt;b&gt;Delete Point&lt;/b&gt;&lt;br/&gt;Move the mouse close to a point and press the left button to delete it.&lt;br/&gt;</source>
         <translation>&lt;b&gt;Suprimir punt&lt;/b&gt;&lt;br/&gt;Moure el ratolí a prop d&apos;un punt i fer clic al botó esquerra per a suprimir-lo.&lt;br/&gt;</translation>
     </message>
     <message>
-        <location filename="../mouse/line/IMouseEditLine.cpp" line="276"/>
+        <location filename="../mouse/line/IMouseEditLine.cpp" line="281"/>
         <source>&lt;b&gt;Select Range of Points&lt;/b&gt;&lt;br/&gt;Left click on first point to start selection. Left click second point to complete selection and choose from options. Use the right mouse button to cancel.&lt;br/&gt;</source>
         <translation>&lt;b&gt;Selecció d&apos;un Interval de Punts&lt;/b&gt;&lt;br/&gt;Inicia la selecció fent clic al botó esquerra sobre el primer punt. Finalitza la selecció fent clic al botó esquerra sobre el segon punt, selecciona les opcions. Per a cancel·lar fes clic al botó dret del ratolí.&lt;br/&gt;</translation>
     </message>
     <message>
-        <location filename="../mouse/line/IMouseEditLine.cpp" line="285"/>
+        <location filename="../mouse/line/IMouseEditLine.cpp" line="290"/>
         <source>&lt;b&gt;Move Point&lt;/b&gt;&lt;br/&gt;Move the mouse close to a point and press the left button to make it stick to the cursor. Move the mouse to move the point. Drop the point by a left click. Use the right mouse button to cancel.&lt;br/&gt;</source>
         <translation>&lt;b&gt;Moure Punt&lt;/b&gt;&lt;br/&gt;Mou el ratolí prop del punt i prem el botó esquerra per adherir-l&apos;ho al cursor. Mou el ratolí per a moure el punt. Deixa anar el punt fent clic al botó esquerra. Fes clic al botó dret del ratolí per a cancel·lar.&lt;br/&gt;</translation>
     </message>
     <message>
-        <location filename="../mouse/line/IMouseEditLine.cpp" line="295"/>
+        <location filename="../mouse/line/IMouseEditLine.cpp" line="300"/>
         <source>&lt;b&gt;Add Point&lt;/b&gt;&lt;br/&gt;Move the mouse close to a line segment and press the left button to add a point. The point will stick to the cursor and you can move it.  Drop the point by a left click. Use the right mouse button to cancel.&lt;br/&gt;</source>
         <translation>&lt;b&gt;Afegir Punt&lt;/b&gt;&lt;br/&gt;Per afegir un punt, mou el ratolí prop de la línia del segment i prem el botó esquerra. El punt s&apos;adherirà al cursor i el podràs moure. Deixa anar el punt fent clic al botó esquerra. Fes clic al botó dret del ratolí per a cancel·lar.&lt;br/&gt;</translation>
     </message>
     <message>
-        <location filename="../mouse/line/IMouseEditLine.cpp" line="305"/>
+        <location filename="../mouse/line/IMouseEditLine.cpp" line="310"/>
         <source>&lt;b&gt;No Routing&lt;/b&gt;&lt;br/&gt;All points will be connected with a straight line.&lt;br/&gt;</source>
         <translation>&lt;b&gt;Sense Enrutament&lt;/b&gt;&lt;br/&gt;Tots els punts han d&apos;ester connectats amb una línia recte.&lt;br/&gt;</translation>
     </message>
     <message>
-        <location filename="../mouse/line/IMouseEditLine.cpp" line="310"/>
+        <location filename="../mouse/line/IMouseEditLine.cpp" line="315"/>
         <source>&lt;b&gt;Auto Routing&lt;/b&gt;&lt;br/&gt;The current router setup is used to derive a route between points. &lt;b&gt;Note:&lt;/b&gt; The selected router must be able to route on-the-fly. Offline routers usually can do, online routers can&apos;t.&lt;br/&gt;</source>
         <translation>&lt;b&gt;Enrutament Automàtic&lt;/b&gt;&lt;br/&gt;La configuració actual de l&apos;enrutador s&apos;utiliza per a definir una ruta entre punts. &lt;b&gt;Nota:&lt;/b&gt; L&apos;enrutador seleccionat permet definir una ruta sobre la marxa. Els enrutadors Sense Connexió normalment permeten fer-ho, els enrutadors en línia no ho permeten.&lt;br/&gt;</translation>
     </message>
     <message>
-        <location filename="../mouse/line/IMouseEditLine.cpp" line="317"/>
+        <location filename="../mouse/line/IMouseEditLine.cpp" line="322"/>
         <source>&lt;b&gt;Vector Routing&lt;/b&gt;&lt;br/&gt;Connect points with a line from a loaded vector map if possible.&lt;br/&gt;</source>
         <translation>&lt;b&gt;Enrutament Vectorial&lt;/b&gt;&lt;br/&gt;Si es possible, connecta punts amb una línia en un mapa vectorial carregat, .&lt;br/&gt;</translation>
     </message>
     <message>
-        <location filename="../mouse/line/IMouseEditLine.cpp" line="323"/>
+        <location filename="../mouse/line/IMouseEditLine.cpp" line="328"/>
         <source>&lt;b&gt;Track Routing&lt;/b&gt;&lt;br/&gt;Connect points with a line from a loaded track if possible.&lt;br/&gt;</source>
         <translation>&lt;b&gt;Itinerari d&apos;un Track&lt;/b&gt;&lt;br/&gt;Si és possible, connecta els punts amb una línia des de un track carregat.&lt;br/&gt;</translation>
     </message>
     <message>
-        <location filename="../mouse/line/IMouseEditLine.cpp" line="343"/>
+        <location filename="../mouse/line/IMouseEditLine.cpp" line="348"/>
         <source>Started Optimization.</source>
         <translation>Optimització iniciada.</translation>
     </message>
     <message>
-        <location filename="../mouse/line/IMouseEditLine.cpp" line="355"/>
+        <location filename="../mouse/line/IMouseEditLine.cpp" line="360"/>
         <source>Optimization failed.</source>
         <translation>Ha fallat la Optimització.</translation>
     </message>
     <message>
-        <location filename="../mouse/line/IMouseEditLine.cpp" line="355"/>
+        <location filename="../mouse/line/IMouseEditLine.cpp" line="360"/>
         <source>Note:</source>
         <translation>Nota:</translation>
     </message>
     <message>
-        <location filename="../mouse/line/IMouseEditLine.cpp" line="356"/>
+        <location filename="../mouse/line/IMouseEditLine.cpp" line="361"/>
         <source>The selected router must be able to route on-the-fly. Offline routers usually can do, online routers can&apos;t.</source>
         <translation>L&apos;enrutador seleccionat permet definir una ruta sobre la marxa. Els enrutadors Sense Connexió normalment permeten fer-ho, els enrutadors en línia no ho permeten.</translation>
     </message>
     <message>
-        <location filename="../mouse/line/IMouseEditLine.cpp" line="359"/>
+        <location filename="../mouse/line/IMouseEditLine.cpp" line="364"/>
         <source>Optimization successful.</source>
         <translation>Optimització correcte.</translation>
     </message>
     <message>
-        <location filename="../mouse/line/IMouseEditLine.cpp" line="381"/>
+        <location filename="../mouse/line/IMouseEditLine.cpp" line="384"/>
         <source>Abort</source>
         <translation>Interrompre</translation>
     </message>
     <message>
-        <location filename="../mouse/line/IMouseEditLine.cpp" line="382"/>
+        <location filename="../mouse/line/IMouseEditLine.cpp" line="385"/>
         <source>Do you really want to abort?
 Any modifications done will be discarded.</source>
         <translation>Esteu segurs de d&apos;interrompre?
 Es descartaran les modificacions realitzades.</translation>
     </message>
     <message>
-        <location filename="../mouse/line/IMouseEditLine.cpp" line="516"/>
+        <location filename="../mouse/line/IMouseEditLine.cpp" line="519"/>
         <source>Route</source>
         <translation>Itinerari</translation>
     </message>
     <message>
-        <location filename="../mouse/line/IMouseEditLine.cpp" line="517"/>
+        <location filename="../mouse/line/IMouseEditLine.cpp" line="520"/>
         <source>Track</source>
         <translation>Track</translation>
     </message>
     <message>
-        <location filename="../mouse/line/IMouseEditLine.cpp" line="518"/>
+        <location filename="../mouse/line/IMouseEditLine.cpp" line="521"/>
         <source>Area</source>
         <translation>Àrea</translation>
     </message>
     <message>
-        <location filename="../mouse/line/IMouseEditLine.cpp" line="520"/>
+        <location filename="../mouse/line/IMouseEditLine.cpp" line="523"/>
         <source>&lt;b&gt;%1 Metrics&lt;/b&gt;</source>
         <translation>&lt;b&gt;%1 Mètrica&lt;/b&gt;</translation>
     </message>
     <message>
-        <location filename="../mouse/line/IMouseEditLine.cpp" line="523"/>
+        <location filename="../mouse/line/IMouseEditLine.cpp" line="526"/>
         <source>Distance:</source>
         <translation>Distància:</translation>
     </message>
     <message>
-        <location filename="../mouse/line/IMouseEditLine.cpp" line="524"/>
+        <location filename="../mouse/line/IMouseEditLine.cpp" line="527"/>
         <source>Ascent:</source>
         <translation>Ascens:</translation>
     </message>
     <message>
-        <location filename="../mouse/line/IMouseEditLine.cpp" line="529"/>
-        <location filename="../mouse/line/IMouseEditLine.cpp" line="537"/>
+        <location filename="../mouse/line/IMouseEditLine.cpp" line="532"/>
+        <location filename="../mouse/line/IMouseEditLine.cpp" line="540"/>
         <source>Invalid elevations!</source>
         <translation>Elevacions invàlides!</translation>
     </message>
     <message>
-        <location filename="../mouse/line/IMouseEditLine.cpp" line="532"/>
+        <location filename="../mouse/line/IMouseEditLine.cpp" line="535"/>
         <source>Descent:</source>
         <translation>Descens:</translation>
     </message>
@@ -18403,22 +18864,21 @@ Es descartaran les modificacions realitzades.</translation>
     <name>IPlotLimitsDialog</name>
     <message>
         <location filename="../plot/IPlotLimitsDialog.ui" line="6"/>
-        <location filename="../plot/IPlotLimitsDialog.ui" line="21"/>
         <source>Limits</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../plot/IPlotLimitsDialog.ui" line="14"/>
+        <location filename="../plot/IPlotLimitsDialog.ui" line="17"/>
         <source>Value</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../plot/IPlotLimitsDialog.ui" line="28"/>
+        <location filename="../plot/IPlotLimitsDialog.ui" line="24"/>
         <source>min.</source>
-        <translation type="unfinished"></translation>
+        <translation type="unfinished">mín.</translation>
     </message>
     <message>
-        <location filename="../plot/IPlotLimitsDialog.ui" line="35"/>
+        <location filename="../plot/IPlotLimitsDialog.ui" line="31"/>
         <source>max.</source>
         <translation type="unfinished">màx.</translation>
     </message>
@@ -19600,137 +20060,137 @@ Es descartaran les modificacions realitzades.</translation>
         <translation>Formulari</translation>
     </message>
     <message>
-        <location filename="../mouse/line/IScrOptEditLine.ui" line="40"/>
+        <location filename="../mouse/line/IScrOptEditLine.ui" line="58"/>
         <source>Save to original</source>
         <translation>Desa a l&apos;original</translation>
     </message>
     <message>
-        <location filename="../mouse/line/IScrOptEditLine.ui" line="47"/>
+        <location filename="../mouse/line/IScrOptEditLine.ui" line="65"/>
         <source>Save as new</source>
         <translation>Desar com a nou</translation>
     </message>
     <message>
-        <location filename="../mouse/line/IScrOptEditLine.ui" line="54"/>
+        <location filename="../mouse/line/IScrOptEditLine.ui" line="72"/>
         <source>Abort</source>
         <translation>Interrompre</translation>
     </message>
     <message>
-        <location filename="../mouse/line/IScrOptEditLine.ui" line="89"/>
+        <location filename="../mouse/line/IScrOptEditLine.ui" line="110"/>
         <source>Move points. (Ctrl+M)</source>
         <translation>Moure punts. (Ctrl+M)</translation>
     </message>
     <message>
-        <location filename="../mouse/line/IScrOptEditLine.ui" line="92"/>
-        <location filename="../mouse/line/IScrOptEditLine.ui" line="118"/>
-        <location filename="../mouse/line/IScrOptEditLine.ui" line="141"/>
-        <location filename="../mouse/line/IScrOptEditLine.ui" line="164"/>
-        <location filename="../mouse/line/IScrOptEditLine.ui" line="287"/>
-        <location filename="../mouse/line/IScrOptEditLine.ui" line="334"/>
-        <location filename="../mouse/line/IScrOptEditLine.ui" line="351"/>
+        <location filename="../mouse/line/IScrOptEditLine.ui" line="113"/>
+        <location filename="../mouse/line/IScrOptEditLine.ui" line="139"/>
+        <location filename="../mouse/line/IScrOptEditLine.ui" line="162"/>
+        <location filename="../mouse/line/IScrOptEditLine.ui" line="185"/>
+        <location filename="../mouse/line/IScrOptEditLine.ui" line="311"/>
+        <location filename="../mouse/line/IScrOptEditLine.ui" line="358"/>
+        <location filename="../mouse/line/IScrOptEditLine.ui" line="375"/>
         <source>...</source>
         <translation>...</translation>
     </message>
     <message>
-        <location filename="../mouse/line/IScrOptEditLine.ui" line="99"/>
+        <location filename="../mouse/line/IScrOptEditLine.ui" line="120"/>
         <source>Ctrl+M</source>
         <translation>Ctrl+M</translation>
     </message>
     <message>
-        <location filename="../mouse/line/IScrOptEditLine.ui" line="115"/>
+        <location filename="../mouse/line/IScrOptEditLine.ui" line="136"/>
         <source>Add new points. (Ctrl++)</source>
         <translation>Afegir nous punts. (Ctrl++)</translation>
     </message>
     <message>
-        <location filename="../mouse/line/IScrOptEditLine.ui" line="125"/>
+        <location filename="../mouse/line/IScrOptEditLine.ui" line="146"/>
         <source>Ctrl++</source>
         <translation>Ctrl++</translation>
     </message>
     <message>
-        <location filename="../mouse/line/IScrOptEditLine.ui" line="138"/>
+        <location filename="../mouse/line/IScrOptEditLine.ui" line="159"/>
         <source>Select a range of points. (Ctrl+R)</source>
         <translation>Selecciona un interval de punts. (Ctrl+R)</translation>
     </message>
     <message>
-        <location filename="../mouse/line/IScrOptEditLine.ui" line="148"/>
+        <location filename="../mouse/line/IScrOptEditLine.ui" line="169"/>
         <source>Ctrl+R</source>
         <translation>Ctrl+R</translation>
     </message>
     <message>
-        <location filename="../mouse/line/IScrOptEditLine.ui" line="161"/>
+        <location filename="../mouse/line/IScrOptEditLine.ui" line="182"/>
         <source>Delete a point. (Ctrl+-)</source>
         <translation>Suprimir un punt. (Ctrl+-)</translation>
     </message>
     <message>
-        <location filename="../mouse/line/IScrOptEditLine.ui" line="171"/>
+        <location filename="../mouse/line/IScrOptEditLine.ui" line="192"/>
         <source>Ctrl+-</source>
         <translation>Ctrl+-</translation>
     </message>
     <message>
-        <location filename="../mouse/line/IScrOptEditLine.ui" line="215"/>
+        <location filename="../mouse/line/IScrOptEditLine.ui" line="239"/>
         <source>No auto-routing or line snapping (Key: O)</source>
         <translation>No utilitzar ni auto-enrutament ni ajust de línia (Key: O)</translation>
     </message>
     <message>
-        <location filename="../mouse/line/IScrOptEditLine.ui" line="225"/>
+        <location filename="../mouse/line/IScrOptEditLine.ui" line="249"/>
         <source>O</source>
         <translation>O</translation>
     </message>
     <message>
-        <location filename="../mouse/line/IScrOptEditLine.ui" line="261"/>
+        <location filename="../mouse/line/IScrOptEditLine.ui" line="285"/>
         <source>Snap line along lines of a vector map. (Key: V)</source>
         <translation>Ajustar la línia amb les línies d&apos;un mapa vectorial. (Key: V)</translation>
     </message>
     <message>
-        <location filename="../mouse/line/IScrOptEditLine.ui" line="284"/>
+        <location filename="../mouse/line/IScrOptEditLine.ui" line="308"/>
         <source>Connect points with a line from a loaded track if possible. (Key: T)</source>
         <translation>Si és possible, connecta els punts amb una línia des de un track carregat. (Key: T)</translation>
     </message>
     <message>
-        <location filename="../mouse/line/IScrOptEditLine.ui" line="294"/>
+        <location filename="../mouse/line/IScrOptEditLine.ui" line="318"/>
         <source>T</source>
         <translation>T</translation>
     </message>
     <message>
-        <location filename="../mouse/line/IScrOptEditLine.ui" line="218"/>
+        <location filename="../mouse/line/IScrOptEditLine.ui" line="242"/>
         <source>0</source>
         <translation>0</translation>
     </message>
     <message>
-        <location filename="../mouse/line/IScrOptEditLine.ui" line="238"/>
+        <location filename="../mouse/line/IScrOptEditLine.ui" line="262"/>
         <source>Use auto-routing in between points. (Key: A)</source>
         <translation>Utilitza auto-enrutament entre punts. (Key: A)</translation>
     </message>
     <message>
-        <location filename="../mouse/line/IScrOptEditLine.ui" line="241"/>
-        <location filename="../mouse/line/IScrOptEditLine.ui" line="248"/>
+        <location filename="../mouse/line/IScrOptEditLine.ui" line="265"/>
+        <location filename="../mouse/line/IScrOptEditLine.ui" line="272"/>
         <source>A</source>
         <translation>A</translation>
     </message>
     <message>
-        <location filename="../mouse/line/IScrOptEditLine.ui" line="264"/>
-        <location filename="../mouse/line/IScrOptEditLine.ui" line="271"/>
+        <location filename="../mouse/line/IScrOptEditLine.ui" line="288"/>
+        <location filename="../mouse/line/IScrOptEditLine.ui" line="295"/>
         <source>V</source>
         <translation>V</translation>
     </message>
     <message>
-        <location filename="../mouse/line/IScrOptEditLine.ui" line="310"/>
+        <location filename="../mouse/line/IScrOptEditLine.ui" line="334"/>
         <source>Optimizes the route by reordering the points using the router specified in the &quot;Routing&quot; tab. 
 This is known as solving the Traveling Salesman Problem, however start and end are kept fixed here</source>
         <translation>Optimitza la ruta reordenant els punts segons l&apos;enrutador seleccionat en la pestanya «Itineraris».
 Això és coneix com la solució al Problema del Viatjant de Comerç, però aquí el punt inicial i final es mantenen.</translation>
     </message>
     <message>
-        <location filename="../mouse/line/IScrOptEditLine.ui" line="314"/>
+        <location filename="../mouse/line/IScrOptEditLine.ui" line="338"/>
         <source>Optimize</source>
         <translation>Optimitzar</translation>
     </message>
     <message>
-        <location filename="../mouse/line/IScrOptEditLine.ui" line="331"/>
+        <location filename="../mouse/line/IScrOptEditLine.ui" line="355"/>
         <source>Undo last change</source>
         <translation>Desfés el darrer canvi</translation>
     </message>
     <message>
-        <location filename="../mouse/line/IScrOptEditLine.ui" line="348"/>
+        <location filename="../mouse/line/IScrOptEditLine.ui" line="372"/>
         <source>Redo last change</source>
         <translation>Refès el darrer canvi</translation>
     </message>
@@ -19820,18 +20280,18 @@ Això és coneix com la solució al Problema del Viatjant de Comerç, però aqu�
         <translation>Formulari</translation>
     </message>
     <message>
-        <location filename="../mouse/line/IScrOptRangeLine.ui" line="32"/>
+        <location filename="../mouse/line/IScrOptRangeLine.ui" line="35"/>
         <source>Delete all points between the first and last one.</source>
         <translation>Suprimeix tots els punts entre el primer i l&apos;últim</translation>
     </message>
     <message>
-        <location filename="../mouse/line/IScrOptRangeLine.ui" line="35"/>
-        <location filename="../mouse/line/IScrOptRangeLine.ui" line="49"/>
+        <location filename="../mouse/line/IScrOptRangeLine.ui" line="38"/>
+        <location filename="../mouse/line/IScrOptRangeLine.ui" line="52"/>
         <source>...</source>
         <translation>...</translation>
     </message>
     <message>
-        <location filename="../mouse/line/IScrOptRangeLine.ui" line="46"/>
+        <location filename="../mouse/line/IScrOptRangeLine.ui" line="49"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Calculate a route between the first and last selected point.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Calcular una ruta entre el primer i el darrer punt seleccionats.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
@@ -19844,105 +20304,105 @@ Això és coneix com la solució al Problema del Viatjant de Comerç, però aqu�
         <translation>Formulari</translation>
     </message>
     <message>
-        <location filename="../mouse/range/IScrOptRangeTool.ui" line="35"/>
+        <location filename="../mouse/range/IScrOptRangeTool.ui" line="53"/>
         <source>Action</source>
         <translation>Acció</translation>
     </message>
     <message>
-        <location filename="../mouse/range/IScrOptRangeTool.ui" line="54"/>
+        <location filename="../mouse/range/IScrOptRangeTool.ui" line="87"/>
         <source>Hide selected track points.</source>
         <translation>Amaga els punts del track seleccionats.</translation>
     </message>
     <message>
-        <location filename="../mouse/range/IScrOptRangeTool.ui" line="57"/>
-        <location filename="../mouse/range/IScrOptRangeTool.ui" line="71"/>
-        <location filename="../mouse/range/IScrOptRangeTool.ui" line="85"/>
-        <location filename="../mouse/range/IScrOptRangeTool.ui" line="99"/>
-        <location filename="../mouse/range/IScrOptRangeTool.ui" line="113"/>
-        <location filename="../mouse/range/IScrOptRangeTool.ui" line="127"/>
-        <location filename="../mouse/range/IScrOptRangeTool.ui" line="151"/>
-        <location filename="../mouse/range/IScrOptRangeTool.ui" line="191"/>
-        <location filename="../mouse/range/IScrOptRangeTool.ui" line="211"/>
-        <location filename="../mouse/range/IScrOptRangeTool.ui" line="231"/>
-        <location filename="../mouse/range/IScrOptRangeTool.ui" line="248"/>
-        <location filename="../mouse/range/IScrOptRangeTool.ui" line="265"/>
-        <location filename="../mouse/range/IScrOptRangeTool.ui" line="282"/>
-        <location filename="../mouse/range/IScrOptRangeTool.ui" line="302"/>
+        <location filename="../mouse/range/IScrOptRangeTool.ui" line="90"/>
+        <location filename="../mouse/range/IScrOptRangeTool.ui" line="104"/>
+        <location filename="../mouse/range/IScrOptRangeTool.ui" line="118"/>
+        <location filename="../mouse/range/IScrOptRangeTool.ui" line="132"/>
+        <location filename="../mouse/range/IScrOptRangeTool.ui" line="146"/>
+        <location filename="../mouse/range/IScrOptRangeTool.ui" line="160"/>
+        <location filename="../mouse/range/IScrOptRangeTool.ui" line="184"/>
+        <location filename="../mouse/range/IScrOptRangeTool.ui" line="224"/>
+        <location filename="../mouse/range/IScrOptRangeTool.ui" line="244"/>
+        <location filename="../mouse/range/IScrOptRangeTool.ui" line="264"/>
+        <location filename="../mouse/range/IScrOptRangeTool.ui" line="281"/>
+        <location filename="../mouse/range/IScrOptRangeTool.ui" line="298"/>
+        <location filename="../mouse/range/IScrOptRangeTool.ui" line="315"/>
+        <location filename="../mouse/range/IScrOptRangeTool.ui" line="335"/>
         <source>...</source>
         <translation>...</translation>
     </message>
     <message>
-        <location filename="../mouse/range/IScrOptRangeTool.ui" line="68"/>
+        <location filename="../mouse/range/IScrOptRangeTool.ui" line="101"/>
         <source>Show selected track points.</source>
         <translation>Mostra els punts del track seleccionats.</translation>
     </message>
     <message>
-        <location filename="../mouse/range/IScrOptRangeTool.ui" line="82"/>
+        <location filename="../mouse/range/IScrOptRangeTool.ui" line="115"/>
         <source>Select activity for selected range.</source>
         <translation>Selecciona una activitat per a l&apos;interval seleccionat.</translation>
     </message>
     <message>
-        <location filename="../mouse/range/IScrOptRangeTool.ui" line="96"/>
+        <location filename="../mouse/range/IScrOptRangeTool.ui" line="129"/>
         <source>Copy selected track points.</source>
         <translation>Còpia els punts seleccionats del track.</translation>
     </message>
     <message>
-        <location filename="../mouse/range/IScrOptRangeTool.ui" line="110"/>
+        <location filename="../mouse/range/IScrOptRangeTool.ui" line="143"/>
         <source>Convert selected track points to route.</source>
         <translation>Convertir els punts seleccionats d&apos;un track en un Itinerari.</translation>
     </message>
     <message>
-        <location filename="../mouse/range/IScrOptRangeTool.ui" line="124"/>
+        <location filename="../mouse/range/IScrOptRangeTool.ui" line="157"/>
         <source>Delete selected track points.</source>
         <translation>Suprimeix del track els punts seleccionats.</translation>
     </message>
     <message>
-        <location filename="../mouse/range/IScrOptRangeTool.ui" line="148"/>
+        <location filename="../mouse/range/IScrOptRangeTool.ui" line="181"/>
         <source>Setup range tool behavior.</source>
         <translation>Configura el comportament de l&apos;eina interval.</translation>
     </message>
     <message>
-        <location filename="../mouse/range/IScrOptRangeTool.ui" line="178"/>
+        <location filename="../mouse/range/IScrOptRangeTool.ui" line="211"/>
         <source>Start</source>
         <translation>Inici</translation>
     </message>
     <message>
-        <location filename="../mouse/range/IScrOptRangeTool.ui" line="188"/>
+        <location filename="../mouse/range/IScrOptRangeTool.ui" line="221"/>
         <source>Move start of range toward start of track. If you keep the key pressed the action is repeated. </source>
         <translation>Mou l&apos;inici de l&apos;interval cap a l&apos;inici del track. L&apos;acció es repeteix si es manté la tecla premuda.</translation>
     </message>
     <message>
-        <location filename="../mouse/range/IScrOptRangeTool.ui" line="208"/>
+        <location filename="../mouse/range/IScrOptRangeTool.ui" line="241"/>
         <source>Move start of range toward end of track. If you keep the key pressed the action is repeated. </source>
         <translation>Mou l&apos;inici de l&apos;interval cap a la fi del track. L&apos;acció es repeteix si es manté la tecla premuda.</translation>
     </message>
     <message>
-        <location filename="../mouse/range/IScrOptRangeTool.ui" line="228"/>
+        <location filename="../mouse/range/IScrOptRangeTool.ui" line="261"/>
         <source>Start a new range right at the end of the selected range.</source>
         <translation>Inicia un nou interval just al final de l&apos;interval seleccionat.</translation>
     </message>
     <message>
-        <location filename="../mouse/range/IScrOptRangeTool.ui" line="245"/>
+        <location filename="../mouse/range/IScrOptRangeTool.ui" line="278"/>
         <source>Reset selected range.</source>
         <translation>Reinicia l&apos;interval seleccionat.</translation>
     </message>
     <message>
-        <location filename="../mouse/range/IScrOptRangeTool.ui" line="262"/>
+        <location filename="../mouse/range/IScrOptRangeTool.ui" line="295"/>
         <source>Start a new range right at the start of the selected range.</source>
         <translation>Inicia un nou interval just a l&apos;inici de l&apos;interval seleccionat.</translation>
     </message>
     <message>
-        <location filename="../mouse/range/IScrOptRangeTool.ui" line="279"/>
+        <location filename="../mouse/range/IScrOptRangeTool.ui" line="312"/>
         <source>Move end of range toward start of track. If you keep the key pressed the action is repeated. </source>
         <translation>Mou el final de l&apos;interval cap a l&apos;inici del track. L&apos;acció es repeteix si es manté la tecla premuda.</translation>
     </message>
     <message>
-        <location filename="../mouse/range/IScrOptRangeTool.ui" line="299"/>
+        <location filename="../mouse/range/IScrOptRangeTool.ui" line="332"/>
         <source>Move end of range toward end of track. If you keep the key pressed the action is repeated. </source>
         <translation>Mou el final de l&apos;interval cap al final del track. L&apos;acció es repeteix si es manté la tecla premuda.</translation>
     </message>
     <message>
-        <location filename="../mouse/range/IScrOptRangeTool.ui" line="316"/>
+        <location filename="../mouse/range/IScrOptRangeTool.ui" line="349"/>
         <source>End</source>
         <translation>Final</translation>
     </message>
@@ -20008,10 +20468,10 @@ Això és coneix com la solució al Problema del Viatjant de Comerç, però aqu�
         <location filename="../gis/rte/IScrOptRte.ui" line="106"/>
         <location filename="../gis/rte/IScrOptRte.ui" line="123"/>
         <location filename="../gis/rte/IScrOptRte.ui" line="137"/>
-        <location filename="../gis/rte/IScrOptRte.ui" line="151"/>
-        <location filename="../gis/rte/IScrOptRte.ui" line="165"/>
-        <location filename="../gis/rte/IScrOptRte.ui" line="179"/>
+        <location filename="../gis/rte/IScrOptRte.ui" line="158"/>
+        <location filename="../gis/rte/IScrOptRte.ui" line="172"/>
         <location filename="../gis/rte/IScrOptRte.ui" line="193"/>
+        <location filename="../gis/rte/IScrOptRte.ui" line="207"/>
         <source>...</source>
         <translation>...</translation>
     </message>
@@ -20046,27 +20506,27 @@ Això és coneix com la solució al Problema del Viatjant de Comerç, però aqu�
         <translation>Reinicia el càlcul de la ruta.</translation>
     </message>
     <message>
-        <location filename="../gis/rte/IScrOptRte.ui" line="148"/>
+        <location filename="../gis/rte/IScrOptRte.ui" line="155"/>
         <source>Move route points.</source>
         <translation>Moure els punts de l&apos;itinerari.</translation>
     </message>
     <message>
-        <location filename="../gis/rte/IScrOptRte.ui" line="162"/>
+        <location filename="../gis/rte/IScrOptRte.ui" line="169"/>
         <source>Reverse route.</source>
         <translation>Invertir ruta.</translation>
     </message>
     <message>
-        <location filename="../gis/rte/IScrOptRte.ui" line="176"/>
+        <location filename="../gis/rte/IScrOptRte.ui" line="190"/>
         <source>Convert route to track.</source>
         <translation>Convertir l&apos;itinerari a track.</translation>
     </message>
     <message>
-        <location filename="../gis/rte/IScrOptRte.ui" line="190"/>
+        <location filename="../gis/rte/IScrOptRte.ui" line="204"/>
         <source>Toggle Nogo-Line</source>
         <translation>Commuta Nogo-Line</translation>
     </message>
     <message>
-        <location filename="../gis/rte/IScrOptRte.ui" line="222"/>
+        <location filename="../gis/rte/IScrOptRte.ui" line="236"/>
         <source>TextLabel</source>
         <translation>EtiquetaDeText</translation>
     </message>
@@ -20079,91 +20539,91 @@ Això és coneix com la solució al Problema del Viatjant de Comerç, però aqu�
         <translation>Formulari</translation>
     </message>
     <message>
-        <location filename="../mouse/IScrOptRuler.ui" line="20"/>
+        <location filename="../mouse/IScrOptRuler.ui" line="35"/>
         <source>Close</source>
         <translation>Tanca</translation>
     </message>
     <message>
-        <location filename="../mouse/IScrOptRuler.ui" line="34"/>
+        <location filename="../mouse/IScrOptRuler.ui" line="49"/>
         <source>Convert into a group of waypoints.</source>
         <translation>Convertir en un grup de fites.</translation>
     </message>
     <message>
-        <location filename="../mouse/IScrOptRuler.ui" line="48"/>
+        <location filename="../mouse/IScrOptRuler.ui" line="63"/>
         <source>Convert into a track.</source>
         <translation>Convertir en track</translation>
     </message>
     <message>
-        <location filename="../mouse/IScrOptRuler.ui" line="62"/>
+        <location filename="../mouse/IScrOptRuler.ui" line="77"/>
         <source>Convert into a route.</source>
         <translation>Convertir-ho en un Itinerari.</translation>
     </message>
     <message>
-        <location filename="../mouse/IScrOptRuler.ui" line="76"/>
+        <location filename="../mouse/IScrOptRuler.ui" line="91"/>
         <source>Convert into an area.</source>
         <translation>Convertir en àrea.</translation>
     </message>
     <message>
-        <location filename="../mouse/IScrOptRuler.ui" line="97"/>
+        <location filename="../mouse/IScrOptRuler.ui" line="112"/>
         <source>Show table.</source>
         <translation>Mostra la taula.</translation>
     </message>
     <message>
-        <location filename="../mouse/IScrOptRuler.ui" line="117"/>
+        <location filename="../mouse/IScrOptRuler.ui" line="132"/>
         <source>Show course of each segment.</source>
         <translation>Mostra el camí de cada segment.</translation>
     </message>
     <message>
-        <location filename="../mouse/IScrOptRuler.ui" line="137"/>
+        <location filename="../mouse/IScrOptRuler.ui" line="152"/>
         <source>Show ascent or descent of each segment.</source>
         <translation>Mostra l&apos;ascens i el descens en cada segment.</translation>
     </message>
     <message>
-        <location filename="../mouse/IScrOptRuler.ui" line="157"/>
+        <location filename="../mouse/IScrOptRuler.ui" line="172"/>
         <source>Show angle between line segments.</source>
         <translation>Mostra l&apos;angle entre els segments d&apos;una línia.</translation>
     </message>
     <message>
-        <location filename="../mouse/IScrOptRuler.ui" line="174"/>
+        <location filename="../mouse/IScrOptRuler.ui" line="189"/>
         <source>Show distances in high precision.</source>
         <translation>Mostra les distàncies amb alta precisió.</translation>
     </message>
     <message>
-        <location filename="../mouse/IScrOptRuler.ui" line="198"/>
+        <location filename="../mouse/IScrOptRuler.ui" line="213"/>
         <source>Change the distance in a fixed step.</source>
         <translation>Canviar la distància en un lloc concret.</translation>
     </message>
     <message>
-        <location filename="../mouse/IScrOptRuler.ui" line="205"/>
+        <location filename="../mouse/IScrOptRuler.ui" line="220"/>
         <source>Change the angle in a fixed step.</source>
         <translation>Canviar l&apos;angle del pendent en un lloc concret.</translation>
     </message>
     <message>
-        <location filename="../mouse/IScrOptRuler.ui" line="222"/>
+        <location filename="../mouse/IScrOptRuler.ui" line="237"/>
         <source>Reset ruler.</source>
         <translation>Reinicia el regle.</translation>
     </message>
     <message>
-        <location filename="../mouse/IScrOptRuler.ui" line="239"/>
+        <location filename="../mouse/IScrOptRuler.ui" line="254"/>
         <source>Undo</source>
         <translation>Desfés</translation>
     </message>
     <message>
-        <location filename="../mouse/IScrOptRuler.ui" line="256"/>
+        <location filename="../mouse/IScrOptRuler.ui" line="271"/>
         <source>Redo</source>
         <translation>Refès</translation>
     </message>
     <message>
-        <location filename="../mouse/IScrOptRuler.ui" line="37"/>
-        <location filename="../mouse/IScrOptRuler.ui" line="51"/>
-        <location filename="../mouse/IScrOptRuler.ui" line="65"/>
-        <location filename="../mouse/IScrOptRuler.ui" line="79"/>
-        <location filename="../mouse/IScrOptRuler.ui" line="100"/>
-        <location filename="../mouse/IScrOptRuler.ui" line="160"/>
-        <location filename="../mouse/IScrOptRuler.ui" line="177"/>
-        <location filename="../mouse/IScrOptRuler.ui" line="225"/>
-        <location filename="../mouse/IScrOptRuler.ui" line="242"/>
-        <location filename="../mouse/IScrOptRuler.ui" line="259"/>
+        <location filename="../mouse/IScrOptRuler.ui" line="52"/>
+        <location filename="../mouse/IScrOptRuler.ui" line="66"/>
+        <location filename="../mouse/IScrOptRuler.ui" line="80"/>
+        <location filename="../mouse/IScrOptRuler.ui" line="94"/>
+        <location filename="../mouse/IScrOptRuler.ui" line="115"/>
+        <location filename="../mouse/IScrOptRuler.ui" line="175"/>
+        <location filename="../mouse/IScrOptRuler.ui" line="192"/>
+        <location filename="../mouse/IScrOptRuler.ui" line="240"/>
+        <location filename="../mouse/IScrOptRuler.ui" line="257"/>
+        <location filename="../mouse/IScrOptRuler.ui" line="274"/>
         <source>...</source>
         <translation>...</translation>
     </message>
@@ -20176,107 +20636,108 @@ Això és coneix com la solució al Problema del Viatjant de Comerç, però aqu�
         <translation>Formulari</translation>
     </message>
     <message>
-        <location filename="../mouse/IScrOptSelect.ui" line="47"/>
+        <location filename="../mouse/IScrOptSelect.ui" line="59"/>
         <source>Copy all selected items to a project.</source>
         <translation>Còpia els elements seleccionats a un altre projecte.</translation>
     </message>
     <message>
-        <location filename="../mouse/IScrOptSelect.ui" line="50"/>
-        <location filename="../mouse/IScrOptSelect.ui" line="64"/>
-        <location filename="../mouse/IScrOptSelect.ui" line="78"/>
-        <location filename="../mouse/IScrOptSelect.ui" line="92"/>
-        <location filename="../mouse/IScrOptSelect.ui" line="106"/>
-        <location filename="../mouse/IScrOptSelect.ui" line="120"/>
-        <location filename="../mouse/IScrOptSelect.ui" line="134"/>
-        <location filename="../mouse/IScrOptSelect.ui" line="148"/>
-        <location filename="../mouse/IScrOptSelect.ui" line="162"/>
-        <location filename="../mouse/IScrOptSelect.ui" line="220"/>
-        <location filename="../mouse/IScrOptSelect.ui" line="241"/>
-        <location filename="../mouse/IScrOptSelect.ui" line="262"/>
-        <location filename="../mouse/IScrOptSelect.ui" line="283"/>
-        <location filename="../mouse/IScrOptSelect.ui" line="304"/>
-        <location filename="../mouse/IScrOptSelect.ui" line="376"/>
-        <location filename="../mouse/IScrOptSelect.ui" line="399"/>
+        <location filename="../mouse/IScrOptSelect.ui" line="62"/>
+        <location filename="../mouse/IScrOptSelect.ui" line="76"/>
+        <location filename="../mouse/IScrOptSelect.ui" line="90"/>
+        <location filename="../mouse/IScrOptSelect.ui" line="104"/>
+        <location filename="../mouse/IScrOptSelect.ui" line="118"/>
+        <location filename="../mouse/IScrOptSelect.ui" line="132"/>
+        <location filename="../mouse/IScrOptSelect.ui" line="146"/>
+        <location filename="../mouse/IScrOptSelect.ui" line="160"/>
+        <location filename="../mouse/IScrOptSelect.ui" line="174"/>
+        <location filename="../mouse/IScrOptSelect.ui" line="188"/>
+        <location filename="../mouse/IScrOptSelect.ui" line="246"/>
+        <location filename="../mouse/IScrOptSelect.ui" line="267"/>
+        <location filename="../mouse/IScrOptSelect.ui" line="288"/>
+        <location filename="../mouse/IScrOptSelect.ui" line="309"/>
+        <location filename="../mouse/IScrOptSelect.ui" line="330"/>
+        <location filename="../mouse/IScrOptSelect.ui" line="402"/>
+        <location filename="../mouse/IScrOptSelect.ui" line="425"/>
         <source>...</source>
         <translation>...</translation>
     </message>
     <message>
-        <location filename="../mouse/IScrOptSelect.ui" line="61"/>
+        <location filename="../mouse/IScrOptSelect.ui" line="73"/>
         <source>Create a route from selected waypoints.</source>
         <translation>Crear una ruta des de les fites seleccionades.</translation>
     </message>
     <message>
-        <location filename="../mouse/IScrOptSelect.ui" line="75"/>
+        <location filename="../mouse/IScrOptSelect.ui" line="87"/>
         <source>Set proximity and no-go area option.</source>
         <translation>Estableix la proximitat i àrees no accessibles.</translation>
     </message>
     <message>
-        <location filename="../mouse/IScrOptSelect.ui" line="89"/>
+        <location filename="../mouse/IScrOptSelect.ui" line="101"/>
         <source>Change the icon of all selected waypoints.</source>
         <translation>Canvia la icona de totes les fites seleccionades.</translation>
     </message>
     <message>
-        <location filename="../mouse/IScrOptSelect.ui" line="103"/>
+        <location filename="../mouse/IScrOptSelect.ui" line="115"/>
         <source>Replace the elevation in all selected waypoints and tracks by values from the view&apos;s DEM data.</source>
         <translation>Substitueix l&apos;altitud de totes les fines i tracks seleccionats pels valors de les dades DEM de la vista.</translation>
     </message>
     <message>
-        <location filename="../mouse/IScrOptSelect.ui" line="117"/>
+        <location filename="../mouse/IScrOptSelect.ui" line="129"/>
         <source>Combine all selected tracks to a new one.</source>
         <translation>Unir tots els tracks seleccionats en un de nou.</translation>
     </message>
     <message>
-        <location filename="../mouse/IScrOptSelect.ui" line="131"/>
+        <location filename="../mouse/IScrOptSelect.ui" line="143"/>
         <source>Set an activity for all selected tracks.</source>
         <translation>Assigna una Activitat per a tots els Tracks seleccionats.</translation>
     </message>
     <message>
-        <location filename="../mouse/IScrOptSelect.ui" line="145"/>
+        <location filename="../mouse/IScrOptSelect.ui" line="157"/>
         <source>Change the color of all selected tracks.</source>
         <translation>Canviar el color de tots els tracks seleccionats.</translation>
     </message>
     <message>
-        <location filename="../mouse/IScrOptSelect.ui" line="159"/>
+        <location filename="../mouse/IScrOptSelect.ui" line="185"/>
         <source>Delete all selected items.</source>
         <translation>Suprimeix tots els elements seleccionats</translation>
     </message>
     <message>
-        <location filename="../mouse/IScrOptSelect.ui" line="301"/>
+        <location filename="../mouse/IScrOptSelect.ui" line="327"/>
         <source>Add POIs to selection.</source>
         <translation>Afegeix Punt d&apos;Interès a la selecció.</translation>
     </message>
     <message>
-        <location filename="../mouse/IScrOptSelect.ui" line="373"/>
+        <location filename="../mouse/IScrOptSelect.ui" line="399"/>
         <source>Select all items that intersect the selected area.</source>
         <translation>Selecciona tots els elements que intersecten amb l&apos;àrea seleccionada.</translation>
     </message>
     <message>
-        <location filename="../mouse/IScrOptSelect.ui" line="396"/>
+        <location filename="../mouse/IScrOptSelect.ui" line="422"/>
         <source>Select all items that are completely inside the selected area.</source>
         <translation>Selecciona tots els elements que es troben de forma integra dins l&apos;àrea seleccionada.</translation>
     </message>
     <message>
-        <location filename="../mouse/IScrOptSelect.ui" line="217"/>
+        <location filename="../mouse/IScrOptSelect.ui" line="243"/>
         <source>Add tracks to selection.</source>
         <translation>Afegeix tracks a la selecció.</translation>
     </message>
     <message>
-        <location filename="../mouse/IScrOptSelect.ui" line="238"/>
+        <location filename="../mouse/IScrOptSelect.ui" line="264"/>
         <source>Add waypoints to selection.</source>
         <translation>Afegeix fites a la selecció.</translation>
     </message>
     <message>
-        <location filename="../mouse/IScrOptSelect.ui" line="259"/>
+        <location filename="../mouse/IScrOptSelect.ui" line="285"/>
         <source>Add routes to selection.</source>
         <translation>Afegeix itineraris a la selecció.</translation>
     </message>
     <message>
-        <location filename="../mouse/IScrOptSelect.ui" line="280"/>
+        <location filename="../mouse/IScrOptSelect.ui" line="306"/>
         <source>Add areas to selection.</source>
         <translation>Afegir àrees a la selecció.</translation>
     </message>
     <message>
-        <location filename="../mouse/IScrOptSelect.ui" line="159"/>
+        <location filename="../mouse/IScrOptSelect.ui" line="171"/>
         <source>Set the scenario of the track details for all selected tracks.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -20304,14 +20765,15 @@ Això és coneix com la solució al Problema del Viatjant de Comerç, però aqu�
         <location filename="../gis/trk/IScrOptTrk.ui" line="164"/>
         <location filename="../gis/trk/IScrOptTrk.ui" line="178"/>
         <location filename="../gis/trk/IScrOptTrk.ui" line="197"/>
-        <location filename="../gis/trk/IScrOptTrk.ui" line="211"/>
-        <location filename="../gis/trk/IScrOptTrk.ui" line="228"/>
-        <location filename="../gis/trk/IScrOptTrk.ui" line="242"/>
-        <location filename="../gis/trk/IScrOptTrk.ui" line="256"/>
-        <location filename="../gis/trk/IScrOptTrk.ui" line="270"/>
-        <location filename="../gis/trk/IScrOptTrk.ui" line="284"/>
-        <location filename="../gis/trk/IScrOptTrk.ui" line="301"/>
-        <location filename="../gis/trk/IScrOptTrk.ui" line="318"/>
+        <location filename="../gis/trk/IScrOptTrk.ui" line="218"/>
+        <location filename="../gis/trk/IScrOptTrk.ui" line="235"/>
+        <location filename="../gis/trk/IScrOptTrk.ui" line="249"/>
+        <location filename="../gis/trk/IScrOptTrk.ui" line="263"/>
+        <location filename="../gis/trk/IScrOptTrk.ui" line="277"/>
+        <location filename="../gis/trk/IScrOptTrk.ui" line="298"/>
+        <location filename="../gis/trk/IScrOptTrk.ui" line="312"/>
+        <location filename="../gis/trk/IScrOptTrk.ui" line="329"/>
+        <location filename="../gis/trk/IScrOptTrk.ui" line="346"/>
         <source>...</source>
         <translation>...</translation>
     </message>
@@ -20399,12 +20861,12 @@ d&apos;un track gravat amb un GPS. Utilitzar l&apos;eina interval. </translation
 </translation>
     </message>
     <message>
-        <location filename="../gis/trk/IScrOptTrk.ui" line="208"/>
+        <location filename="../gis/trk/IScrOptTrk.ui" line="215"/>
         <source>Set an activity for the complete track.</source>
         <translation>Assigna una Activitat per a tot el Track</translation>
     </message>
     <message>
-        <location filename="../gis/trk/IScrOptTrk.ui" line="222"/>
+        <location filename="../gis/trk/IScrOptTrk.ui" line="229"/>
         <source>Add a description to the selected track point.
 The track point will be marked with an auto-numbered bullet.
 A table with all descriptions will be shown in the track details dialog
@@ -20416,42 +20878,42 @@ En la opció de detalls del track es mostrarà una taula amb totes les descripci
 existents en els tracks seleccionsts en la vista mapa.</translation>
     </message>
     <message>
-        <location filename="../gis/trk/IScrOptTrk.ui" line="239"/>
+        <location filename="../gis/trk/IScrOptTrk.ui" line="246"/>
         <source>Change the color of the track.</source>
         <translation>Canviar el color del track.</translation>
     </message>
     <message>
-        <location filename="../gis/trk/IScrOptTrk.ui" line="253"/>
+        <location filename="../gis/trk/IScrOptTrk.ui" line="260"/>
         <source>Set a scenario for the track.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/IScrOptTrk.ui" line="253"/>
+        <location filename="../gis/trk/IScrOptTrk.ui" line="274"/>
         <source>Replace elevation by the view&apos;s DEM data.</source>
         <translation>Substitueix l&apos;altitud amb les dades DEM de la vista.</translation>
     </message>
     <message>
-        <location filename="../gis/trk/IScrOptTrk.ui" line="267"/>
+        <location filename="../gis/trk/IScrOptTrk.ui" line="295"/>
         <source>Copy track together with all attached waypoints into another project.</source>
         <translation>Còpia el track i totes les fites adjuntes a un altre projecte.</translation>
     </message>
     <message>
-        <location filename="../gis/trk/IScrOptTrk.ui" line="281"/>
+        <location filename="../gis/trk/IScrOptTrk.ui" line="309"/>
         <source>Convert track to route.</source>
         <translation>Convertir el track a itinerari</translation>
     </message>
     <message>
-        <location filename="../gis/trk/IScrOptTrk.ui" line="298"/>
+        <location filename="../gis/trk/IScrOptTrk.ui" line="326"/>
         <source>Convert track to area.</source>
         <translation>Convertir el track a àrea.</translation>
     </message>
     <message>
-        <location filename="../gis/trk/IScrOptTrk.ui" line="315"/>
+        <location filename="../gis/trk/IScrOptTrk.ui" line="343"/>
         <source>Toggle Nogo-Line</source>
         <translation>Commuta Nogo-Line</translation>
     </message>
     <message>
-        <location filename="../gis/trk/IScrOptTrk.ui" line="347"/>
+        <location filename="../gis/trk/IScrOptTrk.ui" line="375"/>
         <source>TextLabel</source>
         <translation>EtiquetaDeText</translation>
     </message>
@@ -20545,7 +21007,7 @@ existents en els tracks seleccionsts en la vista mapa.</translation>
         <translation>Còpia la posició de la fita al Porta-retalls.</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/IScrOptWpt.ui" line="294"/>
+        <location filename="../gis/wpt/IScrOptWpt.ui" line="276"/>
         <source>TextLabel</source>
         <translation>EtiquetaDeText</translation>
     </message>
@@ -20580,7 +21042,7 @@ existents en els tracks seleccionsts en la vista mapa.</translation>
         <translation>Suprimeix el cercle definit per la fita</translation>
     </message>
     <message>
-        <location filename="../gis/wpt/IScrOptWptRadius.ui" line="127"/>
+        <location filename="../gis/wpt/IScrOptWptRadius.ui" line="115"/>
         <source>TextLabel</source>
         <translation>Etiqueta de text</translation>
     </message>
@@ -21233,22 +21695,22 @@ Si introduïu &apos;word&apos; es fa una cerca de la paraula exacte. Si introdu�
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../helpers/IShortcutSetupDialog.ui" line="40"/>
+        <location filename="../helpers/IShortcutSetupDialog.ui" line="45"/>
         <source>Action</source>
         <translation>Acció</translation>
     </message>
     <message>
-        <location filename="../helpers/IShortcutSetupDialog.ui" line="45"/>
+        <location filename="../helpers/IShortcutSetupDialog.ui" line="50"/>
         <source>Shortcut</source>
         <translation>Drecera</translation>
     </message>
     <message>
-        <location filename="../helpers/IShortcutSetupDialog.ui" line="55"/>
+        <location filename="../helpers/IShortcutSetupDialog.ui" line="60"/>
         <source>Shortcut:</source>
         <translation>Drecera:</translation>
     </message>
     <message>
-        <location filename="../helpers/IShortcutSetupDialog.ui" line="65"/>
+        <location filename="../helpers/IShortcutSetupDialog.ui" line="70"/>
         <source>Reset to Default</source>
         <translation>Reinicia als Valors per Defecte </translation>
     </message>
@@ -21680,6 +22142,64 @@ tecleja directament la data/hora que vulguis.</translation>
     </message>
 </context>
 <context>
+    <name>IToolExportImg</name>
+    <message>
+        <location filename="../../common/export/IToolExportImg.ui" line="14"/>
+        <source>Form</source>
+        <translation type="unfinished">Formulari</translation>
+    </message>
+    <message>
+        <location filename="../../common/export/IToolExportImg.ui" line="35"/>
+        <source>Garmin IMG</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../common/export/IToolExportImg.ui" line="50"/>
+        <source>Description</source>
+        <translation type="unfinished">Descripció</translation>
+    </message>
+    <message>
+        <location filename="../../common/export/IToolExportImg.ui" line="63"/>
+        <source>Map ID</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../common/export/IToolExportImg.ui" line="76"/>
+        <source>Family ID</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../common/export/IToolExportImg.ui" line="89"/>
+        <source>Product ID</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../common/export/IToolExportImg.ui" line="102"/>
+        <source>Family name</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../common/export/IToolExportImg.ui" line="115"/>
+        <source>Series name</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../common/export/IToolExportImg.ui" line="128"/>
+        <source>Area name</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../common/export/IToolExportImg.ui" line="141"/>
+        <source>Copyright notice</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../common/export/IToolExportImg.ui" line="154"/>
+        <source>Draw priority</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>IToolShell</name>
     <message>
         <location filename="../tool/IToolShell.cpp" line="41"/>
@@ -21750,37 +22270,37 @@ tecleja directament la data/hora que vulguis.</translation>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/ITrkArrangeDialog.ui" line="116"/>
+        <location filename="../gis/trk/ITrkArrangeDialog.ui" line="119"/>
         <source>Not in the grid:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/ITrkArrangeDialog.ui" line="133"/>
+        <location filename="../gis/trk/ITrkArrangeDialog.ui" line="136"/>
         <source>Put a part into the selected empty cells</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/ITrkArrangeDialog.ui" line="136"/>
+        <location filename="../gis/trk/ITrkArrangeDialog.ui" line="139"/>
         <source>Set part</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/ITrkArrangeDialog.ui" line="146"/>
+        <location filename="../gis/trk/ITrkArrangeDialog.ui" line="149"/>
         <source>Select the values of the graph</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/ITrkArrangeDialog.ui" line="149"/>
+        <location filename="../gis/trk/ITrkArrangeDialog.ui" line="152"/>
         <source>Edit graph...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/ITrkArrangeDialog.ui" line="159"/>
+        <location filename="../gis/trk/ITrkArrangeDialog.ui" line="162"/>
         <source>Take the part out of the grid. A graph is deleted with its values.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../gis/trk/ITrkArrangeDialog.ui" line="162"/>
+        <location filename="../gis/trk/ITrkArrangeDialog.ui" line="165"/>
         <source>Take out</source>
         <translation type="unfinished"></translation>
     </message>
@@ -21804,6 +22324,7 @@ tecleja directament la data/hora que vulguis.</translation>
     </message>
     <message>
         <location filename="../gis/trk/ITrkStyleWindow.ui" line="44"/>
+        <location filename="../gis/trk/ITrkStyleWindow.ui" line="59"/>
         <source>Value</source>
         <translation type="unfinished"></translation>
     </message>
@@ -21907,8 +22428,7 @@ tecleja directament la data/hora que vulguis.</translation>
 <context>
     <name>IUnit</name>
     <message>
-        <location filename="../units/IUnit.cpp" line="824"/>
-        <location filename="../units/IUnit.cpp" line="831"/>
+        <location filename="../units/IUnit.cpp" line="781"/>
         <source>Error</source>
         <translation>Error</translation>
     </message>
